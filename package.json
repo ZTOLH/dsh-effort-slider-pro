@@ -1,6 +1,6 @@
 {
-  "name": "dsh-effort-slider-pro",
-  "version": "3.0.0",
+ "name": "dsh-effort-slider-pro",
+  "version": "3.0.1",
   "icon": "./icon.png",
   "description": "Codex 风格推理等级滑条 + 标准 / 减少思考 / 没有思考 / Ultra 小组讨论：把 DSH 模型菜单的「推理等级」换成可拖动的连续滑条（三色渐变、粒子、四档手感），同一行再加真实生效的速度档与 Ultra 多模型讨论，侧边栏「更多」里有小组讨论设置页 / A Codex-style reasoning-effort slider plus Standard / Reduce thinking / No thinking / Ultra group discussion for DeepSeek Harness, with a sidebar settings page for the discussion.",
   "license": "MIT",

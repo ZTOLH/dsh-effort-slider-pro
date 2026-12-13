@@ -192,8 +192,8 @@ section("2. 只动那一行：加高、折行、不碰官方原有内容");
   eq(track_.getAttribute("aria-valuenow"), "2", "[2] aria-valuenow = 当前档位下标（high = 2）");
   eq(track_.getAttribute("aria-valuetext"), "High", "[2] aria-valuetext = 官方档位名");
   eq(react.findAll("tick").length, 4, "[2] 刻度数 = 档位数");
-  eq(react.find("visuals").style["--ces-fill-edge"], internals.knobOffsetOf(2 / 3), "[2] 填充裁切到旋钮圆心（两端各内缩一个半径）");
-  eq(react.find("knob-motion").style.transform, knobTransform(2 / 3), "[2] 旋钮圆心与填充终点重合");
+  eq(react.find("visuals").style["--ces-fill-edge"], internals.fillEdgeOf(2 / 3), "[2] 填充边界按档位比例铺（不再停在旋钮圆心）");
+  eq(react.find("knob-motion").style.transform, knobTransform(2 / 3), "[2] 旋钮位置仍按轨道半径内缩的行程");
   eq(react.findAll("tick")[0].style.left, internals.knobOffsetOf(0), "[2] 刻度也走同一套内缩几何（首刻度不顶出左端）");
   eq(react.findAll("tick")[3].style.left, internals.knobOffsetOf(1), "[2] 末刻度不顶出右端");
   ok(react.find("anchor").getAttribute("hidden") !== null, "[2] 锚点自身不可见（输入框工具行不出现任何东西）");
@@ -202,7 +202,8 @@ section("2. 只动那一行：加高、折行、不碰官方原有内容");
 section("2b. 顶头适配：旋钮与滑条同高，且两端都不越界");
 {
   const { react, internals, host } = await setup();
-  eq(internals.KNOB_SIZE, internals.TRACK_HEIGHT, "[2b] 旋钮直径 = 轨道高度（「加大到与滑条同宽」）");
+  eq(internals.KNOB_INSET, internals.TRACK_HEIGHT / 2, "[2b] 圆心内缩 = 轨道半径（端点白球不越界）");
+  eq(internals.KNOB_SIZE, internals.TRACK_HEIGHT - 4, "[2b] 旋钮直径比轨道矮 4px（满档时四周留 2px 紫环）");
   eq(internals.KNOB_RADIUS, internals.KNOB_SIZE / 2, "[2b] 半径 = 直径的一半");
   eq(internals.knobOffsetOf(0), "calc(14px + 0 * (100% - 28px))", "[2b] pct=0 时圆心落在左端半径处");
   eq(internals.knobOffsetOf(1), "calc(14px + 1 * (100% - 28px))", "[2b] pct=1 时圆心落在右端半径处");
@@ -212,7 +213,12 @@ section("2b. 顶头适配：旋钮与滑条同高，且两端都不越界");
   ok(knobCss.indexOf(`width:${internals.KNOB_SIZE}px;height:${internals.KNOB_SIZE}px`) > 0, "[2b] 旋钮盒子是等宽高的正方形（配合 50% 圆角才是圆）");
   ok(knobCss.indexOf(`margin:${-internals.KNOB_RADIUS}px 0 0 ${-internals.KNOB_RADIUS}px`) > 0, "[2b] 用 margin 把圆心对准计算出的 left");
   const trackCss = internals.CSS.slice(internals.CSS.indexOf(".ces-track{"), internals.CSS.indexOf("}", internals.CSS.indexOf(".ces-track{")));
-  ok(trackCss.indexOf(`height:${internals.TRACK_HEIGHT}px`) > 0, "[2b] 轨道高度与旋钮直径用同一组常量");
+  ok(trackCss.indexOf(`height:${internals.TRACK_HEIGHT}px`) > 0, "[2b] 轨道高度用同一组常量");
+  eq(internals.fillEdgeOf(0), "calc(0 * 100%)", "[2b] 填充边界从 0 起铺");
+ eq(internals.fillEdgeOf(1), "calc(1 * 100%)", "[2b] 满档时填充铺满整条胶囊（端帽也上色）");
+  const visualsCss = internals.CSS.slice(internals.CSS.indexOf(".ces-visuals{"), internals.CSS.indexOf("}", internals.CSS.indexOf(".ces-visuals{")));
+  ok(visualsCss.indexOf("border-radius:999px") > 0 && visualsCss.indexOf("overflow:hidden") > 0, "[2b] 填充层自己按胶囊裁切（满档右端才不会切出直角）");
+  eq(internals.knobOffsetOf(0), "calc(" + internals.KNOB_INSET + "px + 0 * (100% - " + internals.KNOB_INSET * 2 + "px))", "[2b] 圆心行程内缩 14px");
 
   // 指针映射与视觉几何一致：拖到最左必定命中第一档（而不是因为内缩差一点点）
   {
@@ -556,7 +562,7 @@ section("10. 位置驱动的色彩与粒子（蓝 → 紫 → 深紫，粒子越
   ok(Math.abs(highDur / internals.starDurationFor(0, internals.speedFor(1)) - 1) < 0.2, "[10] 时长与位置无关（固定 ✓，速度靠 playbackRate ✓ → 不会回退 ✓）");
 
   // 第二档（low，pct=1/3）：纯蓝、没有粒子、没有星云
-  await pressAndSettle(ctx10, internals.KNOB_RADIUS + T * (300 - 2 * internals.KNOB_RADIUS));
+  await pressAndSettle(ctx10, internals.KNOB_INSET + T * (300 - 2 * internals.KNOB_INSET));
   await releaseAndSettle(ctx10);
   eq(react.find("root").getAttribute("data-energy"), "0", "[10] 第二档：能量层关闭");
   eq(react.find("root").style["--ces-energy"], "0", "[10] 能量强度 0");
@@ -601,7 +607,7 @@ section("10. 位置驱动的色彩与粒子（蓝 → 紫 → 深紫，粒子越
   eq(react.find("root").style["--ces-energy"], "1", "[10] 最高档能量强度 = 1");
   eq(visibleStarCount(react), internals.PARTICLES.length, "[10] 最高档粒子全出（渲染一致）");
   ok(internals.fillBackgroundFor(1).indexOf("linear-gradient(90deg, rgb(77,147,248), rgb(76,29,149))") === 0, "[10] 最高档填充是左蓝右深紫");
-  eq(react.find("visuals").style["--ces-fill-edge"], internals.knobOffsetOf(1), "[10] 最高档能量和填充的裁切边界一致");
+  eq(react.find("visuals").style["--ces-fill-edge"], internals.fillEdgeOf(1), "[10] 最高档填充铺满整条胶囊（端帽也上色）");
   ok(react.find("sweep") !== null, "[10] 有扫光层");
   ok(internals.CSS.indexOf("transform:translateX(100%);animation:ces-sweep") > 0, "[10] 扫光方向也改成从右往左");
   ok(menu.effortRow.style.boxShadow.indexOf("rgba(168,85,247,") >= 0, "[10] 官方那一行描上紫边（内联、强度跟能量走）");
@@ -671,7 +677,7 @@ section("10. 位置驱动的色彩与粒子（蓝 → 紫 → 深紫，粒子越
   ok(new Set(delays.map((d) => d.toFixed(2))).size > 10, "[10] 相位铺开（均匀分布在轨道上）");
 
   // ── 拖回 high：同一套星空动画，但**慢一倍**（速度变化保留）
-  track(react).fire("onPointerMove", { clientX: internals.KNOB_RADIUS + H * (300 - 2 * internals.KNOB_RADIUS), pointerId: 1, buttons: 1 });
+  track(react).fire("onPointerMove", { clientX: internals.KNOB_INSET + H * (300 - 2 * internals.KNOB_INSET), pointerId: 1, buttons: 1 });
   await runFrames(ctx10);
   near(Number(react.find("root").style["--ces-energy"]), 0.5, "[10] 拖到 high：--ces-energy = 0.5");
   eq(visibleStarCount(react), 11, "[10] 拖到 high：11 颗星星");
@@ -1170,7 +1176,7 @@ section("18. 连续运动引擎：接线层（按下/拖动/松手/键盘只改�
     const I = ctx.internals;
     await pressOnly(ctx, 150); // 指针落在中间（不是档位点）
     await runFrames(ctx);
-    const pct = (150 - I.KNOB_RADIUS) / (300 - 2 * I.KNOB_RADIUS);
+    const pct = (150 - I.KNOB_INSET) / (300 - 2 * I.KNOB_INSET);
     eq(ctx.react.find("knob-motion").style.transform, knobTransform(I.clamp01(pct)), "[18] 拖动中追上指针后停在指针处（不跳回档位）");
   }
 
