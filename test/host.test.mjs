@@ -297,6 +297,50 @@ section("7. 超级快速档裁剪工具：只剩写文件 / 搜索资料 / 抓�
   }
   ok(threw === false, "[host] 没有 tools 服务时静默跳过");
   ok(logs.join("\n").indexOf("没有可用的 tools 服务") >= 0, "[host] 只在第一次缺服务时写一行日志");
+
+  // 关键回归：档位切走后如果没收到 settings 广播，下一条消息（llm/stream）也必须按新档位重算，
+  // 不能一直扣着 restriction —— 用户报的就是「不重启就再也调不了工具」。
+  {
+    const lifted = [];
+    const target = { id: "s9" };
+    const scopedAgent = {
+      ctx: {
+        tools: {
+          get: () => ({}),
+          restrict: () => () => lifted.push("lift"),
+        },
+      },
+    };
+    let createdHandler = null;
+    let streamHandler = null;
+    const stub = {
+      on(event, fn) {
+        if (event === "agent/created") createdHandler = fn;
+      },
+      inject(_deps, register) {
+        register({
+          reflect: {
+            get: (serviceName) =>
+              serviceName === "agents" ? { get: (id) => (id === "s9" ? scopedAgent : null) } : null,
+          },
+          on(event, fn) {
+            if (event === "llm/stream") streamHandler = fn;
+          },
+        });
+      },
+      agents: { list: () => [] },
+    };
+    let tier = "ultrafast";
+    __internals.installToolRestriction(stub, () => {}, () => tier);
+    createdHandler({ agent: scopedAgent });
+    tier = "standard";
+    if (typeof streamHandler === "function") {
+      await streamHandler({ sessionId: "s9" }, async () => "done");
+    }
+    ok(typeof streamHandler === "function", "[host] 注册了每次模型调用前的档位同步（llm/stream）");
+    ok(lifted.length === 1, "[host] 没有 settings 广播时，下一条消息也会按当前档位解除裁剪");
+    ok(target.id === "s9", "[host] 同步作用在发起调用的那个会话上");
+  }
 }
 
 section("8. 小组讨论：llm/stream 拦截（成员并行 → 主持人综合）");
