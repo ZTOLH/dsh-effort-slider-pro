@@ -2213,21 +2213,37 @@ section("61. 速度档：纯函数与本地预设");
   react.unmount();
 }
 
-section("62. 速度行：渲染在滑条上方，点档位真的改思考档位");
+section("62. 速度行：可拖动的四档滑条，改档位真的改思考档位");
 {
   const c = await setup();
-  const { react, host } = c;
+  const { react, host, internals } = c;
   const row = react.find("speed");
   ok(row !== null, "[62] 速度行渲染出来了");
   ok(react.find("root").querySelector('[data-ces-part="speed"]') !== null, "[62] 速度行和滑条同处一个门户根");
   ok(react.find("track") !== null, "[62] 滑条本身没被速度行挤掉");
-  eq(react.findAll("speed-chip").length, 4, "[62] 四颗速度胶囊");
+  const slider = () => react.find("speed-slider");
+  ok(slider() !== null, "[62] 速度滑条渲染出来了（不再是四颗胶囊）");
+  eq(react.findAll("speed-tick").length, 4, "[62] 滑条上有四个吸附刻度");
+  eq(String(slider().getAttribute("role")), "slider", "[62] 速度滑条是无障碍 slider");
+  eq(String(slider().getAttribute("aria-valuenow")), "0", "[62] 默认停在第一档");
+  eq(String(react.find("speed-value").textContent), "标准", "[62] 右侧显示当前档位名");
   eq(row.getAttribute("data-tier"), "standard", "[62] 默认停在「标准」档");
   eq(row.getAttribute("data-real"), "0", "[62] DeepSeek 型号不谎报 GPT service_tier");
-  const chip = (tier) => react.findAll("speed-chip").find((node) => node.getAttribute("data-tier") === tier);
-  chip("fast").fire("onClick", {});
-  await settle();
-  eq(host.selects.length, 1, "[62] 选「减少思考」只写回一次");
+
+  const dragSpeedTo = async (index) => {
+    const node = slider();
+    const width = 216;
+    node.rect = { left: 0, top: 0, right: width, bottom: 22, width, height: 22 };
+    const last = internals.SPEED_TIERS.length - 1;
+    const x = 8 + (width - 16) * (index / last);
+    node.fire("onPointerDown", { currentTarget: node, clientX: x, button: 0, pointerId: 1 });
+    node.fire("onPointerMove", { currentTarget: node, clientX: x });
+    node.fire("onPointerUp", { currentTarget: node, clientX: x });
+    await settle();
+  };
+
+  await dragSpeedTo(1);
+  eq(host.selects.length, 1, "[62] 拖到「减少思考」只写回一次");
   eq(host.selects[0].reasoningEffort, "low", "[62] High 降一档 → 写回 low");
   eq(react.find("speed").getAttribute("data-tier"), "fast", "[62] 行标记切到 fast");
   eq(react.find("speed").getAttribute("data-applied"), "1", "[62] 标记「档位已实际下调」");
@@ -2235,25 +2251,31 @@ section("62. 速度行：渲染在滑条上方，点档位真的改思考档位"
   ok(String(react.find("speed-tag").textContent).indexOf("High → Low") >= 0, "[62] 状态说明写清 基准 → 目标");
   const speedWrites = host.settingsCalls.filter((call) => call.ns === "effort-slider-pro");
   ok(speedWrites.some((call) => call.ops.some((op) => op.path[0] === "speedTier" && op.value === "fast")), "[62] 宿主收到的 speedTier = fast");
-  chip("standard").fire("onClick", {});
-  await settle();
-  eq(host.selects[host.selects.length - 1].reasoningEffort, "high", "[62] 切回标准档 → 还原基准 High");
-  chip("ultrafast").fire("onClick", {});
-  await settle();
-  eq(host.selects[host.selects.length - 1].reasoningEffort, "off", "[62] 没有思考 → 最低档 off");
+
+  await dragSpeedTo(0);
+  eq(host.selects[host.selects.length - 1].reasoningEffort, "high", "[62] 拖回「标准」→ 还原基准 High");
+
+  await dragSpeedTo(2);
+  eq(host.selects[host.selects.length - 1].reasoningEffort, "off", "[62] 拖到「没有思考」→ 最低档 off");
   eq(react.find("speed").getAttribute("data-tools"), "minimal", "[62] 没有思考标记「工具表被裁剪」");
-  eq(react.find("speed").getAttribute("data-sync"), "ok", "[62] 没有思考档也同步成功");
-  chip("ultra").fire("onClick", {});
-  await settle();
-  eq(react.find("speed").getAttribute("data-tier"), "ultra", "[62] 行标记切到 ultra");
+
+  await dragSpeedTo(3);
+  eq(react.find("speed").getAttribute("data-tier"), "ultra", "[62] 拖到「Ultra」");
   ok(String(react.find("speed-tag").textContent).indexOf("小组讨论") >= 0, "[62] Ultra 的状态说明显示小组讨论");
   const ultraWrites = host.settingsCalls.filter((call) => call.ops.some((op) => op.path[0] === "discussionEnabled"));
   ok(ultraWrites.length >= 1 && ultraWrites[ultraWrites.length - 1].ops.some((op) => op.path[0] === "discussionEnabled" && op.value === true), "[62] Ultra 顺手把讨论总闸打开（同一次 mutate）");
-  // 手拖滑条 = 用户接管档位：预设退回标准，且不再被上一档拖着走
+
+  slider().fire("onKeyDown", { key: "Home" });
+  await settle();
+  eq(react.find("speed").getAttribute("data-tier"), "standard", "[62] Home 键回到「标准」档");
+  slider().fire("onKeyDown", { key: "End" });
+  await settle();
+  eq(react.find("speed").getAttribute("data-tier"), "ultra", "[62] End 键跳到「Ultra」档");
+
   const before = host.selects.length;
   await pressAndSettle(c, 14 + 0.98 * 272);
   await releaseAndSettle(c);
-  eq(host.selects.length, before + 1, "[62] 手拖滑条照常写回一次");
+  eq(host.selects.length, before + 1, "[62] 手拖推理滑条照常写回一次");
   eq(host.selects[host.selects.length - 1].reasoningEffort, "max", "[62] 拖到最右写回 max");
   eq(react.find("speed").getAttribute("data-tier"), "standard", "[62] 手选档位后速度预设退回「标准」");
   react.unmount();

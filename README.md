@@ -32,7 +32,7 @@ Ultra 档由宿主直接召唤多个模型「先分工 → 各自作答 → 综�
 
 ### ② 速度四档：真的改请求
 
-滑条上方一排胶囊，选档立刻生效：
+滑条上方是一条**水平可拖动的速度滑条**（四档等距吸附，也可点、可键盘 ←/→、Home/End），松手或点击立刻生效：
 
 | 档位 | 思考档位 | 宿主侧动作 |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Ultra 档由宿主直接召唤多个模型「先分工 → 各自作答 → 综�
 - **基准档防棘轮**：基准档记在「你手选档位」的那一刻。减少思考 → 没有思考 → 减少思考，最终仍是 High → Low，不会一路往下掉。
 - **手动拖滑条 = 你接管**：速度档自动回「标准」，并把新档记为基准。
 - **不发 `service_tier`**：DSH 的 LLM 适配层没有这个字段，本插件不会假装已经加速服务端队列；档位只动思考强度与宿主行为。
-- **降档照常、收紧失败要说**：客户端把档位写进宿主 volatile Config（命名空间 `effort-slider-pro`）；宿主同步失败时降档仍然发生，胶囊旁显示「· 未同步」并在悬停说明里给出原因。
+- **降档照常、收紧失败要说**：客户端把档位写进宿主 volatile Config（命名空间 `effort-slider-pro`）；宿主同步失败时降档仍然发生，档位名旁显示「· 未同步」并在悬停说明里给出原因。
 - **没有思考是硬裁剪**：`tools.restrict({ allow })` 是 per-agent 挂的，模型**看不到** `bash`、`read`、`edit`、`grep`、子代理、待办等工具（不是调用被拒，是根本不出现在工具表里）。退出该档立刻摘掉限制。
 
 ### ③ Ultra 小组讨论
@@ -96,6 +96,8 @@ plugin_manager install_bundle target "<本目录绝对路径>"
 **装完必须完全退出并重开 DSH Desktop**（关窗口不够，要退出进程）：客户端产物只在启动时被扫进 `window.__DSH_BOOT__`，热重载不会加载它。
 
 Windows ZIP 版：解压到要长期保留的目录，双击 `install.cmd`（`install-profile.ps1` 的包装器）。脚本会备份 profile 的 `package.json`（带时间戳）、加一条 `link:` 依赖、把包名追加进 `dsh.profile.bundles`、在 `node_modules` 下建 Junction/SymbolicLink，并校验哈希后**原子替换**，任一步失败回滚。参数：`-Profile`（默认 desktop）、`-DshHome`、`-PluginDir`、`-Uninstall`、`-WhatIf`。装完同样要完全退出重开。
+装完如果模型菜单里**没有滑条、也没有速度行**，说明插件没被加载：多半是 profile 的 `node_modules` 链接被依赖同步清掉了。运行 `repair-profile.ps1`（或双击仓库里的同名脚本）一键补回：重建 Junction、补齐 `package.json` 的依赖与 bundles、把 importer 条目写进 `pnpm-lock.yaml`（缺这一条，pnpm 管理的 profile 下次启动时会把链接当「多余依赖」删掉）。脚本幂等、可反复运行；修完刷新窗口即可。
+
 
 > **与旧插件共存：请先停用。** `dsh-codex-effort-slider`、`dsh-think-speed` 以及它们的 fork / 魔改版都在抢「推理等级」同一行 —— 各自会插入容器、加高该行，并在自己失效时 `detach`；本包的单实例守卫已改名成 `__efsProActiveSliderOwner`（不再和旧包抢同一个窗口变量），所以两边同时启用时**很可能同时出现两条滑条**、互相推挤行高。在插件面板停用旧的，或 `plugin_manager remove_bundle target "<旧包名>"`，重开后再启用本包。
 
@@ -128,6 +130,7 @@ Windows ZIP 版：解压到要长期保留的目录，双击 `install.cmd`（`in
 
 ## 排查
 
+- **模型菜单里没有滑条、也没有速度行**：插件根本没被加载，不是渲染问题。先看 `<profile>\node_modules\dsh-effort-slider-pro` 还在不在（被依赖同步清掉是最常见原因），再运行 `repair-profile.ps1`：重建链接并把 `pnpm-lock.yaml` 的 importer 条目补上；`plugin_manager list_bundles` 里该包应出现 `rows`，`list_plugins` 里应有 `include:effort-slider-pro` 且 `fiberPhase: active`。
 - **胶囊一直显示「· 未同步」**：宿主没把本插件的 Config 投影出来。确认命名空间是 `effort-slider-pro`，并检查插件加载器是否只认 default 导出 —— `Config` 必须同时挂在 default 上（`export default { apply, Config }`），否则宿主看到 `absent`，设置永远同步不过去。
 - **滑条不出现 / 菜单多行兼容**：先确认官方模型菜单里「推理等级」那一行还在、文案没改；在滑条上右键「复制诊断」看锚点查找结果；日志前缀 `[dsh-effort-slider-pro]` 会写明定位失败。认不出时是静默 fail-open，不会弹错。
 - **日志前缀 `[dsh-effort-slider-pro]`**：讨论全员无产出、成员补位、本轮跳过、配置缺失都在这里。
