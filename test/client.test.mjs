@@ -2288,8 +2288,54 @@ section("63. 小组讨论：侧边栏一行 + 设置面板");
     .find((node) => String(node.textContent).indexOf("返回") >= 0);
   ok(backButton !== undefined, "[63] 面板上有返回按钮");
   backButton.fire("onClick", {});
-  eq(host.panels[host.panels.length - 1], null, "[63] 返回按钮把主面板关掉（selectPanel(null)）");
-  react.unmount();
+ eq(host.panels[host.panels.length - 1], null, "[63] 返回按钮把主面板关掉（selectPanel(null)）");
+ react.unmount();
+}
+
+section("64. 旧键迁移：settings / presets / tiers 只读旧键、写回新键");
+{
+  function memoryStorage(initial) {
+    const map = new Map(Object.entries(initial || {}));
+    return {
+      getItem(key) { return map.has(key) ? map.get(key) : null; },
+      setItem(key, value) { map.set(key, String(value)); },
+      removeItem(key) { map.delete(key); },
+    };
+  }
+  const bundle = loadBundle(BUNDLE, createDocument(), {});
+  const internals = bundle.plugin.__internals;
+  const settingsLegacy = JSON.stringify({ v: 3, motion: "fast", reachedTicks: "dim", particleShape: "diamond", startColor: "#123456" });
+  const globalStore = memoryStorage({ "dsh-codex-effort-slider.settings": settingsLegacy });
+  const previousDescriptor = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+  Object.defineProperty(globalThis, "localStorage", { value: globalStore, configurable: true, writable: true });
+  try {
+    const migrated = internals.readSettings();
+    eq(migrated.motion, "fast", "[64] 旧 settings 键的动画设置被搬过来");
+    eq(migrated.particleShape, "diamond", "[64] 旧 settings 键的粒子形状被搬过来");
+    eq(migrated.startColor, "#123456", "[64] 旧 settings 键的颜色被搬过来");
+    eq(migrated.reachedTicks, "dim", "[64] 旧 settings 键的刻度样式被搬过来");
+    internals.writeSettings({ motion: "smooth" });
+    const written = globalStore.getItem("dsh-effort-slider-pro.settings");
+    ok(written !== null, "[64] 保存写回新键");
+    eq(JSON.parse(written).motion, "smooth", "[64] 新键里是新值");
+    eq(globalStore.getItem("dsh-codex-effort-slider.settings"), settingsLegacy, "[64] 旧 settings 键保持原样（只读迁移）");
+  } finally {
+    if (previousDescriptor) Object.defineProperty(globalThis, "localStorage", previousDescriptor);
+    else delete globalThis.localStorage;
+  }
+  const presetStore = memoryStorage({
+    "dsh-think-speed.presets": JSON.stringify({ "p\u0000old": { tier: "fast", base: "high" } }),
+    "dsh-think-speed.tiers": JSON.stringify({ "p\u0000legacy": "ultrafast" }),
+    "dsh-effort-slider-pro.presets": JSON.stringify({ "p\u0000both": { tier: "ultra", base: "low" } }),
+  });
+  bundle.window.localStorage = presetStore;
+  eq(JSON.stringify(internals.presetFor("p\u0000old")), JSON.stringify({ tier: "fast", base: "high" }), "[64] 旧 presets 键被合并进来");
+  eq(JSON.stringify(internals.presetFor("p\u0000legacy")), JSON.stringify({ tier: "ultrafast", base: null }), "[64] 更旧的 tiers 键迁成无基准预设");
+  eq(internals.presetFor("p\u0000both").tier, "ultra", "[64] 新键优先于旧键");
+  internals.writePreset("p\u0000new", "fast", "high");
+  const persisted = JSON.parse(presetStore.getItem("dsh-effort-slider-pro.presets"));
+  eq(persisted["p\u0000new"].tier, "fast", "[64] 预设写回新键");
+  eq(JSON.parse(presetStore.getItem("dsh-think-speed.presets"))["p\u0000old"].tier, "fast", "[64] 旧 presets 键保持原样");
 }
 
 console.log(`\n${failed === 0 ? "全部通过 ✅" : "有失败 ❌"} （${passed} 项通过，${failed} 项失败）`);
