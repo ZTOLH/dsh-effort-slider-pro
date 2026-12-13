@@ -10,6 +10,8 @@ Ultra 档由宿主直接召唤多个模型「先分工 → 各自作答 → 综�
 >
 > 两份上游均为 MIT；版权行与许可出处见 [NOTICE](NOTICE)，完整名单见 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
 
+![滑条外观：四档手感、三色渐变、星尘粒子](preview/screenshots/v2-slider-gallery.png)
+
 ## 功能总览
 
 ### ① 推理等级滑条（外观与交互来自 2.0.4）
