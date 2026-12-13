@@ -1,0 +1,81 @@
+{
+  "name": "dsh-effort-slider-pro",
+  "version": "3.0.0",
+  "icon": "./icon.png",
+  "description": "Codex 风格推理等级滑条 + 标准 / 减少思考 / 没有思考 / Ultra 小组讨论：把 DSH 模型菜单的「推理等级」换成可拖动的连续滑条（三色渐变、粒子、四档手感），同一行再加真实生效的速度档与 Ultra 多模型讨论，侧边栏「更多」里有小组讨论设置页 / A Codex-style reasoning-effort slider plus Standard / Reduce thinking / No thinking / Ultra group discussion for DeepSeek Harness, with a sidebar settings page for the discussion.",
+  "license": "MIT",
+  "author": "Microqian2th",
+  "contributors": [
+    {
+      "name": "ZTOLH",
+      "url": "https://github.com/ZTOLH",
+      "comment": "dsh-think-speed 1.11.0 的改编：速度四档（标准 / 减少思考 / 没有思考 / Ultra）、Ultra 小组讨论与小组讨论设置页"
+    },
+    {
+      "name": "DeepSeek Harness · lead",
+      "comment": "3.0.0 合并与再造：上游 2.0.4 的外观引擎与 dsh-think-speed 的宿主通道合流，合并设计、审阅与发布"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZTOLH/dsh-effort-slider-pro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZTOLH/dsh-effort-slider-pro/issues"
+  },
+  "homepage": "https://github.com/ZTOLH/dsh-effort-slider-pro#readme",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "reasoning-effort",
+    "slider",
+    "ui",
+    "codex",
+    "chatgpt",
+    "think-speed",
+    "speed-tier",
+    "group-discussion",
+    "ultra",
+    "multi-model"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "icon.png",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "vendor",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "CONTRIBUTORS.md",
+    "test",
+    "preview",
+    "screenshots.json",
+    "install-profile.ps1",
+    "install.cmd"
+  ],
+  "scripts": {
+    "test": "node test/client.test.mjs && node test/host.test.mjs",
+    "preview": "node preview/make-preview.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

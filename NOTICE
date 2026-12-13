@@ -1,0 +1,26 @@
+# NOTICE
+
+dsh-effort-slider-pro 3.0.0 是把两份 **MIT 许可**的作品合并、改造后的衍生作品。以下版权行与许可出处必须随本包一起保留。
+
+## 来源一：dsh-codex-effort-slider 2.0.4
+
+- 版权行：`Copyright (c) 2026 dsh-codex-effort-slider contributors`
+- 作者与维护者：Microqian2th
+- 仓库：https://github.com/Microqian2th/dsh-codex-effort-slider
+- 发行页：https://github.com/Microqian2th/dsh-codex-effort-slider/releases
+- 许可证：MIT。全文见本包 `LICENSE`（即上游原文），上游副本见其仓库的 `LICENSE` 文件。
+- 并入的内容：推理等级滑条与官方模型菜单的 DOM 桥、连续运动引擎与四档手感、三色渐变/星尘/粒子特效、自绘外观设置面板（右键 / 长按 / Shift+F10）、Auto 装饰模式、收起态模型按钮联动、`preview/` 离线试玩页、安装脚本与离线测试台。
+
+## 来源二：dsh-think-speed 1.11.0
+
+- 版权行：沿用上游 `Copyright (c) 2026 dsh-codex-effort-slider contributors`（该改编项目的 `LICENSE` 未另行声明版权人）
+- 改编与维护：ZTOLH（https://github.com/ZTOLH）
+- 仓库：https://github.com/ZTOLH/dsh-think-speed
+- 许可证：MIT（同上，全文见本包 `LICENSE`）
+- 并入的内容：速度四档（标准 / 减少思考 / 没有思考 / Ultra）与降档规则、基准档防棘轮、速度档的宿主同步、系统提示词段落、工具调用预算提醒、没有思考档的工具表裁剪、Ultra 强制小组讨论（Lead 分工 / 成员并行 / 失败补位 / 冷却台账 / 工具调用透传）、智能体团队让位、小组讨论设置页（侧边栏「更多」）。
+
+## 本包
+
+- 合并与再造：dsh-effort-slider-pro 3.0.0（2026，ZTOLH）。合并、去重与新增部分同样以 MIT 发布。
+- 再分发要求：保留本包 `LICENSE` 的版权行与许可全文，并保留本 `NOTICE` 中对两份来源的说明；不得用原作者名义为衍生作品背书。
+- 担保：两份上游均按 MIT「AS IS」提供，不对本衍生作品作任何担保。

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Thinking & Speed Pro",
+    "description": "A Codex-style reasoning-effort slider plus Standard / Reduce thinking / No thinking / Ultra group discussion for DeepSeek Harness. The slider replaces the official reasoning-effort row with a draggable continuous control: three-colour gradient, four motion feels, particle shapes and four stackable effects, three tick styles, a model-button ring, and an Auto decoration mode; right-click, long-press or Shift+F10 opens the appearance panel. All four speed tiers really act on the request: Reduce thinking and No thinking lower the reasoning effort and make the host tighten this turn's tool budget, No thinking also trims the tool set to writing text files, web search and web fetch; Ultra makes the host summon several models to plan, answer in parallel and synthesise, with member replies collapsed inside the reasoning block. Sidebar More -> Group discussion sets enablement, forced discussion, size (2-20, 2-6 in high precision) and precision. Merged from dsh-codex-effort-slider 2.0.4 and dsh-think-speed 1.11.0, both MIT."
+  }
+}
