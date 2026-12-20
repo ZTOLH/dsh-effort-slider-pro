@@ -1,12 +1,12 @@
 # dsh-effort-slider-pro
 
-**一条 Codex 风格的推理等级滑条，加一排真正生效的速度档：标准 / 减少思考 / 没有思考 / Ultra。**
+**一条 Codex 风格的推理等级滑条，加一排真正生效的速度档：标准 / Fast Mode（原生快速通道） / 减少思考 / 没有思考 / Ultra。**
 Ultra 档由宿主直接召唤多个模型「先分工 → 各自作答 → 综合」，所有控件都长在 DSH 输入框的模型菜单里，外观设置右键即开。
 
 > 本包是两份 MIT 作品的合并版（3.0.0）：
 >
 > - **[dsh-codex-effort-slider](https://github.com/Microqian2th/dsh-codex-effort-slider) 2.0.4**（Microqian2th）—— 滑条本体、运动引擎、配色与星尘、外观设置面板、Auto 装饰模式、离线试玩页。
-> - **[dsh-think-speed](https://github.com/ZTOLH/dsh-think-speed) 1.11.0**（ZTOLH）—— 速度四档、宿主五条通道、Ultra 强制小组讨论、小组讨论设置页。
+> - **[dsh-think-speed](https://github.com/ZTOLH/dsh-think-speed) 1.11.0**（ZTOLH）—— 速度五档（含 Fast Mode）、宿主六条通道、Ultra 强制小组讨论、小组讨论设置页。
 >
 > 两份上游均为 MIT；版权行与许可出处见 [NOTICE](NOTICE)，完整名单见 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
 
@@ -36,20 +36,21 @@ Ultra 档由宿主直接召唤多个模型「先分工 → 各自作答 → 综�
 - **档位自动适配**：模型没声明 `defaultEffort` 时，官方菜单里的「Default」会补成一格「默认」，选中它**不发送** `reasoningEffort`；模型完全没有推理能力则**不注入滑条**（fail-open，官方菜单原样）。
 - **零写回拖动**：拖动期只用 CSS 伪元素改预览文字，不触发宿主整树重渲染；席位查询限定在当前 composer 子树内（上游 PR #32）。
 
-### ② 速度四档：真的改请求
+### ② 速度五档：真的改请求
 
-滑条上方是一条**水平可拖动的速度滑条**（四档等距吸附，也可点、可键盘 ←/→、Home/End），松手或点击立刻生效：
+滑条上方是一条**水平可拖动的速度滑条**（五档等距吸附，也可点、可键盘 ←/→、Home/End），松手或点击立刻生效：
 
 | 档位 | 思考档位 | 宿主侧动作 |
 | --- | --- | --- |
 | 标准 | 不动（保持你手选的档） | 不注入提示词、不设预算、不动工具表 |
+| Fast Mode | 不动 | 宿主回环代理只对 TeamoRouter 的 7 个 GPT 模型在请求体加 `service_tier="fast"`（见下方 Fast Mode 一节） |
 | 减少思考 | 降一档（如 High → Low；已在最低真实档则不动） | 注入「少调工具、能答就答」提示词；本轮第 6 次工具调用提醒收尾、第 10 次要求立刻作答 |
 | 没有思考 | 落到最低**真实**声明档（不会落到「默认」伪档） | 更严格的提示词；第 3 次提醒、第 6 次要求立刻作答；**工具表裁到只剩 `write` / `web_search` / `web_fetch`** |
 | Ultra | 不改档位，按你手选的档跑 | 小组讨论（见下节） |
 
 - **基准档防棘轮**：基准档记在「你手选档位」的那一刻。减少思考 → 没有思考 → 减少思考，最终仍是 High → Low，不会一路往下掉。
 - **手动拖滑条 = 你接管**：速度档自动回「标准」，并把新档记为基准。
-- **不发 `service_tier`**：DSH 的 LLM 适配层没有这个字段，本插件不会假装已经加速服务端队列；档位只动思考强度与宿主行为。
+- **Fast Mode 之外不发 `service_tier`**：减少思考 / 没有思考 / Ultra 只动思考强度与宿主行为；原生加速字段只有 Fast Mode 会发，而且只发给白名单里的 TeamoRouter GPT。
 - **降档照常、收紧失败要说**：客户端把档位写进宿主 volatile Config（命名空间 `effort-slider-pro`）；宿主同步失败时降档仍然发生，档位名旁显示「· 未同步」并在悬停说明里给出原因。
 - **没有思考是硬裁剪**：`tools.restrict({ allow })` 是 per-agent 挂的，模型**看不到** `bash`、`read`、`edit`、`grep`、子代理、待办等工具（不是调用被拒，是根本不出现在工具表里）。退出该档立刻摘掉限制。
 
@@ -81,17 +82,38 @@ Ultra 档由宿主直接召唤多个模型「先分工 → 各自作答 → 综�
 
 设置写进宿主 volatile Config，**不用重启**，下一次提问即生效。
 
-### ⑤ 宿主五条通道
+### ⑤ 宿主六条通道
 
 | # | 通道 | 何时生效 | 落点 |
 | --- | --- | --- | --- |
+| 0 | Fast Mode 回环代理 | Fast Mode 且模型在白名单 | `127.0.0.1:17843` 转发 TeamoRouter `/v1/*`，只对白名单模型注入 `service_tier="fast"` |
 | 1 | 系统提示词段落 | 减少思考 / 没有思考 | 按档注入「少调工具、能答就答」段落；标准与 Ultra 不注入 |
 | 2 | 工具调用预算 | 同上两档 | 本轮第 N 次工具调用后注入一条提醒（6/10 与 3/6） |
 | 3 | 工具表裁剪 | 没有思考 | per-agent `tools.restrict`，白名单与宿主已注册工具求交，缺哪个跳过哪个 |
 | 4 | 讨论拦截 | Ultra 且讨论开启 | `llm/stream` 把一次请求改写成「分工 → 并行 → 综合」 |
 | 5 | 团队提示词 | Ultra 且装了智能体团队 | 注入团队协作段落；关掉强制讨论后这一轮交给团队 |
 
-五条各自 `try/catch`、互相独立：任一条挂掉只写一行日志，不影响其它通道，也不让控件消失。设置变更通过 `settings/document-updated`（`ns = effort-slider-pro`）得知，不轮询。
+六条各自 `try/catch`、互相独立：任一条挂掉只写一行日志，不影响其它通道，也不让控件消失。设置变更通过 `settings/document-updated`（`ns = effort-slider-pro`）得知，不轮询。
+
+## Fast Mode（v3.1.0，原生快速通道）
+
+DSH 的 LLM 适配层不会发送 OpenAI 的 `service_tier`，而 TeamoRouter 接受它。本版在宿主侧加了一个**仅回环**的小代理来补这一层：
+
+1. 代理固定监听 `127.0.0.1:17843`，只把 `/v1/*` 原样转发到 `https://api.teamorouter.ai/v1`；
+2. 只有当速度档 = **Fast Mode**、且模型在白名单里时，才在 `chat/completions` / `responses` 请求体最外层写入 `service_tier: "fast"`；
+3. 其它档位、其它模型、其它端点一律原样透传（不改消息、不动 `reasoning`）。
+
+**启用步骤**：把 TeamoRouter 提供商的 API 地址改成回环地址（不能省，否则请求不经过代理）：
+
+```text
+https://api.teamorouter.ai/v1  →  http://127.0.0.1:17843/v1
+```
+
+- 白名单（7 个真实模型 ID，不含带后缀的定价 SKU）：`gpt-5.6-sol`、`gpt-6-sol`、`gpt-6-astra`、`gpt-6.1-sol`、`gpt-6.2-sol`、`gpt-6.2-astra`、`gpt-6.3-astra`。
+- Chat Completions 与 Responses 两种协议都支持；**Anthropic Messages 通道没有接入**。
+- 健康与诊断：`GET http://127.0.0.1:17843/__dsh_fastmode/health`，看 `tier`、`fastActive`、`lastRequest.injected`、`upstreamServiceTier`；**不含 API Key 与请求体**。
+- 端口被占（`EADDRINUSE`）时代理不启动，只写一行日志，其它速度档照常工作。
+- **以服务端为准**：网关接受 `service_tier="fast"`，但实测响应里的 `service_tier` 仍可能回到 `default`；是否真的分配到优先容量、按什么价格计费，以 TeamoRouter 的响应与账单为准。本插件不承诺「已经加速」。
 
 ## 安装
 
@@ -127,7 +149,7 @@ Windows ZIP 版：解压到要长期保留的目录，双击 `install.cmd`（`in
 - **减少思考是牺牲深度换速度**：思考档位真的降了，不只是标签。
 - **预算提醒是建议不是硬限制**：模型仍可继续调工具；只有没有思考档是硬裁剪。真要硬拦截得用 `tools/pre-execute` 做 block，本插件没这么做（避免把任务卡死）。
 - **没有思考档干不了重活**：只剩写文件 / 搜索 / 抓网页，读文件、跑命令、改已有文件都做不了；白名单在 `lib/index.js` 顶部的 `ULTRAFAST_TOOLS`。
-- **不发 `service_tier`**：DSH 适配层没有该字段，本插件不会加速服务端队列，也不冒充已生效。
+- **Fast Mode 需要改 baseURL**：把提供商地址指向回环代理才生效；Anthropic Messages 通道未接入；上游即使接受 `service_tier="fast"`，响应也可能回到 `default`，不冒充已生效。
 - **Ultra 高精度更贵**：成员走当前所有在跑模型（含付费线路）；免费成员依赖本机 Bun，且可能被上游 429 / 地区策略拦住。
 - **成员回答截断到 1200 字**；讨论的成员调用 `maxTokens` 较小，长答案主要靠主持人综合。
 - **强制讨论开启时智能体团队拿不到这一轮**：想用团队后端，去设置页关掉「强制讨论」。
@@ -139,6 +161,7 @@ Windows ZIP 版：解压到要长期保留的目录，双击 `install.cmd`（`in
 - **模型菜单里没有滑条、也没有速度行**：插件根本没被加载，不是渲染问题。先看 `<profile>\node_modules\dsh-effort-slider-pro` 还在不在（被依赖同步清掉是最常见原因），再运行 `repair-profile.ps1`：重建链接并把 `pnpm-lock.yaml` 的 importer 条目补上；`plugin_manager list_bundles` 里该包应出现 `rows`，`list_plugins` 里应有 `include:effort-slider-pro` 且 `fiberPhase: active`。
 - **胶囊一直显示「· 未同步」**：宿主没把本插件的 Config 投影出来。确认命名空间是 `effort-slider-pro`，并检查插件加载器是否只认 default 导出 —— `Config` 必须同时挂在 default 上（`export default { apply, Config }`），否则宿主看到 `absent`，设置永远同步不过去。
 - **滑条不出现 / 菜单多行兼容**：先确认官方模型菜单里「推理等级」那一行还在、文案没改；在滑条上右键「复制诊断」看锚点查找结果；日志前缀 `[dsh-effort-slider-pro]` 会写明定位失败。认不出时是静默 fail-open，不会弹错。
+- **Fast Mode 没反应**：先确认提供商 API 地址是 `http://127.0.0.1:17843/v1`；`GET http://127.0.0.1:17843/__dsh_fastmode/health` 应返回 `ok: true`，`lastRequest.injected` 为 `true`，`upstreamServiceTier` 是服务端真实档位。端口 17843 被占时代理不启动，其它速度档不受影响。
 - **日志前缀 `[dsh-effort-slider-pro]`**：讨论全员无产出、成员补位、本轮跳过、配置缺失都在这里。
 - **`MEMBER_COOLDOWN_MS`**：成员冷却时长，在 `lib/index.js` 顶部，默认 `10 * 60 * 1000`（10 分钟）；排障时可临时调小，但别设 0（会让掉线成员每轮重试）。
 - **`ULTRAFAST_TOOLS`**：没有思考档的工具白名单（`lib/index.js` 顶部，默认 `write` / `web_search` / `web_fetch`）；想加 `read` 改一行。
@@ -151,12 +174,13 @@ Windows ZIP 版：解压到要长期保留的目录，双击 `install.cmd`（`in
 
 ```text
 node test/client.test.mjs   # 客户端：假 DOM + 假官方菜单 + 假宿主 + 真产物
-node test/host.test.mjs     # 宿主：假 ctx，五条通道 + 小组讨论 + 迁移
-npm test                    # 上面两个都跑
+node test/host.test.mjs     # 宿主：假 ctx，六条通道 + 小组讨论 + 迁移
+node test/fast-proxy.test.mjs # Fast Mode 代理纯函数：白名单 / 注入 / 透传
+npm test                    # 上面三个都跑
 npm run preview             # 生成离线试玩页 preview/panel.html
 ```
 
-测试台 `test/harness.mjs` 自带假 DOM、保状态的 React 桩、假官方菜单与假宿主，能在没有真 React / 真 app.asar 的环境里跑真产物。重点覆盖：只动那一行与逐个还原、认不出锚点时 fail-open、拖动写回与限频/在途合并、键盘可达、速度档降档与基准档、没有思考档裁剪、Ultra 分工与补位与冷却、团队让位、设置迁移。
+测试台 `test/harness.mjs` 自带假 DOM、保状态的 React 桩、假官方菜单与假宿主，能在没有真 React / 真 app.asar 的环境里跑真产物。重点覆盖：只动那一行与逐个还原、认不出锚点时 fail-open、拖动写回与限频/在途合并、键盘可达、速度档降档与基准档、没有思考档裁剪、Ultra 分工与补位与冷却、团队让位、设置迁移、Fast Mode 白名单注入与整体透传。
 
 发布物：`cordis.patch.yml` 在 cordis 树根插一行 `effort-slider-pro`，配合 `dsh.client = { platform: web, immediately: true }` 让客户端 bundle 无需等首帧。
 

@@ -1,4 +1,4 @@
-﻿<#
+<#
   把本插件装进某个 DSH profile（默认 desktop）。
 
   为什么需要它：`desktop` 是 Electron 应用保留的 profile，命令行 `dsh plugin --profile desktop …`
@@ -154,5 +154,5 @@ if ($Uninstall) {
   Write-Host "`n卸载完成。完全退出并重开 DSH Desktop 后生效。`n" -ForegroundColor Green
 } else {
   Write-Host "`n安装完成 ✅  现在**完全退出并重开** DSH Desktop（关窗口不够，要退出进程）。" -ForegroundColor Green
-  Write-Host "重开后打开模型菜单：『推理等级』那一行下面会出现滑条，滑条上方是速度四档（标准 / 减少思考 / 没有思考 / Ultra）。`n"
+  Write-Host "重开后打开模型菜单：『推理等级』那一行下面会出现滑条，滑条上方是速度五档（标准 / Fast Mode / 减少思考 / 没有思考 / Ultra）。`n"
 }

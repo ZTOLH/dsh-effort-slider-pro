@@ -2177,7 +2177,7 @@ section("60. 拖动位置和星点更新频率独立");
 section("61. 速度档：纯函数与本地预设");
 {
   const { internals, react } = await setup();
-  eq(internals.SPEED_TIERS.map((tier) => tier.id).join(","), "standard,fast,ultrafast,ultra", "[61] 四档速度（标准/减少思考/没有思考/Ultra）");
+  eq(internals.SPEED_TIERS.map((tier) => tier.id).join(","), "standard,fastmode,fast,ultrafast,ultra", "[61] 五档速度（标准/Fast Mode/减少思考/没有思考/Ultra）");
   eq(internals.SPEED_HOST_NAMESPACE, "effort-slider-pro", "[61] 宿主命名空间 = cordis 条目 id");
   eq(internals.presetTargetIndex(2, "fast", 4, 0), 1, "[61] 减少思考 = 基准降一档");
   eq(internals.presetTargetIndex(0, "fast", 4, 0), 0, "[61] 已在最低档时不再往下掉");
@@ -2213,7 +2213,7 @@ section("61. 速度档：纯函数与本地预设");
   react.unmount();
 }
 
-section("62. 速度行：可拖动的四档滑条，改档位真的改思考档位");
+section("62. 速度行：可拖动的五档滑条，改档位真的改思考档位");
 {
   const c = await setup();
   const { react, host, internals } = c;
@@ -2223,7 +2223,7 @@ section("62. 速度行：可拖动的四档滑条，改档位真的改思考档�
   ok(react.find("track") !== null, "[62] 滑条本身没被速度行挤掉");
   const slider = () => react.find("speed-slider");
   ok(slider() !== null, "[62] 速度滑条渲染出来了（不再是四颗胶囊）");
-  eq(react.findAll("speed-tick").length, 4, "[62] 滑条上有四个吸附刻度");
+  eq(react.findAll("speed-tick").length, 5, "[62] 滑条上有五个吸附刻度");
   eq(String(slider().getAttribute("role")), "slider", "[62] 速度滑条是无障碍 slider");
   eq(String(slider().getAttribute("aria-valuenow")), "0", "[62] 默认停在第一档");
   eq(String(react.find("speed-value").textContent), "标准", "[62] 右侧显示当前档位名");
@@ -2242,7 +2242,8 @@ section("62. 速度行：可拖动的四档滑条，改档位真的改思考档�
     await settle();
   };
 
-  await dragSpeedTo(1);
+  const tierIndex = (id) => internals.SPEED_TIERS.findIndex((tier) => tier.id === id);
+  await dragSpeedTo(tierIndex("fast"));
   eq(host.selects.length, 1, "[62] 拖到「减少思考」只写回一次");
   eq(host.selects[0].reasoningEffort, "low", "[62] High 降一档 → 写回 low");
   eq(react.find("speed").getAttribute("data-tier"), "fast", "[62] 行标记切到 fast");
@@ -2255,11 +2256,11 @@ section("62. 速度行：可拖动的四档滑条，改档位真的改思考档�
   await dragSpeedTo(0);
   eq(host.selects[host.selects.length - 1].reasoningEffort, "high", "[62] 拖回「标准」→ 还原基准 High");
 
-  await dragSpeedTo(2);
+  await dragSpeedTo(tierIndex("ultrafast"));
   eq(host.selects[host.selects.length - 1].reasoningEffort, "off", "[62] 拖到「没有思考」→ 最低档 off");
   eq(react.find("speed").getAttribute("data-tools"), "minimal", "[62] 没有思考标记「工具表被裁剪」");
 
-  await dragSpeedTo(3);
+  await dragSpeedTo(tierIndex("ultra"));
   eq(react.find("speed").getAttribute("data-tier"), "ultra", "[62] 拖到「Ultra」");
   ok(String(react.find("speed-tag").textContent).indexOf("小组讨论") >= 0, "[62] Ultra 的状态说明显示小组讨论");
   const ultraWrites = host.settingsCalls.filter((call) => call.ops.some((op) => op.path[0] === "discussionEnabled"));
@@ -2366,6 +2367,68 @@ section("64. 旧键迁移：settings / presets / tiers 只读旧键、写回新�
   eq(JSON.parse(presetStore.getItem("dsh-think-speed.presets"))["p\u0000old"].tier, "fast", "[64] 旧 presets 键保持原样");
 }
 
+section("65. Fast Mode：TeamoRouter 指定 GPT 可选、保持推理档位、换模型清理宿主档位");
+{
+  const GPT = { id: "gpt-6.3-astra", name: "GPT-6.3 Astra", reasoning: { defaultEffort: "medium", efforts: [{ id: "low", name: "Low" }, { id: "medium", name: "Medium" }, { id: "high", name: "High" }, { id: "xhigh", name: "XHigh" }, { id: "max", name: "Max" }] } };
+  function routedSnapshot(provider, model) {
+    const snap = snapshotFor(model, "high");
+    snap.current = { provider, model: model.id, reasoningEffort: "high" };
+    snap.groups = [{ id: provider, name: "TeamoRouter", models: [model] }];
+    return snap;
+  }
+  const c = await setup({ model: GPT, host: { effort: "high" } });
+  const { react, host, internals } = c;
+  eq(internals.isFastModeModel("teamorouter", "gpt-6.3-astra"), true, "[65] Chat Completions 提供商的白名单模型可走 Fast");
+  eq(internals.isFastModeModel("teamorouter-responses", "gpt-6.3-astra"), true, "[65] 拆分后的 Responses 提供商同样可走 Fast");
+  eq(internals.isFastModeModel("teamorouter-anthropic", "gpt-6.3-astra"), false, "[65] 其他协议的提供商不误报 Fast");
+  eq(internals.isFastModeModel("deepseek", "gpt-6.3-astra"), false, "[65] 非 TeamoRouter 提供商即使同名模型也不支持");
+  eq(internals.isFastModeModel("teamorouter-responses", "gpt-6-luna"), false, "[65] TeamoRouter 的非白名单 GPT 不支持");
+  eq(internals.planSpeed(GPT.reasoning.efforts, "high", { tier: "fastmode", base: "high" }, "fastmode").targetId, "high", "[65] Fast Mode 保持手选推理档位不变");
+  host.store.set(routedSnapshot("teamorouter-responses", GPT));
+  await settle();
+  eq(react.find("speed").getAttribute("data-fast-eligible"), "1", "[65] 实际选择 TeamoRouter Responses 的 GPT-6.3 Astra：行标记可走 Fast");
+  eq(react.find("speed").getAttribute("data-real"), "1", "[65] GPT 型号被认作真实适配对象");
+  const slider = () => react.find("speed-slider");
+  const dragSpeedTo = async (index) => {
+    const node = slider();
+    const width = 216;
+    node.rect = { left: 0, top: 0, right: width, bottom: 22, width, height: 22 };
+    const last = internals.SPEED_TIERS.length - 1;
+    const x = 8 + (width - 16) * (index / last);
+    node.fire("onPointerDown", { currentTarget: node, clientX: x, button: 0, pointerId: 1 });
+    node.fire("onPointerMove", { currentTarget: node, clientX: x });
+    node.fire("onPointerUp", { currentTarget: node, clientX: x });
+    await settle();
+  };
+  const tierIndex = (id) => internals.SPEED_TIERS.findIndex((tier) => tier.id === id);
+  const hostTier = () => host.namespaces.find((entry) => entry.ns === "effort-slider-pro").value.speedTier;
+  const beforeSelects = host.selects.length;
+  eq(slider().getAttribute("aria-valuetext"), "标准", "[65] 默认标准档");
+  await dragSpeedTo(tierIndex("fastmode"));
+  eq(react.find("speed").getAttribute("data-tier"), "fastmode", "[65] 拖到第二档确实切到 Fast Mode");
+  eq(react.find("speed").getAttribute("data-fast-requested"), "1", "[65] 标记本轮应请求 Fast");
+  eq(String(react.find("speed-value").textContent), "Fast Mode", "[65] 速度值显示 Fast Mode");
+  ok(String(react.find("speed-tag").textContent).indexOf("请求 Fast") >= 0, "[65] 状态注明请求 Fast、实际以响应为准");
+  eq(hostTier(), "fastmode", "[65] 宿主收到 speedTier=fastmode");
+  eq(host.selects.length, beforeSelects, "[65] 选 Fast Mode 不调用推理档位写回");
+  eq(host.store.getSnapshot().current.reasoningEffort, "high", "[65] 手选 High 原样保持");
+  await dragSpeedTo(tierIndex("standard"));
+  eq(hostTier(), "standard", "[65] 回到标准档立即清掉宿主 fastmode");
+  eq(react.find("speed").getAttribute("data-fast-requested"), "0", "[65] 标准档不再请求 Fast");
+  await dragSpeedTo(tierIndex("fastmode"));
+  eq(hostTier(), "fastmode", "[65] 再次进入 Fast Mode，供换模型隔离场景使用");
+  const LUNA = { ...GPT, id: "gpt-6-luna", name: "GPT-6 Luna" };
+  host.store.set(routedSnapshot("teamorouter-responses", LUNA));
+  await settle();
+  eq(react.find("speed").getAttribute("data-tier"), "standard", "[65] 切到非白名单 GPT：界面回到该模型的标准档");
+  eq(react.find("speed").getAttribute("data-fast-eligible"), "0", "[65] 非白名单模型标为不支持");
+  eq(hostTier(), "standard", "[65] 换模型后自动把宿主 fastmode 清回 standard，不泄漏到其他模型");
+  await dragSpeedTo(tierIndex("fastmode"));
+  eq(react.find("speed").getAttribute("data-tier"), "standard", "[65] 非白名单模型拒绝滑到 Fast Mode");
+  eq(hostTier(), "standard", "[65] 被拒绝时不写宿主档位");
+  ok(String(react.find("speed-tag").textContent).indexOf("仅支持") >= 0, "[65] 明确提示哪些模型支持");
+  react.unmount();
+}
 console.log(`\n${failed === 0 ? "全部通过 ✅" : "有失败 ❌"} （${passed} 项通过，${failed} 项失败）`);
 if (failed > 0) {
   console.log("失败项：");
