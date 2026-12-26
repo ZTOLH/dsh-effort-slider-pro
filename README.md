@@ -1,3 +1,5 @@
+**简体中文** · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md)
+
 # dsh-effort-slider-pro
 
 **一条 Codex 风格的推理等级滑条，加一排真正生效的速度档：标准 / Fast Mode（原生快速通道） / 减少思考 / 没有思考 / Ultra。**
