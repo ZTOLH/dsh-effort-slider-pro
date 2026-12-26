@@ -1,0 +1,37 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Nigerian Pidgin](README.pcm.md) · [مصرى](README.ar.md) · [मराठी](README.mr.md) · [Tiếng Việt](README.vi.md) · [తెలుగు](README.te.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [Türkçe](README.tr.md) · [لہندا پنجابی](README.pa.md) · [தமிழ்](README.ta.md) · [粵語](README.yue.md) · [吳語](README.wuu.md) · [فارسی (ایران)](README.fa.md) · [ไทย](README.th.md) · **ગુજરાતી** · [ಕನ್ನಡ](README.kn.md)
+
+# dsh-effort-slider-pro — Reasoning સ્લાઇડર, 5 ગતિ મોડ અને Ultra ચર્ચા
+
+Codex-શૈલી reasoning સ્લાઇડર અને ખરેખર અસરકારક પાંચ-સ્તર ગતિ નિયંત્રણનું સંયુક્ત ઉન્નત બિલ્ડ (3.0.0): Standard / Fast Mode (મૂળ ઝડપી સ્તર) / Less Thinking / No Thinking / Ultra. Ultra માં હોસ્ટ ઘણા મોડેલને ભૂમિકા વહેંચીને સમાનાંતર જવાબ અને સંશ્લેષણ કરાવે છે. બધા નિયંત્રણ DSH મોડેલ મેન્યૂમાં, જમણું-ક્લિકથી દેખાવ ગોઠવાય.
+
+## મુખ્ય સુવિધાઓ
+
+- Reasoning સ્લાઇડર: મોડેલના reasoning.efforts સાથે અનુકૂળ, છોડ્યા પછી કમિટ થતું લાઇવ પ્રિવ્યૂ, 4 ખેંચવાની અનુભૂતિ, 3-રંગ ગ્રેડિયન્ટ, તારાના કણ અને 4 અસર, Auto શણગાર મોડ
+- પાંચ ગતિ સ્તર: Fast Mode લૂપબૅક-ઓનલી પ્રોક્સી દ્વારા મંજૂર TeamoRouter GPTs માટે service_tier="fast" ઇન્જેક્ટ કરે; Less/No Thinking ખરેખર effort ઘટાડે અને પ્રમ્પ્ટ/ટૂલ બજેટ ઇન્જેક્ટ કરે
+- No Thinking: પ્રતિ-એજન્ટ tools.restrict ટૂલ્સને કડક રીતે write / web_search / web_fetch સુધી મર્યાદિત રાખે, બહાર નીકળતાં જ પુનઃસ્થાપિત
+- Ultra: Lead કાર્ય વહેંચે → સભ્યો સમાનાંતર → moderator સંશ્લેષણ, ફોલબૅક બદલી, 10-મિનિટ cooldown, ટૂલ-કૉલ પાસથ્રુ અને Agent Teams એકીકરણ
+- આપમેળે કદ બદલતું મેન્યૂ (240 px થી min(440 px, 92vw)); છ સ્વતંત્ર હોસ્ટ ચેનલથી એક જ નિષ્ફળતા પણ નિયંત્રણ દૂર કરી શકતી નથી
+
+## ઝડપી શરૂઆત
+
+DSH પ્લગઇન પેનલથી `dsh-effort-slider-pro` ઇન્સ્ટોલ કરો, અથવા `install.cmd` / `install-profile.ps1` વાપરો.
+કંપોઝરના મોડેલ મેન્યૂમાં reasoning કે ગતિ સ્લાઇડર ખેંચો; દેખાવ માટે reasoning સ્લાઇડર પર જમણું-ક્લિક (600 ms લાંબું દબાણ / Shift+F10).
+સાઇડબાર More → Group Discussion સક્રિયતા, ફરજિયાત ચર્ચા, કદ (સામાન્ય 2–20 / ઉચ્ચ ચોકસાઈ 2–6) અને ચોકસાઈ ગોઠવે; રીસ્ટાર્ટ વગર લાગુ.
+
+## સિસ્ટમ આવશ્યકતાઓ
+
+reasoning-સક્ષમ મોડેલ સાથે DeepSeek Harness ડેસ્કટોપ; Fast Mode માટે મંજૂર TeamoRouter GPTs અને સ્થાનિક લૂપબૅક પ્રોક્સી.
+
+## નોંધો
+
+- બે MIT કૃતિઓના સંયોજનથી બનેલું: dsh-codex-effort-slider 2.0.4 અને dsh-think-speed 1.11.0, જુઓ NOTICE અને CONTRIBUTORS.md.
+- ચર્ચામાં કોઈપણ નિષ્ફળતા સત્તાવાર સ્ટ્રીમ પર પાછી જાય છે જેથી વપરાશકર્તાને હંમેશાં જવાબ મળે.
+
+## લાઇસન્સ અને ક્રેડિટ
+
+[MIT](LICENSE); બે MIT પ્રોજેક્ટમાંથી સંયોજિત, જુઓ NOTICE અને CONTRIBUTORS.md.
+
+---
+
+સંપૂર્ણ વિગતો, સ્ક્રીનશોટ અને તકનીકી ટિપ્પણીઓ માટે જુઓ [સંપૂર્ણ ચીની દસ્તાવેજીકરણ](README.md)
+
