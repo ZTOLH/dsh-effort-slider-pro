@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Diskusi
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Ngagabungkeun pangwangunan anu ditingkatkeun (3.0.0) tina slider alesan gaya Codex sareng kontrol kagancangan lima tingkat anu leres-leres épéktip: Mode Standar / Gancang (tingkat gancang asli) / Kurang Pikir / Henteu Pikir / Ultra. Ultra ngagaduhan host orchestrate sababaraha modél kalayan tugas → jawaban paralel → sintésis. Sadaya kontrol hirup dina menu model DSH kalayan setélan penampilan klik katuhu.
+Dihijikeun ningkat ngawangun (3.0.0) tina Codex-gaya penalaran slider jeung bener éféktif lima tingkat kontrol speed: Standar / Fast Mode (pribumi gancang tier) / Kurang pamikiran / No pamikiran / Ultra. Ultra boga host orchestrate sababaraha model jeung tugas peran → jawaban paralel → sintésis. Sadaya kadali hirup dina menu modél DSH kalawan katuhu-klik tetempoan setélan.
 
 ## Fitur-fitur
 
-- Sliding alesan: adapts ka model urang alesan.efforts, live preview committed on release, 4 sensitip drag, 3 gradients warna, partikel debu béntang jeung 4 épék, otomatis mode hiasan
-- Lima tingkat laju: Fast Mode injects service_tier="fast" pikeun GPT TeamoRouter anu didaptarkeun dina whitelist via proxy loopback-only; Kurang / Henteu Pikirna leres-leres ngirangan usaha sareng suntik prompt/budget alat
-- Teu mikir: per-agén pakakas.watesan alat-tools hard-limits pikeun nulis / web_search / web_fetch, mulangkeun langsung di kaluar
-- Ultra: Lead assigns tugas → anggota paralel → moderator synthesizes, kalawan fallback ngagantian, 10-menit cooldown, alat-di nelepon ngaliwatan jeung Integrasi Tim Agent
-- Auto-size menu (240 px mun min(440 px, 92vw)); genep saluran host bebas jadi hiji gagal tunggal pernah ngaleupaskeun kadali
+- Reasoning slider: adapts ka model urang reasoning.efforts, hirup sawangan komitmen dina release, 4 sered karasa, 3-warna gradién, partikel béntang jeung 4 épék, mode hiasan otomatis
+- Lima tingkat kagancangan: Modeu Gancang nyuntik service_tier = "gancang" pikeun daptar bodas TeamoRouter GPTs via loopback-ngan proxy; Kurang / Henteu Pamikiran leres-leres usaha anu langkung handap sareng nyuntik prompts / anggaran alat
+- No pamikiran: per-agén parabot. ngawatesan alat teuas-wates nulis / web_search / web_fetch, disimpen deui langsung dina kaluar
+- Ultra: Pamimpin ngabagikeun tugas → anggota sacara paralel → moderator nyintésis, kalayan substitusi fallback, cooldown 10-menit, alat-panggilan pas-liwat sareng integrasi Tim Agén
+- Otomatis-dimensi menu (240 px mun min ((440 px, 92vw)); genep saluran host bebas jadi salah sahiji gagalna tunggal pernah ngaluarkeun kadali
 
 ## Mimiti Gancang
 
-Masang `dsh-effort-slider-pro` ti panel plugin DSH, atawa make `install.cmd` / `install-profile.ps1`.
-Tarik alesan atawa speed slider dina menu model komposer urang; klik katuhu tina alesan slider (600 ms long-press / Shift+F10) pikeun setélan penampilan.
-Sidebar More → Grup Diskusi konfigurasi ngaktipkeun, diskusi dipaksa, ukuran (normal 2 ⁇ 20 / presisi tinggi 2 ⁇ 6) jeung akurasi; parobahan dilarapkeun tanpa ngamimitian deui.
+Pasang `dsh-effort-slider-pro` ti panel plugin DSH, atawa pake `install.cmd` / `install-profile.ps1`.
+Sered pananda alesan atawa laju dina menu modél komposer; klik katuhu pananda alesan (600 ms pencét panjang / Shift + F10) pikeun setélan penampilan.
+Sidebar More → Konfigurasi Diskusi Grup ngaktipkeun, maksa diskusi, ukuran (normal 2 ⁇ 20 / presisi tinggi 2 ⁇ 6) jeung precision; parobahan lumaku tanpa restart.
 
 ## Syarat
 
-DeepSeek Harness desktop kalayan modél anu tiasa ngayakinkeun; Mode Fast meryogikeun GPT TeamoRouter anu disebatkeun sareng proxy loopback lokal.
+DeepSeek Harness desktop kalawan model akal-kapasitas; Fast Mode merlukeun whitelisted TeamoRouter GPTs jeung lokal loopback proxy.
 
 ## Catetan
 
-- Diwangun ku ngagabungkeun dua karya MIT: dsh-codex-effort-slider 2.0.4 jeung dsh-think-speed 1.11.0, tingali NOTICE na CONTRIBUTORS.md.
-- Sakur gagal dina diskusi balik ka aliran resmi jadi pamaké salawasna meunang jawaban.
+- Diwangun ku ngagabungkeun dua karya MIT: dsh-codex-effort-slider 2.0.4 jeung dsh-think-speed 1.11.0, tingali NOTICE and CONTRIBUTORS.md.
+- Sagala kasalahan dina diskusi tumiba deui ka stream resmi jadi pamaké salawasna meunang jawaban.
 
 ## Lisénsi & Kredit
 
-[MIT](../../../LICENSE); ngagabung ti dua proyék MIT, tingali NOTICE jeung CONTRIBUTORS.md.
+[MIT](../../../LICENSE); dihijikeun tina dua proyék MIT, tingali NOTICE jeung CONTRIBUTORS.md.
 
 ---
 
