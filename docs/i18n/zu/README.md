@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Ukucabanga Slide, 5 Speed Amamodi & Ultra Discussion
+# dsh-effort-slider-pro ⁇ Ukucabanga Slider, 5 Speed Izindlela & Ultra Ingxoxo
 
-Ukuhlanganiswa kokwakhiwa okuthuthukisiwe (3.0.0) kwesilayidi sokucabanga esiseCodex kanye nokulawula isivinini okuphumelelayo kwezinga eliyisihlanu: Imodi ejwayelekile / esheshayo (izinga lokuzalwa elisheshayo) / Ukucabanga okuncane / Akukho Ukucabanga / i-Ultra. I-Ultra inombhali ohlela amamodeli amaningi anezinhloso zokubela → izimpendulo ezihambisanayo → ukuhlanganiswa. Zonke izilawuli zihlala kumenyu yemodeli ye-DSH ngezilungiselelo zokubukeka ngokuchofoza ngakwesokudla.
+Ukwakhiwa okuthuthukisiwe okuhlanganisiwe (3.0.0) kwesilayidi sokucabanga sesitayela seCodex nokulawula isivinini esinezinga eliphumelelayo elinezinga eliyisihlanu: Okujwayelekile / Imodi Esheshayo (izinga lokushesha lendabuko) / Ukucabanga Okuncane / Akukho Ukucabanga / I-Ultra. I-Ultrama inemodeli eminingi yokuhlela ngezabelo zezindima → izimpendulo ezihambisanayo → ukuhlanganiswa. Zonke izilawuli zihlala kumenyu yemodeli ye-DSH enezilungiselelo zokubukeka ngokuchofoza ngakwesokudla.
 
 ## Izici
 
-- Isilayidi sokucabanga: iyavumelana nokucabanga kwemodeli. imizamo, ukubuka kuqala bukhoma okwenziwe lapho kukhululwa, 4 imizwa yokudonsa, ama-gradients anemibala emithathu, izinhlayiya zothuli lwezinkanyezi nemiphumela emi-4, imodi yokuhlobisa ye-Auto
-- Izinga lesivinini ezinhlanu: Imodi esheshayo inikeza isevisi_tier="fast" yama-GPT e-TeamoRouter ahlelwe kahle nge-loopback kuphela; Okuncane / Cha Ukucabanga umzamo ophansi ngempela futhi ucindezele iziphakamiso / izimali zethuluzi
-- Ayikho Ukucabanga: amathuluzi per-agent.minimize amathuluzi ezinzima ukubhala / web_search / web_fetch, kubuyiselwa ngokushesha ekuphumeni
-- Ultra: Lead inikeza imisebenzi → amalungu ngokuhambisana → umxhumanisi synthesizes, nge fallback esikhundleni, 10 imizuzu cooldown, ithuluzi-call passthrough futhi Agent Teams ukuhlanganiswa
-- Amamenyu okuzenzakalela (240 px kuya kumaminithi ((440 px, 92vw)); iziteshi eziyisithupha ezizimele zokubamba ukuze noma yikuphi ukwehluleka okukodwa kungalokothi kususe ukulawula
+- Isilayida sokucabanga: sivumelanisa nokucabanga komodeli. imizamo, ukubuka kuqala okubukhoma okuzibophezele ekukhululweni, 4 ukudonsa kuzwakala, ama-gradients wemibala emi-3, izinhlayiya zothuli lwezinkanyezi nemiphumela emi-4, Imodi yokuhlobisa ngokuzenzakalela
+- Amazinga amahlanu okusheshisa: Imodi esheshayo ifaka i-service_tier="fast" kuma-GPT afakwe kuhlu olumhlophe nge-proxy ye-loopback kuphela; Okuncane / Akukho Ukucabanga okuzama ngempela ukunciphisa umzamo nokufaka izikhombisi-ndlela / isabelomali sethuluzi
+- Akukho Ukucabanga: per-agent tools.restrict amathuluzi kanzima-imingcele ukubhala / web_search / web_fetch, kubuyiselwa ngokushesha ekuphumeni
+- I-Ultra: Umholi unikeza imisebenzi → amalungu ngokufana → umengameli uhlanganisa, ngokushintshwa kokubuyela emuva, ukupholisa imizuzu eyi-10, ukuhanjiswa kwethuluzi lokubiza kanye nokuhlanganiswa kwamaqembu ama-Agent
+- Imenyu yokulinganisa ngokuzenzakalela (240 px kuya ku-min ((440 px, 92vw)); iziteshi eziyisithupha ezizimele ze-host ukuze noma yikuphi ukwehluleka okukodwa kungasusi izilawuli
 
 ## Qala Ngokushesha
 
-Faka i-`dsh-effort-slider-pro` kusuka kuphaneli ye-plugin ye-DSH, noma usebenzise i-ZTF1Z / `install-profile.ps1`.
-Donsela ukucabanga noma isilayidi sesivinini kumenyu yemodeli yomqambi; chofoza ngakwesokudla ku-slayder yokucabanga (i-600 ms long press / Shift+F10) ukuze uthole izilungiselelo zokubonakala.
-Ibha eseceleni Okuningi → Ukuhlelwa kweNgxoxo yeQembu kuvumela, ukuxoxisana okuphoqelekile, ubukhulu (okujwayelekile 2 ⁇ 20 / ukunemba okuphezulu 2 ⁇ 6) nokunemba; izinguquko zisebenza ngaphandle kokuqala kabusha.
+Faka i-`dsh-effort-slider-pro` kusuka kuphaneli ye-plugin ye-DSH, noma sebenzisa i-ZPT1Z / `install-profile.ps1`.
+Hudula isilayida sokucabanga noma sejubane kumenyu yemodeli yomqambi; chofoza kwesokudla islayida sokucabanga (600 ms cindezela isikhathi eside / Shift + F10) ukuze uthole izilungiselelo zokubukeka.
+I-Sidebar More → Ukuhlelwa kwengxoxo yeqembu kuvumela, ukuphoqelela ingxoxo, usayizi (okujwayelekile 2 ⁇ 20 / ukunemba okuphezulu 2 ⁇ 6) nokunemba; izinguquko ziyasebenza ngaphandle kokuqalisa kabusha.
 
 ## Izidingo
 
-I-DeepSeek Harness ideskithophu enemodeli ekwazi ukucabanga; Imodi esheshayo idinga ama-TeamoRouter GPT ahluliwe kanye ne-lookupback proxy yendawo.
+Ideskithophu ye-DeepSeek Harness enemodeli ekwazi ukucabanga; Imodi Esheshayo idinga iTeamoRouter GPTs efakwe kuhlu olumhlophe kanye ne-local loopback proxy.
 
 ## Amanothi
 
-- Yakhiwa ngokuhlanganisa imisebenzi emibili ye-MIT: dsh-codex-effort-slider 2.0.4 kanye ne-dsh-think-speed 1.11.0, bheka INTHOKO NEZINKONDO.md.
-- Noma yikuphi ukwehluleka engxoxweni kubuyela kuhlelo olusemthethweni ukuze umsebenzisi athole impendulo ngaso sonke isikhathi.
+- Yakhiwe ngokuhlanganisa imisebenzi emibili ye-MIT: dsh-codex-effort-slider 2.0.4 kanye ne-dsh-think-speed 1.11.0, bheka ISAZISO kanye NEMIHLALO.md.
+- Noma yikuphi ukwehluleka engxoxweni kubuyela emuva ekusakazeni okusemthethweni ukuze umsebenzisi athole impendulo njalo.
 
 ## Amalayisense Nezikweletu
 
-[MIT](../../../LICENSE); kuhlanganiswe kusuka kumaphrojekthi amabili MIT, bheka INotice kanye ne-CONTRIBUTORS.md.
+[MIT] ((LICENSE); ihlanganiswe kusuka kumaphrojekthi amabili e-MIT, bheka ISENZO kanye NEMIHLOKO.md.
 
 ---
 

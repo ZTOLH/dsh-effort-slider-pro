@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Ntụgharị uche Slider, 5 Speed Modes & Ultra Mkparịta ụka
+# dsh-mgbalị-slider-pro ⁇ Ntughari ihe, 5 Speed Modes & Ultra Discussion
 
-Mgbakwunye mepụtara (3.0.0) nke Codex-style echiche slider na n'ezie irè ise larịị ọsọ akara: Standard / Fast Mode (native ngwa ngwa larịị) / Less Thinking / No Thinking / Ultra. Ultra nwere usu orchestrate multiple ụdị na ọrụ òkè → yiri azịza → njikọ. All njikwa ndụ na DSH nlereanya menu na nri pịa ọdịdị ntọala.
+Ejikọtara ihe eji eme ka ọ dịkwuo mma (3.0.0) nke ụdị Codex-style reasoning slider na njikwa ọsọ ọsọ ise dị irè: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra nwere onye ọbịa na-ahazi ọtụtụ ụdị na ọrụ ọrụ → azịza ndị yiri ya → synthesis. Njikwa niile bi na menu DSH nlereanya na ntọala ọdịdị aka nri.
 
 ## Ihe Ndị Dị Mkpa
 
-- Ihe na-esepụghị anya: na-agbanwe agbanwe maka ihe nlereanya ahụ. mgbalị, nlele ndụ nke emere mgbe a tọhapụrụ ya, 4 mmetụta drag, gradients agba atọ, ntụpọ kpakpando na mmetụta 4, Ọnọdụ ịchọ mma akpaaka
-- Ọsọ ise: Fast Mode injects service_tier="fast" for whitelisted TeamoRouter GPTs via a loopback-only proxy; Less/No Thinking n'ezie ala mgbalị na inye prompts / ngwá ọrụ budgets
-- Enweghị echiche: kwa-emeli ngwaọrụ.n'ịtụchi ike-limit ngwaọrụ dee / web_search / web_fetch, weghachite ozugbo na ọpụpụ
-- Ultra: Lead na-enye ọrụ → ndị òtù n'otu aka ahụ → moderator synthesizes, na ọdịda nnọchi, 10-nkeji oyi, ngwá ọrụ oku site na passthrough na Agent Teams mwekota
-- Auto-sizing menu (240 px ka min(440 px, 92vw)); isii onwe ha ọbịa ọwa otú ọ bụla otu ọdịda adịghị mgbe ewepụ njikwa
+- Ntughari echiche: na-agbanwe maka ihe nlereanya ahụ. mgbalị, ndụ preview emere mgbe a tọhapụrụ ya, mmetụta 4 na-adọkpụ, 3-agba gradients, ụmụ irighiri kpakpando na mmetụta 4, ọnọdụ ịchọ mma akpaaka
+- Ise ọsọ ọkwa: Fast Mode injects service_tier="fast" maka whitelisted TeamoRouter GPTs site na a loopback-naanị proxy; Less/No Thinking n'ezie ala mgbalị na inject prompts / ngwá ọrụ ego
+- Enweghị Echiche: kwa-agent tools.restrict ike-n'ókè ngwaọrụ dee / web_search / web_fetch, weghachite ozugbo na ọpụpụ
+- Ultra: Onye ndu na-ekenye ọrụ → ndị otu n'otu oge → onye nhazi na-agwakọta, yana ngbanwe ndabere, 10 nkeji oge oyi, ngwa ọrụ-oku na-agafe na njikọta nke Ndị Ọrụ Team
+- Nchekwa onwe-sizing menu (240 px ka min ((440 px, 92vw)); isii na-anọpụ iche nna ukwu ọwa otú ọ bụla otu ọdịda mgbe ewepu njikwa
 
 ## Malite Ngwa ngwa
 
-Wụnye `dsh-effort-slider-pro` site na DSH plugin panel, ma ọ bụ jiri `install.cmd` / `install-profile.ps1`.
-Dọrọ ihe mgbagwoju anya ma ọ bụ ọsọ slider na-edepụta ụdị menu; pịa nri ihe mgbaghachi slider (600 ms ogologo pịa / Mgbanwe + F10) maka ọdịdị ntọala.
-Sidebar More → Mkparịta ụka ìgwè nhazi enyere, a na-amanye mkparịta ụka, size (nkịtị 2 ⁇ 20 / elu kpọmkwem 2 ⁇ 6) na nkenke; mgbanwe na-emetụta enweghị restart.
+Wụnye `dsh-effort-slider-pro` site na DSH ngwa mgbakwunye panel, ma ọ bụ jiri `install.cmd` / `install-profile.ps1`.
+Dọrọ ihe mgbagha ma ọ bụ ọsọ ọsọ na nchịkọta ihe nlereanya nke onye dere ya; pịa aka nri ihe mgbagwoju anya (600 ms ogologo-pịa / Shift + F10) maka ntọala ọdịdị.
+Sidebar More → Mkparịta ụka mkparịta ụka na-eme ka, arụmụka a manyere, nha (nkịtị 2 ⁇ 20 / oke nkenke 2 ⁇ 6) na nkenke; mgbanwe na-emetụta n'enweghị ịmalitegharịa.
 
 ## Ihe Ndị A Chọrọ
 
-DeepSeek Harness desktọọpụ na ihe nlereanya nwere ike iche echiche; Fast Mode chọrọ whitelisted TeamoRouter GPTs na mpaghara loopback nnọchiteanya.
+DeepSeek Harness desktọọpụ na a ezi uche-ike nlereanya; Fast Mode chọrọ whitelisted TeamoRouter GPTs na mpaghara loopback proxy.
 
 ## Ihe odide
 
 - E wuru site na ijikọta ọrụ abụọ MIT: dsh-codex-effort-slider 2.0.4 na dsh-think-speed 1.11.0, lee NOTICE na CONTRIBUTORS.md.
-- Ọ bụla ọdịda na mkparịta ụka ahụ adaghachi na usoro gọọmentị ka onye ọrụ wee nweta azịza mgbe niile.
+- Ọdịda ọ bụla na mkparịta ụka ahụ ga-alaghachi na iyi gọọmentị ka onye ọrụ wee nweta azịza mgbe niile.
 
 ## Akwụkwọ ikike & Ebe E Si Nweta
 
-[MIT](../../../LICENSE); gbakọtara site na oru abụọ MIT, lee NOTICE na CONTRIBUTORS.md.
+[MIT](../../../LICENSE); merged si abụọ MIT oru ngo, ịhụ NOTICE na CONTRIBUTORS.md.
 
 ---
 

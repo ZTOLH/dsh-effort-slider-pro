@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Ra'yi-gelinta Slider, 5 xawaare & Ultra dood
+# dsh-dadaal-slider-pro ⁇ Slider sababaynta, 5 Hababka xawaaraha & Ultra dood
 
-Isku darka horumarinta (3.0.0) ee ku saabsan qaabka Codex-style oo lagu dhejiyo iyo gacanta ugu dhaqsaha badan ee shan heer: Standard / Fast Mode (heer degdeg ah) / Less Thinking / No Thinking / Ultra. Ultra waxay leedahay martiqaadayaasha inay sameeyaan qaabab badan oo leh doorka loo qoondeeyay → jawaabaha isku xigta → isku-darka. Dhammaan xakamaynta waxay ku nool yihiin menu-ka DSH model iyadoo la adeegsanayo goobaha muuqaalka midig-guji.
+Isku-darka dhismaha la xoojiyay (3.0.0) ee qaabka Codex-style iyo xakamaynta xawaaraha shan heer oo runtii wax ku ool ah: Standard / Fast Mode (heer degdeg ah oo asal ah) / Less Thinking / No Thinking / Ultra.
 
 ## Muuqaalada
 
-- Qalabka lagu dhigo midab: wuxuu u hoggaansamayaa fikirka. dadaalka, aragtida hore ee tooska ah ee la sameeyay markii la sii daayay, 4 dareen oo jiidashada ah, 3 midab oo kala duwan, walxaha boodhka xiddigaha iyo 4 saameyn, habka qurxinta otomaatiga ah
-- Shan heer oo xawaare: Xawaaraha degdegga ah wuxuu ku shubaa adeeg_tier="fast" ee GPT-yada TeamoRouter ee liiska cad loo soo bandhigo iyada oo loo marayo wakiil kaliya loopback; Ka yar / Ma Fikirin dadaal dhab ah oo hooseeya iyo ku shubo talobixinada codsiyada/qalabka
-- No Thinking: per-agent tools.limit qalabka xadka adag si ay u qoraan / web_search / web_fetch, dib ugu soo celinta isla markiiba marka bixitaanka
-- Ultra: Lead waxay u qoondeysaa hawlaha → xubnaha si siman → dhexdhexaadiyaha ayaa isku daraya, iyadoo la beddelayaa dib-u-dhaca, 10 daqiiqo oo qaboojin ah, codsiyada qalabka iyo isdhexgalka kooxaha wakiilada
-- Auto-size menu (240 px in min(440 px, 92vw)); lix kanaal marti madax banaan si kasta oo failure hal mar aan ka saarno xakamaynta
+- Sawirka sababaynta: wuxuu la qabsadaa sababaynta qaabka, horudhac toos ah oo loo sameeyay markii la sii daayo, 4 jiid jiid, 3 midab kala duwanaansho, walxaha boodhka xiddigaha iyo 4 saameyn, habka qurxinta otomaatiga ah
+- Shan heer oo xawaare ah: Habka degdegga ah wuxuu ku darayaa adeeg_heer="si dhakhso leh" loogu talagalay liiska cad ee TeamoRouter GPTs iyada oo loo marayo wakiil loopback-kaliya; Wax yar/Ma Fikirin runtii dadaal hoose iyo soo jeedinno / miisaaniyad qalab
+- Wax fikir ah ma leh: qalabka wakiilka. xaddid qalabka adag-xadka si aad u qorto / web_search / web_fetch, dib ugu soo celi isla markiiba ka bixitaanka
+- Ultra: Hogaamiyuhu wuxuu u xilsaaraa howlaha → xubnaha si isku mid ah → moderator synthesizes, oo leh beddelaad dib-u-dhac ah, 10 daqiiqo oo qaboojin ah, qalab-wacayaal gudbinta iyo isdhexgalka Kooxaha Wakiilka
+- Auto-size menu (240 px in min ((440 px, 92vw)); lix channels madax banaan hoyga si kasta oo guuldarro marnaba ka saari gacanta ku
 
 ## Bilowga degdegga ah
 
-Ku rakib `dsh-effort-slider-pro` ka guddiga DSH plugin, ama isticmaal `install.cmd` / `install-profile.ps1`.
-Ku jiidi barta dhiirigelinta ama xawaaraha ee ku jira menu-ka moodalka qoob-ka-ciyaaryahanka; guji midig barta dhiirka (600 ms-long-press / Shift+F10) si aad u hesho goobaha muuqaalka.
-Sidebar More → Qeybta wada hadal waxay awood u siisaa, dood qasab ah, cabirka (caadiga ah 2 ⁇ 20 / sax sare 2 ⁇ 6) iyo saxnaanta; isbeddelada ayaa la sameeyaa iyada oo aan dib loo bilaabin.
+Ku rakib `dsh-effort-slider-pro` dhinaca DSH, ama isticmaal `install.cmd` / `install-profile.ps1`.
+Soo jiid barta sababaynta ama xawaaraha ee ku jirta liiska moodelka; midig-guji barta sababayn (600 ms oo dheer / Shift + F10) si aad u hesho qaabeynta muuqaalka.
+Sidebar More → Qalabka wada hadalka ee kooxda ayaa awood u leh, wadahadal qasab ah, cabir (caadi ahaan 2 ⁇ 20 / sax sare 2 ⁇ 6) iyo sax; isbeddellada waxaa lagu dabaqayaa bilaa dib u bilaabid.
 
 ## Shuruudaha
 
-DeepSeek Harness desktop oo leh qaab macquul ah; Xaaladda degdegga ah waxay u baahan tahay liiska cad ee GPT-yada TeamoRouter iyo wakiilka loopback maxalliga ah.
+DeepSeek Harness desktop oo leh moodeel macquul ah; Habka degdegga ah wuxuu u baahan yahay liiska cad ee TeamoRouter GPTs iyo wakiilka loopback ee maxalliga ah.
 
 ## Xogta
 
-- Waxaa la dhisay iyadoo lagu daro laba shaqo MIT: dsh-codex-effort-slider 2.0.4 iyo dsh-think-speed 1.11.0, arag NOTICE iyo CONTRIBUTORS.md.
-- Dhibaato kasta oo ka dhacda dooddu waxay ku soo noqoneysaa qulqulka rasmiga ah si isticmaaluhu marwalba u helo jawaab.
+- Waxaa la dhisay iyadoo la isku darayo laba shaqo oo MIT ah: dsh-codex-effort-slider 2.0.4 iyo dsh-think-speed 1.11.0, eeg OGEYSIIS iyo CONTRIBUTORS.md.
+- Guuldarro kasta oo ka timaada wada hadalka waxay dib ugu noqoneysaa durdurka rasmiga ah sidaa darteed isticmaalaha marwalba wuxuu helayaa jawaab.
 
 ## Liisanka & Lacagta
 
-[MIT](../../../LICENSE); waxaa laga soo daray laba mashruuc oo MIT ah, eeg NOTICE iyo CONTRIBUTORS.md.
+[MIT](../../../LICENSE); waxaa laga soo ururiyay labo mashruuc oo MIT ah, eeg NOTICE iyo CONTRIBUTORS.md.
 
 ---
 
