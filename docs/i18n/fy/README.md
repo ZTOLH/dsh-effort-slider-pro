@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh- effort- slider- pro — Reasoning Slider, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro — Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Ferbettere ferzje (3. 0. 1) fan de Codex- styl redenearringsskiif en echt effektyf fiif nivo' s snelheidsbehear: Standert / Flitsmodus (native flitsenivo) / Minder tinken / Gjin tinken/ Ultra. Ultra hat it hostprogramma meardere modellen mei roltakenning → parallelle antwurden → synthese orkestrearje litten. Alle kontrôles libje yn it DSH modelmenu mei rjochtsklikke foar úterlikynstellings.
+Gegeve ‘enhanced build’ (3.0.0) vaan de Codex-style reasoning slider en eegewaardige five-level speed control: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra heet de host mei mei modelle op taakverdeling → parallele antwoorden → sintese. Alle kontroles zien in ‘DSH model menu’ met rechtsklik settings.
 
 ## Funksjes
 
-- De foarm fan de foarstelling is in trijediminsjonale ferbylding, mei yn it midden in figuer dy't op 'e grûn leit en dêropta fjouwer oare figueren: twa froulju, trije manlju, in bern en in âldere.
-- De 5e iuw f.Kr. wie in tiidrek yn de skiednis fan it Romeinske Ryk dat karakterisearre waard troch in opkomst fan 'e stêden-steaten en de ûntjouwing fan 't lânskiplike ûntwerp.
-- No Thinking: per- agent tools.restrict hard- limits tools to write / web_ search / web _ fetch, restored immediately at exit
-- De organisaasje fan de wedstriden wie sa: in earste omloop, twa twadde omlopen, trije tredde omlopen en in finale.
-- Menu mei automatyske grutte (240 px oant min( 440px, 92vw)); seis ûnôfhinklike hostkanalen sadat in ienfâldige flater de kontrôles nea fuortsmyt
+- Reasoning slider: pas op ‘model’s reasoning.efforts’, live preview gegeve op release, 4 drag feels, 3-color gradients, stardust particles en 4 effects, Auto decorative mode
+- Five speed levels: Fast Mode injects service_tier="fast" foar whitelisted TeamoRouter GPTs via a loopback-only proxy; Less/No Thinking heet eegewaardige lètse effort en inject prompts/tool budgets
+- No Thinking: per-agent tools.restrict hard-limits tools te write / web_search / web_fetch, gegeve oonder op exit
+- Ultra: Lead toetakke taak → members in parallele → moderator sintese, mei fallback substitutie, 10-minute cooldown, tool-call passthrough en Agent Teams integratie
+- Auto-ommegeve menu (240 px oan min(440 px, 92vw)); zes inhaepelede hostkanalen zodat e gein enkel falie de kontrole neet verlèt
 
 ## Snelstart
 
-Ynstallearje `dsh-effort-slider-pro` fanút it DSH-pluginpaniel, of brûk `install.cmd` / `install-profile.ps1`.
-Sleep de redenearrings- of snelheidssliper yn it komponintmodelmenu; klik mei rjochter mûsknop op de redenearre ljepper (600 ms lang drukke / Shift+F10) foar úterlikynstellings.
-De sidebalke Mear → Groepdiskusje stelt ynskeakelje, forsearre diskusje, grutte (normaal 2-20 / hege precisy 2–6) en preciziteit yn; feroarings wurde tapast sûnder opnij te begjinnen.
+`dsh-effort-slider-pro` ierstel op de DSH pluginpaneel, of brûk `install.cmd` / `install-profile.ps1`.
+Slae de reaonings of de snelheidslider in de modelmenu vaan de composer; rechtsklik op de reaoningslider (600 ms langklik / Shift+F10) foar inzichte.
+Sidebar Mee → Group Discussion stellet in, gebeide, geveerde discussie, omtrekk (normaal 2–20 / hoge precisie 2–6) en precisie; veranderinge werke zèt neet op start.
 
 ## Fersiken
 
-De stêd hat in soad yndustry, mar ek de grutste wurkjouwer is it bedriuw fan 'e lokale boargemaster en syn frou.
+DeepSeek Harness desktop mei e reaoningskapele model; Fast Mode heet whitelisted TeamoRouter GPTs en de lokale loopback proxy.
 
 ## Notysje
 
-- De stêd hat in oerflak fan 10,4 km² en is de haadstêd fan 'e provinsje Akershus.
-- De organisaasje fan de wedstriid is yn hannen fan it KNKB, dat altyd in eigen sponsor hat.
+- Gebeurd door sjoerding vaan twee MIT werke: dsh-codex-effort-slider 2.0.4 en dsh-think-speed 1.11.0, zien NOTICE en CONTRIBUTORS.md.
+- Elke falie in de discussie giet oonder de offisiele stream zodat de gebruiker ealste e antwoerd krijt.
 
 ## Lisinsje en tankbewiis
 
-[MIT](../../../LICENSE); gearfoege út twa MIT-projekten, sjoch NOTICE en CONTRIBUTORS.md
+[MIT](../../../LICENSE); gebeurd vaan twee MIT projekten, zien NOTICE en CONTRIBUTORS.md.
 
 ---
 
