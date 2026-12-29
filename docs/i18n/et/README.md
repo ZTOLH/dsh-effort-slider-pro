@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-effort-slider-pro ⁇ Mõistmise liige, 5 kiirusmoodi ja Ultra arutelu
+# dsh-effort-slider-pro — Arutelu sild, 5 kiirusti ja Ultra arutelu
 
-Kooskõlas Codex-stüüli mõtteviisi liikuva süsteemi täiustatud ehitus (3.0.0) ja tõeliselt tõhus viis tasandi kiiruse juhtimine: Standard / Fast Mode (poodne kiire tasand) / Vähem mõtlemine / Ei mõtlemine / Ultra. Ultra on võõrustaja orkestriseerida mitu mudelit, millel on rollide määramine → paralleelsed vastused → süntees. Kõik juhtimised elavad DSH mudeli menüüs paremal klikkimisel väljenduse seadistustega.
+Liidetud täpsustatud versioon (3.0.0) Codex-stiilise arutelu sildist ja tõeliselt efektiivseks viisiks kiiruse kontrolliks: Standard / Kiireim režiim (kohalik kiire tier) / Vähem mõtlemist / Ei mõtle / Ultra. Ultra kasutab hosti, et ühendada mitu modelit ja määrata nende rollid → paralleelne vastused → ühendamine. Kõik seadmed on DSH modeli menüüs, kus saab otsustada paremini kui kliki.
 
 ## Eesmärgid
 
-- Reasoning slider: kohaneb mudeli mõtteviisi.Püüdlusi, esmalt nägemine, mis on tehtud vabastamisel, 4 tõmbustõmbet, 3 värvi gradientid, tähedastikke ja 4 efekti, Auto dekoratiivne režiim
-- Viis kiiruskoha: Fast Mode sisendab valges nimekirjas olevate TeamoRouter GPT-de jaoks teenust_tier="fast" ainult lüpppöördumise kaudu; Vähem/Ei Mõtlemine tõeliselt madalam jõupingutuse ja sisestada nõuded/vahendid eelarvet
-- Ei mõtlemist: vahendite arv. piirata tööriistude rasket piirangut kirjutamiseks / web_search / web_fetch, taastatakse kohe väljapääsu ajal
-- Ultra: Lead annab ülesandeid → liikmetele paralleelselt → moderator sünteetses, kus on tagasilöögi asendamine, 10 minuti pikk aegumine, tööriista-õnumise läbiviimine ja agentiteamide integreerimine
-- Automaatsete suuruse menüü (240 px kuni min(440 px, 92vw)); kuus sõltumatut võõrustajatanalit, nii et ükski ebaõnnestumine ei eemalda kunagi juhiseid
+- Arutelu sild: sooritab modeli arutelu.efforts, reaalne vaade on välja toodetud, 4 liigutust, 3-värvine gradus, stardust partiklid ja 4 efekti, automaatne dekoratiivne režiim
+- Kolm kiirusti: Kiireim režiim sisestab service_tier="fast" valitud TeamoRouter GPT-sidest vaid loopback-välimus; Vähem/Ei mõtle tõesti vähendab arvutusväärtust ja lisab käsitsi käsitsi kohustusi
+- Ei mõtle: iga-agenti tööriistade restringeerimine piirab kirjutamise, web_search ja web_fetch, tagasi tagasipidamisel
+- Ultra: Käivitab üles kohustusi → osad töötavad paralleelselt → modereerib ühendab, kasutades vahetust, 10-minuti küllak, tööriistade kutsu läbiviimine ja Agent Teams integreerimine
+- Auto-kiirustatud menüü (240 px kuni min(440 px, 92vw)); kuus täiendavat host kanalit, et ükski ebaõnnestumine ei eemalda kontrollide
 
 ## Kiire algus
 
-Installeerige `dsh-effort-slider-pro` DSH-i plugin paneelist või kasutage `install.cmd` / `install-profile.ps1`.
-Võtke mõtteviis või kiiruse liikuva näite komponisti mudeli menüüs; näo seadistamiseks vajutage paremal klõpsul põhjendus liikuva (600 ms pikk press / Shift+F10).
-Linnajälje Enam → Grupi arutelu konfiguratsioon võimaldab, sunnib arutelu, suurus (normaalne 2 ⁇ 20 / kõrge täpsus 2 ⁇ 6) ja täpsus; muudatused kehtivad ilma uuesti käivitamata.
+Installeeri `dsh-effort-slider-pro` DSH plugin panelist või kasuta `install.cmd` / `install-profile.ps1`.
+Püsti reaalsuse või kiiruse sildi komposiitoris menüüs; vajuta paremalt klõpsuga reaalsuse sildi (600 ms pikkuslik kliki / Shift+F10) ja vali vaateväärtused.
+Sidebar "Rohkem" → "Gruppide arutelu" seadistab aktiveerimise, pakutud arutluse, suuruse (normaalselt 2–20 / kõrvalt 2–6) ja täpsuse; muudatused rakenduvad ilma uuesti käivitamata.
 
 ## Nõuded
 
-DeepSeek Harness töölaua, millel on mõttevõimelik mudel; kiireloom nõuab valges nimekirjas olevaid TeamoRouter GPT-d ja kohalikku loopback proxy.
+DeepSeek Harness põhjendatud töölaadest, mis toetab reaalsuse võimekust; Kiireim režiim nõuab valitud TeamoRouter GPT-i ja loodud loopback proxy.
 
 ## Märkused
 
-- Rakendatud kahe MIT töö ühistamisega: dsh-codex-effort-slider 2.0.4 ja dsh-think-speed 1.11.0, vt NOTICE and CONTRIBUTORS.md.
-- Iga ebaõnnestumine aruteluses langeb tagasi ametlikule voodile, nii et kasutajal on alati vastus.
+- Loost kahel MIT tööst: dsh-codex-effort-slider 2.0.4 ja dsh-think-speed 1.11.0, vaata NOTICE ja CONTRIBUTORS.md.
+- Kui arutluses toimub ebaõnnestumine, tagasi tuleb ofitsiaalne strahv, nii et kasutaja saab alati vastust.
 
 ## Litsents ja krediidid
 
-[MIT](../../../LICENSE); ühendatud kahe MIT projekti kaudu, vt NOTICES ja CONTRIBUTORS.md.
+[MIT](../../../LICENSE); liitunud kahel MIT projektist, vaata NOTICE ja CONTRIBUTORS.md.
 
 ---
 
