@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-effort-slider-pro ⁇ Reasoning Slider, 5 rýchlosťou režimy & Ultra Diskusia
+# dsh-effort-slider-pro — Škála rozumovania, 5 rýchlostných režimov a diskusia Ultra
 
-Zlúčený vylepšený build (3.0.0) prehľadávača rozumu v štýle Codex a skutočne účinná päťúrovňová rýchlostná kontrola: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra má hostiteľa orchestrovať viacero modelov s pridelením úlohy → paralelné odpovede → syntéza. Všetky ovládacie prvky sú živé v menu modelu DSH s nastavením vzhľadu pravej kliknutím.
+Zlúčený zlepšený build (3.0.0) škály rozumovania v štýle Codex a skutočne efektívneho pätichladného rýchlostného ovládania: Standard / Rýchly režim (nativný rýchly režim) / Menšie uvažovanie / Žiadne uvažovanie / Ultra. Ultra má hosta, ktorý spúšťa viac modelov s priradením úloh → paralelné odpovede → syntéza. Všetky nastavenia sú dostupné v menu modelu DSH s nastaveniami pri kliknutí pravým tlačidlom.
 
 ## Vytváranie
 
-- Reasoning slider: prispôsobuje sa rozumu.úsiliu modelu, pri výrobe prehľadný záber naživo, 4 pocity odrážania, 3-farebné gradienty, hviezdne prachové častice a 4 efekty, Auto dekoratívny režim
-- Päť úrovní rýchlosti: Rýchlý režim vstrekáva service_tier="fast" pre bielych GPT-ov TeamoRouter prostredníctvom proxy len na záverové odtlačky; Menej/Nie myslieť skutočne nižšie úsilie a vstrekovať príkazky/budžety nástrojov
-- Žiadne premýšľanie: na agent nástroje.obmedzenie prísnych obmedzení nástrojov k písaní / web_search / web_fetch, obnovené okamžite pri výstupe
-- Ultra: Lead priradí úlohy → členovia paralelne → moderátor syntetizuje, s náhradou spätného odkladu, 10-minútovým zchladnutím, nástrojom-volaním cez a agentové tímy integrácia
-- Automatické rozmerovanie menu (240 px až min(440 px, 92vw)); šesť nezávislých hostiteľských kanálov tak, že akékoľvek jediné zlyhanie nikdy neodstráni ovládacie prvky
+- Škála rozumovania: prispôsobuje sa úsiliu modelu reasoning.efforts, živá predstava bola implementovaná pri vydaniach, 4 rôzne druhé pohyby, 3 farbové gradienty, hviezdičky a 4 efekty, automatický dekoratívny režim
+- Päť úrovní rýchlosti: Rýchly režim vloží service_tier="fast" pre zoznam TeamoRouter GPTov s povolením cez proxy s lokálnym obvodom; Menšie/Žiadne uvažovanie skutočne zníži úsilie a vloží žiadosť o nástroje alebo rozpočet
+- Žiadne uvažovanie: pre každého agenta sú nástroje.restrict obmedzené na napísanie / web_search / web_fetch, obnovené okamžite po odchode
+- Ultra: hlavný agent rozdelí úlohy → členovia pracujú paralelne → moderátor syntetizuje, s náhradným základom, 10-minútový chlad, prenos volania nástrojov a integrácia Agent Teams
+- Automatic rozmerovanie menu (240 px do min(440 px, 92vw)); šesť nezávislých kanálov pre hostiteľa, takže žiadna jednotlivá chyba nikdy neodstráni ovládacie prvky
 
 ## Rýchly začiatok
 
-Inštalovať `dsh-effort-slider-pro` z panelu DSH plugin alebo použiť `install.cmd` / `install-profile.ps1`.
-V menu modelu skladateľa prevezmite rozumourovacie alebo rýchlostné posunákadlo; pri nastavení vzhľadu kliknite pravým tlačidlom na rozumourové posunákalo (600 ms long-press / Shift+F10).
-Stredná tráva Viac → Konfigurácie skupinovej diskusie umožňujú, nútené diskusiu, veľkosť (normálne 2 ⁇ 20 / vysoká presnosť 2 ⁇ 6) a presnosť; zmeny sa uplatňujú bez obnovy.
+Nainštaluj `dsh-effort-slider-pro` z panelu pluginov DSH alebo použi `install.cmd` / `install-profile.ps1`
+Pohybuj si škálu rozumovania alebo rýchlosti v menu modelu kompozíta; pre nastavenia vzhľadu klikni pravým tlačidlom na škálu rozumovania (dlhý stlačenie 600 ms / Shift+F10)
+Strana vedľa → Skupina diskusie nastavuje povolenie, záväznu diskusiu, veľkosť (normálne 2–20 / vysoká presnosť 2–6) a presnosť; zmeny sú efektívne bez restartu
 
 ## Požiadavky
 
-DeepSeek Harness desktop s modelom schopným uvažovania; rýchly režim vyžaduje biely zoznam GPT TeamoRouter a miestny proxy loopback.
+Desktop pre DeepSeek Harness s modelom schopným rozumovania; režim rýchlej práce vyžaduje whitelistované GPTy TeamoRouter a lokálny proxy loopback
 
 ## Poznámky
 
-- Vytvorený zlúčením dvoch diel MIT: dsh-codex-effort-slider 2.0.4 a dsh-think-speed 1.11.0, pozri POZNÁMENIE a CONTRIBUTORS.md.
-- Akákoľvek neúspech v diskusii spadá späť do oficiálneho toku, takže používateľ vždy dostane odpoveď.
+- Vytvorené zlúčením dvoch projektov MIT: dsh-codex-effort-slider 2.0.4 a dsh-think-speed 1.11.0, pozri NOTICE a CONTRIBUTORS.md
+- Akákoľvek chyba v diskusii sa vráti k oficiálnej streamu takže používateľ vždy dostane odpoveď
 
 ## Licencia a kreditné prostriedky
 
-[MIT](../../../LICENSE); splynul z dvoch projektov MIT, pozri NOTICE a CONTRIBUTORS.md.
+[MIT](../../../LICENSE); zlúčené z dvoch projektov MIT, pozri NOTICE a CONTRIBUTORS.md
 
 ---
 
