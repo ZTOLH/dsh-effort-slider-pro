@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 vitès mòd & Ultra Diskisyon
+# dsh-effort-slider-pro — Slider pou konsidere, 5 nivo vitès ak Dijon Ultra
 
-Fusion amelyore bati (3.0.0) nan sèvyèt la rezònman style Codex ak vrèman efikas senk-nivo vitès kontwòl: Estanda / Vit mòd (natal vit nivo) / mwens panse / Pa panse / Ultra. Ultra gen lame a òkistre modèl miltip ak wòl asiyasyon → repons paralèl → sentèz. Tout kontwòl ap viv nan meni an DSH modèl ak anviwònman aparans dwa-klike sou.
+Mèt konstruksyon amelioré (3.0.0) nan slider pou konsidere kote Codex ak kontroll vitès vre: Standard / Mode Fèk (nivo fèk natif) / Pèmèt Konsidere / Pas Konsidere / Ultra. Ultra genyen mèt kòm kòm mòd pou fè konsidere plis mòd pou fè konsidere → ròs fèk → synèse. Tòt kontroll genyen nan mèn mòd DSH ak paramet kli-klik.
 
 ## Karakteristik
 
-- Reasoning slider: adapte yo ak rezonman modèl la.efforts, preview ap viv angaje nan lage, 4 rezistans santi, 3- koulè gradients, patikil pousyè zetwal ak 4 efè, otomatik mòd dekoratif
-- Senk nivo vitès: Fast Mode enjekte sèvis_tier="fast" pou GPT yo TeamoRouter ki nan lis blanch atravè yon pwoksi-pou sèlman loopback; mwens / Pa panse vrèman pi ba efò ak enjekte enstriksyon / bidjè zouti
-- Pa gen panse: pou chak ajan zouti. restriksyon zouti difisil-limits ekri / web_search / web_fetch, retabli imedyatman sou sòti
-- Ultra: plon asiyen travay → manm an paralèl → moderatè sentèz, ak ranplasman retou, 10 minit refwadisman, zouti- rele pastrough ak Ajant ekip entegrasyon
-- Auto-dimansyon meni (240 px pou min(440 px, 92vw)); sis chanèl lame endepandan konsa nenpòt ki echèk sèl pa janm retire kontwòl yo
+- Slider pou konsidere: adapte sou konsidere.mòd, prèvèw vivant genyen nan lans, 4 fèk drap, 3 grad, partikl stardust ak 4 efek, mòd dekoratif otomatis
+- 5 nivo vitès: Mode Fèk injekte service_tier="fast" pou GPTs kote TeamoRouter genyen nan proxy fèk; Pèmèt/Pas Konsidere genyen fèk konsidere ak injekte budget pou promp ak outil
+- Pas Konsidere: limit hard pou outil nan agen pou ekrè, rekonvèt imediatman sou kòm kòm
+- Ultra: mèt genyen tèk → mòd pou fè konsidere paralèl → moderatè synèse, ak substituasyon, 10 min kòm kòm, passthrough pou kòm kòm ak integrasyon pou Ekipman Agen
+- Meni auto-ajuste (240 px ak min(440 px, 92vw)); sèt kanal host indipendan ki fèt kote kote yon ekoumanmèt moun te genyen kote kote kontre yo te genyen
 
 ## Kòmanse rapid
 
-enstale `dsh-effort-slider-pro` nan panèl la DSH Plugin, oswa sèvi ak `install.cmd` / `install-profile.ps1`.
-Rale rezonman an oswa vitès glise nan modèl mannyè konpozitè a; klike dwa sou rezonman glise (600 ms long-pres / Shift+F10) pou anviwònman aparans.
-Bar Sidebar plis → Diskisyon gwoup konfigirasyon pèmèt, diskisyon fòse, gwosè (norma 2 ⁇ 20 / gwo presizyon 2 ⁇ 6) ak presizyon; chanjman aplike san yo pa rekòmanse.
+Instale `dsh-effort-slider-pro` nan pwen plugin DSH, oswa wèl `install.cmd` / `install-profile.ps1`
+Drag liz la sou liz la sou meni model kompose; klike direk liz la (presyon 600 ms / Shift+F10) pou ajustman aparèt
+Sidebar Plus → Diskuzyon Groupe konfigure aktive, diskuzyon mache, mèt (normal 2–20 / presizyon eleve 2–6) ak presizyon; modifikasyon aplike sans rekonnen
 
 ## Rechèch
 
-DeepSeek Harness Desktop ak yon modèl rezonab; Mod vit mande pou GPT yo TeamoRouter ki gen lis blanch ak pwokisye lokal la loopback.
+DeepSeek Harness desktop ak model kapab pou refleksyon; Mode Rapide te bezwen GPTs wèl nan TeamoRouter ak proxy lokal loopback
 
 ## Nòt
 
-- Bati pa fonn de MIT travay: dsh-codex-effort-slider 2.0.4 ak dsh-think-speed 1.11.0, gade NOTICE ak CONTRIBUTORS.md.
-- Nenpòt echèk nan diskisyon an tonbe tounen nan koule a ofisyèl pou itilizatè a toujou jwenn yon repons.
+- Kreye yo genyen fèt dwe MIT: dsh-codex-effort-slider 2.0.4 ak dsh-think-speed 1.11.0, vèze NOTICE ak CONTRIBUTORS.md
+- Kote ekoumanmèt nan diskuzyon te genyen, retoun a genyen pou streem ofisyal, dons moun tou genyen repons
 
 ## Lisans & Kredi
 
-[MIT](../../../LICENSE); fusionné de MIT pwojè, gade NOTICE ak CONTRIBUTORS.md.
+[MIT](../../../LICENSE); fèt dwe dwe projek MIT, vèze NOTICE ak CONTRIBUTORS.md
 
 ---
 
