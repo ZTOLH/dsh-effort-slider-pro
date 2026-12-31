@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro — Deslizador de razonamento, 5 niveis de velocidade e discusión Ultra
 
-Constrúe unha versión mellorada (3.0.0) do control deslizante de razoamento estilo Codex e un controlador de velocidade realmente efectivo de cinco niveis: estándar / modo rápido (nivel rápido nativo) / menos pensamento / sen pensar / ultra. Ultra ten o anfitrión orquestrar múltiples modelos con asignación de roles → respostas paralelas → síntese. Todos os controles viven no menú modelo DSH con configuracións de aparición de clic dereito.
+Xenhado o build mellorado (3.0.0) do deslizador de razonamento de estilo Codex e un control de velocidade realmente efectivo en cinco niveis: Estándar / Modo Rápido (niveis rápidos nativos) / Menos Razonamento / Non Razonamento / Ultra. O Ultra ten o host orquestando múltiples modelos con asignación de roles → respostas paralelas → síntese. Todos os controles están no menú do modelo DSH, coas opcións de configuración ao clicar con o botón direito.
 
 ## Características
 
-- Deslizador de razoamento: Adapta-se aos esforzos de razoamento do modelo, previsualización en directo comprometida á liberación, 4 sensacións de arrastre, gradientes de 3 cores, partículas de po estelar e 4 efectos, modo decorativo automático
-- Cinco niveis de velocidade: o modo rápido inxecta service_tier="fast" para os GPTs TeamoRouter listados en branco a través dun proxy só de loopback; Menos/Non pensar realmente menor esforzo e inxectar solicitudes / orzamentos de ferramentas
-- Non pensar: ferramentas por axente. restrinxir as ferramentas de límites duros para escribir / web_search / web_fetch, restauradas inmediatamente á saída
-- Ultra: Lead asigna tarefas → membros en paralelo → moderador sintetiza, con substitución de fallback, cooldown de 10 minutos, paso a través da chamada de ferramentas e integración dos equipos de axentes
-- Menú de tamaño automático (240 px a min ((440 px, 92vw)); seis canles host independentes para que calquera fallo único nunca elimine os controis
+- Deslizador de razonamento: adapta ao esforzo de razonamento do modelo, vista en tempo real na versión lanzada, 4 sensacións de arrastre, 3 gradientes de cor, partículas de estrela e 4 efectos, modo decorativo automático
+- Cinc niveis de velocidade: o Modo Rápido inyecta service_tier="fast" para GPTs autorizados no TeamoRouter mediante un proxy exclusivo de loopback; Menos/Non Razonamento reduc preto do esforzo e inyecta orçamentos de prompt/ferramentas
+- Non Razonamento: os limites rígidos das ferramentas nos agentes se restrinxen a escribir / web_search / web_fetch, restituídos imediatamente ao sair
+- Ultra: o líder asigna tarefas → os membros realizan paralelamente → o moderador realiza síntese, con substitución de fallo, 10 minutos de espera, paso directo das chamadas a ferramentas e integración de Agent Teams
+- Menú de tamaño automático (240 px a min(440 px, 92vw)); seis canles de hospede independente para que ningún fallo individual elimine os controles
 
 ## Comezo rápido
 
-Instala `dsh-effort-slider-pro` desde o panel de complementos DSH, ou usa `install.cmd` / `install-profile.ps1`.
-Arrastre o control deslizante de razonamento ou velocidade no menú do modelo do compositor; fai clic co botón dereito sobre o control deslizable de razonamiento (600 ms pulsación prolongada / Shift + F10) para axustes de aparencia.
-A barra lateral máis → Configuracións de discusión en grupo habilitadas, discusión forzada, tamaño (normal 2 ⁇ 20 / alta precisión 2 ⁇ 6) e precisión; os cambios aplícanse sen reiniciar.
+Instalar `dsh-effort-slider-pro` no panel do plugin DSH ou usar `install.cmd` / `install-profile.ps1`
+Arrastra o deslizador de razonamento ou velocidade no menú do modelo do compositor; make un clic direito no deslizador de razonamento (premido de 600 ms / Shift+F10) para configuracións de apariencia
+Barra lateral Mais → Discusión por grupo configura a actividade, discusión forzada, tamaño (normal 2–20 / precisión alta 2–6) e precisión; as modificacións aplican sen reiniciar
 
 ## Requisitos
 
-O escritorio DeepSeek Harness cun modelo capaz de raciocinio; o modo rápido require GPTs TeamoRouter listados en branco e o proxy local loopback.
+DeepSeek Harness de escritorio con un modelo capaz de razonar; o modo rápido requere GPTs whitelisted no TeamoRouter e o proximo local de bucle
 
 ## Notas
 
-- Construído mediante a fusión de dous traballos do MIT: dsh-codex-effort-slider 2.0.4 e dsh-think-speed 1.11.0, véxase NOTICE e CONTRIBUTORS.md.
-- Calquera fallo na discusión recae no fluxo oficial para que o usuario sempre teña unha resposta.
+- Compilado a partir de dous traballos MIT: dsh-codex-effort-slider 2.0.4 e dsh-think-speed 1.11.0, vea NOTICE e CONTRIBUTORS.md
+- Cualquera fallo na discusión se atopa no fluxo oficial para que o usuario sempre obteña unha resposta
 
 ## Licencias e créditos
 
-[MIT](../../../LICENSE); fusionado a partir de dous proxectos do MIT, véxase NOTICE e CONTRIBUTORS.md.
+[MIT](../../../LICENSE); combinado de dous proyectos MIT, vea NOTICE e CONTRIBUTORS.md
 
 ---
 
