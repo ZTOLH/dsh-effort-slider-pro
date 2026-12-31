@@ -1,31 +1,31 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Kufunga Slider, 5 Speed modes & Ultra hurukuro
+# dsh-kuedza-slider-pro ⁇ Kufunga Slider, 5 Speed Modes & Ultra Kukurukura
 
-Akabatanidza yakawedzera kuvaka (3.0.0) yeCodex-style kufunga slider uye inoshanda chaizvo nhanho shanu yekumhanyisa kudzora: Standard / Fast Mode (yemuno inokurumidza nhanho) / Less Thinking / No Thinking / Ultra. Ultra ine inomiririra orchestrate akawanda mamodheru ane basa rekupa → mhinduro dzakaenzana → synthesis. Kudzora kwese kunorarama mumenyu yemhando yeDSH nekudzvanya kurudyi kuiswa kwekuonekwa.
+Kubatanidzwa kwakavandudzwa kuvaka (3.0.0) kweCodex-dhizaini yekufunga inotsvedza uye inoshanda chaizvo mashanu-nhanho yekumhanyisa kudzora: Standard / Fast Mode (yepamba inokurumidza tier) / Kuderera Kufunga / Kwete Kufunga / Ultra. Ultra ine iyo inomiririra kuronga akawanda mamodheru ane basa rekupa → mhinduro dzakafanana → synthesis. Zvese zvinodzora zvinogara muDSH modhi menyu nekurudyi-tinya kutaridzika marongero.
 
 ## Zvinhu
 
-- Kufunga slider: anoenderana modhi kuti kufunga.kuedza, mhenyu kufungidzira akazvipira musi kusunungurwa, 4 kutsemuka kunzwa, 3-mavara gradients, nyeredzi guruva zvisiyo uye 4 migumisiro, Auto decorative mode
-- Nhanho shanu dzekufambisa: Fast Mode inodzvinyirira service_tier="fast" yeTemoRouter GPTs yakanyorwa muchena kuburikidza ne loopback-chete proxy; Less/No Kufunga kunonyatso kudzikisa kushanda nesimba uye kudyira zviyero / maturusi mabhajeti
-- Hapana Kufunga: per-agent tools.restrict Hard-miganhu zvishandiso kunyora / web_search / web_fetch, kudzorerwa pakarepo kubuda
-- Ultra: Lead anogovera mabasa → nhengo parutivi → moderator synthesizes, pamwe fallback kutsiviwa, 10 maminitsi kutonhora, chokushandisa-kudana kuburikidza uye Agent Teams kusangana
-- Auto-sizing menyu (240 px kusvika min(440 px, 92vw)); matanhatu akazvimiririra host migero saka chero kukundikana kamwe chete haabvisi kudzora
+- Kufunga chinotsvedza: anoenderana muenzaniso wacho kufunga.efforts, mhenyu pfupiso vakazvipira pamusoro kusunungurwa, 4 kudhonza anonzwa, 3-ruvara gradients, stardust particles uye 4 migumisiro, Auto yokushongedza muoti
+- Five nokukurumidza mumatunhu: Fast Mode injects basa_tier="kutsanya" nokuti whitelisted TeamoRouter GPTs Via loopback-chete proxy; Less/No Kufunga chaizvoizvo kuderedza nesimba uye baya jekiseni anokumbira / chishandiso bhajeti
+- Hapana Kufunga: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
+- Ultra: Mutungamiri anopa mabasa → nhengo dzakafanana → moderator inogadzira, ine fallback kutsiva, 10-mineti kutonhora, chishandiso-kufona kupfuura uye Agent Teams kusangana
+- Auto-kukura Muterere (240 px kuti min ((440 px, 92vw)); matanhatu akazvimirira hondo migero saka chero chete kukundikana haambovi kubvisa chidhiraivho
 
 ## Kutanga Nokukurumidza
 
 Isa `dsh-effort-slider-pro` kubva DSH plugin Panel, kana kushandisa `install.cmd` / `install-profile.ps1`.
-Dhonza chikonzero kana kumhanya slider ari munyori muenzaniso menyu; kurudyi tinya chikonzero slider (600 ms refu-kurinda / Shift+F10) kuti kuonekwa marongero.
-Sidebar More → Group Discussion configurations inogonesa, kukumbira hurukuro, saizi (yakajairwa 2 ⁇ 20 / yakakwirira chaiyo 2 ⁇ 6) uye kurongeka; kuchinja kunoshanda pasina kutangazve.
+Dhonza chikonzero kana kumhanya chinotsvedza mumunyori wemuenzaniso menyu; kurudyi-tinya iyo chikonzero chinotsvedzerera (600 ms refu-dhinda / Shift + F10) yekuratidzika marongero.
+Sidebar More → Group Discussion configurations enable, forced discussion, size (normal 2 ⁇ 20 / high precision 2 ⁇ 6) and precision; changes apply without restart.
 
 ## Zvinodikanwa
 
-DeepSeek Harness desktop ine modhi inokwanisa kufunga; Fast Mode inoda maTeamoRouter GPT ane runyorwa rwechena uye iyo yemuno loopback proxy.
+DeepSeek Harness desktop ine reasoning-inokwanisa modhi; Fast Mode inoda whitelisted TeamoRouter GPTs uye yemuno loopback proxy.
 
 ## Mashoko
 
-- Yakagadzirwa nekubatanidzwa kwemabasa maviri eMIT: dsh-codex-effort-slider 2.0.4 uye dsh-think-speed 1.11.0, ona NOTICE uye CONTRIBUTORS.md.
-- Kukundikana kupi nokupi mukukurukura kunodzokera kumugwagwa wepamutemo kuitira kuti mushandisi agare achiwana mhinduro.
+- Yakagadzirwa nekubatanidza mabasa maviri eMIT: dsh-codex-effort-slider 2.0.4 uye dsh-think-speed 1.11.0, ona NOTICE uye CONTRIBUTORS.md.
+- Kukundikana kupi nokupi munhaurirano kunodzokera kuhurukuro yepamutemo kuitira kuti mushandisi agare achiwana mhinduro.
 
 ## Zviremera & Credits
 

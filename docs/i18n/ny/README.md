@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-effort-slider-pro ⁇ Kuganiza Slider, 5 Speed modes & Ultra Kukambirana
+# dsh-mphamvu-slider-pro ⁇ Kulingalira Wopanda, 5 Liwiro mumalowedwe & Ultra Kukambirana
 
-Kuphatikizidwa kwa zomangamanga (3.0.0) za mchitidwe wa Codex-style woganiza ndi kuwongolera kothandiza kwambiri pamlingo zisanu: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra ili ndi wolandila woyang'anira wopanga mitundu yambiri yokhala ndi udindo → mayankho ofanana → kusakanikirana. Zoyendetsa zonse zimakhala mu menyu ya mtundu wa DSH ndikudina kumanja mawonekedwe.
+Anaphatikiza kumanga patsogolo (3.0.0) wa Codex-kalembedwe kulingalira slider ndi kwenikweni ogwira asanu mlingo liwiro kulamulira: Standard / Fast mumalowedwe (native mwamsanga wosanjikiza) / Osachepera Kuganiza / No Kuganiza / Ultra. Ultra ali khamu orchestrate angapo zitsanzo ndi udindo udindo → kufanana mayankho → kaphatikizidwe. zonse amazilamulira moyo mu DSH chitsanzo menyu ndi pomwe pitani maonekedwe zoikamo.
 
 ## Zinthu Zake
 
-- Kuganiza slider: amasinthira chitsanzo maganizo.zoyesayesa, moyo preview anachita pa kumasulidwa, 4 kukoka kumva, 3 mitundu gradients, nyenyezi fumbi particles ndi 4 zotsatira, Auto yokongoletsa mode
-- Mitundu isanu ya liwiro: Fast Mode imapereka service_tier="fast" kwa ma GPT a TeamoRouter omwe ali pa mndandanda wazomwe zilipo kudzera mu proxy yokha; Less/No Kuganiza pang'ono kwenikweni ndikuchepetsa ntchito ndikulowetsa zofunsira / bajeti ya chida
-- Palibe Kuganiza: pa wothandizila zida.kuchepetsa zida zovuta kulemba / web_search / web_fetch, kubwezeretsedwa mwamsanga pochoka
-- Ultra: Lead amaika ntchito → mamembala mofananamo → woyang'anira amapanga synthesis, ndi kubwerera mmbuyo m'malo, 10 mphindi cooldown, chida-kuitana kudzera ndi Agent Teams kuphatikiza
-- Auto-kukula menyu (240 px kuti min(440 px, 92vw)); asanu ndi host njira palokha kotero aliyense vuto limodzi konse kuchotsa kulamulira
+- Kulingalira slider: amasinthira chitsanzo cha kulingalira.efforts, moyo chithunzithunzi anachita pa kumasulidwa, 4 kukoka amamva, 3-mtundu gradients, nyenyezi fumbi particles ndi 4 zotsatira, Auto chokongoletsera akafuna
+- asanu liwiro milingo: Fast mumalowedwe injects service_tier="mofulumira" kwa whitelisted TeamoRouter GPTs kudzera loopback-yekha proxy; Less/No Kuganiza kwenikweni m'munsi khama ndi jekeseni prompts / chida bajeti
+- No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
+- Ultra: Lead amagawira ntchito → mamembala mofananamo → woyang'anira amapanga, ndikusintha kosinthika, mphindi 10 zoziziritsa kukhosi, kuyitanitsa zida ndi kuphatikiza kwa Agent Teams
+- Auto-sizing menyu (240 px kuti min ((440 px, 92vw)); asanu ndi ufulu wodzilamulira khamu njira kotero aliyense limodzi kulephera konse amachotsa amazilamulira
 
 ## Yambani Mwamsanga
 
-Ikani `dsh-effort-slider-pro` kuchokera pa gulu la DSH plugins, kapena gwiritsani ntchito `install.cmd` / `install-profile.ps1`.
-Kokani kulingalira kapena liwiro slider mu wolemba wa chitsanzo menyu; Dinani lamanja mfundo slider (600 ms yaitali atolankhani / Kusintha + F10) kwa mawonekedwe zosintha.
-Mbali More → Kukambirana kwa Gulu kumapangitsa kukambirana, kukakamizidwa, kukula (zabwino 2 ⁇ 20 / mwatsatanetsatane 2 ⁇ 6) ndi kulondola; kusintha kumagwira ntchito popanda kuyambiranso.
+Ikani `dsh-effort-slider-pro` kuchokera DSH pulogalamu yowonjezera gulu, kapena ntchito `install.cmd` / `install-profile.ps1`.
+Kokani mfundo kapena liwiro slider mu wolemba chitsanzo menyu; Dinani lamanja pa mfundo slider (600 ms yaitali-atolankhani / kuloza + F10) kwa maonekedwe zoikamo.
+Sidebar More → Gulu Kukambirana masanjidwe athe, anakakamiza kukambirana, kukula (wamba 2 ⁇ 20 / mkulu mwatsatanetsatane 2 ⁇ 6) ndi mwatsatanetsatane; kusintha ntchito popanda kuyambiransoko.
 
 ## Zofunika
 
-DeepSeek Harness desktop yokhala ndi chitsanzo choganizira; Fast Mode imafuna ma GPT oyikidwa pa mndandanda wa TeamoRouter ndi proxy yakomweko.
+DeepSeek Harness kompyuta ndi kulingalira-okhoza chitsanzo; Fast mumalowedwe amafuna whitelisted TeamoRouter GPTs ndi m'dera loopback lochitira umboni.
 
 ## Zosonyeza
 
-- Anapanga kuphatikiza ntchito MIT awiri: dsh-codex-effort-slider 2.0.4 ndi dsh-think-speed 1.11.0, onani NOTICE ndi CONTRIBUTORS.md.
-- Kupanda kukwanitsa kulikonse pa zokambirana kumagwiranso ntchito pa njira yovomerezeka kotero kuti wogwiritsa ntchitoyo nthawi zonse amapeza yankho.
+- Anamangidwa mwa kuphatikiza ntchito ziwiri za MIT: dsh-codex-effort-slider 2.0.4 ndi dsh-think-speed 1.11.0, onani ZINDIKIZO ndi CONTRIBUTORS.md.
+- Kulephera kulikonse m'kukambitsirana kumabwerera ku mtsinje wovomerezeka kotero wogwiritsa ntchito nthawi zonse amapeza yankho.
 
 ## Chilolezo & Zopatsidwa
 
-[MIT](../../../LICENSE); anasamutsidwa kuchokera ku ntchito ziwiri MIT, onani NOTICE ndi CONTRIBUTORS.md.
+[MIT](../../../LICENSE); anaphatikizidwa kuchokera ku ntchito ziwiri MIT, onani ZINDIKIZO ndi CONTRIBUTORS.md.
 
 ---
 

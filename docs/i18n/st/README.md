@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Ho beha mabaka ka tsela e sa hlakang, 5 Speed Modes & Ultra Discussion
+# dsh-boiteko-slider-pro ⁇ Ho beha mabaka Slider, 5 Speed mekhoa & Ultra Puisano
 
-Ho kopantsoe moaho o ntlafalitsoeng (3.0.0) oa slide ea ho nahana ka mokhoa oa Codex le taolo e sebetsang hantle ea lebelo la maemo a mahlano: Standard / Fast Mode (sebaka sa tlhaho se potlakileng) / Less Thinking / No Thinking / Ultra. Ultra e na le moamoheli ea hlophisang mefuta e mengata e nang le kabelo ea karolo → likarabo tse tšoanang → synthesis. Litaolo tsohle li phela lenaneng la mohlala oa DSH ka li-setting tsa ponahalo ka ho penya ka letsohong le letona.
+Merged ntlafatsoa haha (3.0.0) ya Codex-mokhoa ho beha mabaka sekwahelo le e le kannete e atlehang tse hlano boemo ba lebelo taolo: Standard / Fast Mode ( letsoalloa lebelo tier) / Less Ho Nahana / No Ho Nahana/Ultra. Ultra na le moamoheli orchestrate dikai multiple le kabelo ea karolo → likarabo e tšoanang → tswakana. ditaola tsohle phela ka menu ya DSH ea mohlala le tokelo-tobetsa ponahalo di-setting.
 
 ## Likarolo
 
-- Sliding ea ho beha mabaka: e ikamahanya le mabaka a mohlala. boiteko, ponelopele e phelang e entsoeng ha e lokolloa, 4 e ikutloa e hula, mebala e meraro e theoha, likaroloana tsa lerōle la linaleli le litlamorao tse 4, Mokhoa oa mokhabiso oa likoloi
-- Likarolo tse hlano tsa lebelo: Fast Mode e kenya service_tier="fast" bakeng sa li-GPT tsa TeamoRouter tse thathamisitsoeng ka ho khetheha ka proxy ea loopback feela; Less/No Thinking e hlile e fokotsa boiteko le ho kenya likopo / lisebelisoa tsa lichelete
-- Ha ho Nahana: ka-moemeli lisebelisoa.thibelo e thata-meeli lithulusi tsa ho ngola / web_search / web_fetch, tsosolositsoeng hang-hang ka ho tsoa
-- Ultra: Lead e abella mesebetsi → litho ka ho tšoanang → moderator synthesizes, le fallback Phetolo, 10 metsotso cooldown, sesebelisoa-call passthrough le Agent Teams kopantswe
-- Lenane la boholo bo iketsang (240 px ho ea ho min(440 px, 92vw)); liteishene tse tšeletseng tse ikemetseng tsa moamoheli kahoo phoso e le 'ngoe ha e tlose taolo
+- Ho beha mabaka sekwahelo: adapts ho ea mohlala oa ho beha mabaka.efforts, phele ponelopele itlamme ka lokolloa, 4 hula ikutloa, 3-mala gradients, stardust likaroloana le 4 liphello, Auto mekhabiso mokgwa wa
+- Mehato e mehlano ea lebelo: Mokhoa o potlakileng o kenya service_tier="fast" bakeng sa li-GPT tsa TeamoRouter tse lenaneng le tšoeu ka sebatli sa loopback feela; Less/No Thinking e hlile e fokotsa boiteko le ho kenya litlhahiso / lichelete tsa lisebelisoa
+- Ha ho Nahano: lisebelisoa tsa moemeli ka mong. fokotsa lisebelisoa tse thata-ho ngola / web_search / web_fetch, e khutlisitsoe hanghang ha e tsoa
+- Ultra: Moeta-pele o abela mesebetsi → litho ka ho latellana → motsamaisi oa kopanya, ka fallback substitution, metsotso e 10 ea cooldown, sesebelisoa-call passthrough le Agent Teams integration
+- Auto-boholo menu ya (240 px ho mets ((440 px, 92vw)); tse tsheletseng ikemetseng mecha ea phatlalatso e le hore leha e le efe ho hloleha ha ho mohla tlosa laola
 
 ## Qala ka Potlako
 
-Kenya `dsh-effort-slider-pro` ho tloha DSH plugin phanele, kapa sebelisa `install.cmd` / `install-profile.ps1`.
-Hula mohato oa ho beha mabaka kapa lebelo la ho sesa ka har'a lenane la mohlala oa sebini; tobetsa ka ho le letona mohato oa hore u behe mabaka (600 ms long-press / Shift+F10) bakeng sa maemo a ponahalo.
-Sebaka sa ho shebella More → Group Discussion se nolofalletsa, puisano e qobelloang, boholo (bo tloaelehileng ba 2 ⁇ 20 / bo phahameng ba 2 ⁇ 6) le ho nepahala; liphetoho li sebetsa ntle le ho qala bocha.
+Kenya `dsh-effort-slider-pro` ho tswa ho DSH plugin panel, kapa sebelisa `install.cmd` / `install-profile.ps1`.
+Hula mabaka kapa lebelo sekwahelo ka mongoli oa ea mohlala menu ya; tobetsa le letona lebaka sekwahelo (600 ms nako e telele-tobetsa / Shift + F10) bakeng sa ponahalo di-setting.
+Likarolo tse ling tsa sehlopha sa puisano li lumella, ho qobella puisano, boholo (bo tloaelehileng 2 ⁇ 20 / phahameng sebetsa ka ho nepahetseng 2 ⁇ 6) le ho nepahala; liphetoho li sebetsa ntle le ho qala bocha.
 
 ## Litlhoko
 
-DeepSeek Harness desktop e nang le mohlala o khonang ho nahana; Fast Mode e hloka li-GPT tsa TeamoRouter tse thathamisitsoeng ka holimo le proxy ea sebaka sa marang-rang.
+DeepSeek Harness desktop e nang le mohlala o khonang ho beha mabaka; Mokhoa o potlakileng o hloka li-GPT tsa TeamoRouter tse thathamisitsoeng lethathamong la batho ba basoeu le proxy ea loopback ea lehae.
 
 ## Litokomane
 
-- E hahiloe ka ho kopanya mesebetsi e 'meli ea MIT: dsh-codex-effort-slider 2.0.4 le dsh-think-speed 1.11.0, bona NOTICE le CONTRIBUTORS.md.
-- Ho hloleha leha e le hofe ha puisano ho khutlela mokhoeng oa semmuso kahoo mosebelisi o lula a fumana karabo.
+- E hahiloe ka ho kopanya mesebetsi e 'meli ea MIT: dsh-codex-effort-slider 2.0.4 le dsh-think-speed 1.11.0, bona Tsebiso le CONTRIBUTORS.md.
+- Ho hlōleha leha e le hofe puisanong ho khutlela morao molaetseng oa molao kahoo kamehla mosebeletsi o fumana karabo.
 
 ## Laesense & Likoloto
 
-[MIT](../../../LICENSE); e kopantsoe le merero e 'meli ea MIT, bona NOTICE le CONTRIBUTORS.md.
+[MIT](../../../LICENSE); e kopantsoe ho tsoa mererong e 'meli ea MIT, bona NOTICE le CONTRIBUTORS.md.
 
 ---
 

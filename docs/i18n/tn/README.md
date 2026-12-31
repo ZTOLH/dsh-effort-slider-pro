@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-effort-slider-pro ⁇ Go Tlhalosa ka Tsela e e Tswelelang, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Go kopantswe le go agiwa ga slide e e tokafaditsweng (3.0.0) ya go akanya ka mokgwa wa Codex le taolo ya lebelo ya maemo a matlhano e e nonofileng tota: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra e na le modiri yo o tsamaisang modiri yo mongwe le yo mongwe yo o nang le seabe sa kabelo → dikarabo tse di tshwanang → synthesis.
+Go kopantswe go tokafaditswe go agiwa (3.0.0) ga mokgwa wa go akanya wa Codex-style le taolo ya lebelo la maemo a le matlhano e e nonofileng: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra e na le modisa yo o rulaganyang dimotlelara tse dintsi ka kabelo ya seabe → dikarabo tse di tshwanang → tshobokanyo. Taolo yotlhe e nna mo lenaneong la dimotlelare tsa DSH ka ditlhophiso tsa ponalo ka go tobetsa kwa mojeng.
 
 ## Dikarolo
 
-- Slide ya go akanya: e kgona go tsamaisana le mabaka a modelo, maiteko, ponelopele ya botshelo jo bo dirwang fa o gololwa, 4 wa go goga, dikgoreletsi tsa mebala e meraro, dikarolwana tsa lorole lwa dinaledi le ditlamorago tse 4, mokgwa wa go kgabaganya ka tsela ya koloi
-- Dipalo di le tlhano tsa lebelo: Fast Mode e tsenya service_tier="fast" ya TeamoRouter GPTs tse di mo lenaaneng la basweu ka go dirisa proxy e e nang le loopback fela; Less/No Thinking tota e fokotsa maiteko le go tsenya dikopo/ditirelo tsa madi
-- Ga go na go akanya: di-tools per-agent.restrict hard-limits tools to write / web_search / web_fetch, restored immediately at exit
-- Ultra: Lead e abelana ditiro → maloko ka go tshwana → modiredimogolo o dira dikakantsho, ka go emisetsa go boa morago ga nako, metsotso e le 10 ya go tsidifatsa, go dirisa letshwao la sedirisiwa le go kopanya Agent Teams
-- Menyu ya go dira gore e nne kgolo ka boene (240 px go fitlha mo metswaneng 440 px, 92vw)); ditselana tse thataro tsa go tsamaisa di ikemetse ka jalo go palelwa gope ga se ka ga tlosa taolo
+- Sekgomaretsi sa go akanya: se fetofetoga le maitlhomo a go akanya ga mmotlelara, ponelopele ya botshelo e e itlamileng fa e gololwa, maikutlo a 4 a kgogolego, mebala e 3 ya mmala, dikarolwana tsa lerole la naledi le ditlamorago di le 4, mokgwa wa go kgabisa ka bowena
+- Five speed levels: Fast Mode injects service_tier="fast" for whitelisted TeamoRouter GPTs via a loopback-only proxy; Less/No Thinking tota e fokotsa matsapa le go tsenya di-prompts/tool budgets
+- Go se akanye: didiriswa tsa moemedi mongwe le mongwe. go lekanyetsa didirisiwa tse di thata go kwala / web_search / web_fetch, go busediwa ka bonako fa o tswa
+- Ultra: Lead o abela ditiro → maloko ka go tshwana → Moderator o kopanya, ka fallback substitution, 10-minute cooldown, tool-call passthrough le Agent Teams integration
+- Auto-sizing menu (240 px to min ((440 px, 92vw)); di kanale tse thataro tse di ikemetseng ka nosi gore fa go na le phoso e le nngwe fela ga e tlose ditaolo
 
 ## Simolola ka Bonako
 
-Tsaya `dsh-effort-slider-pro` go tswa mo paneeleng ya DSH plugins, kgotsa dirisa `install.cmd` / `install-profile.ps1`.
-Gogela sekhurumelo sa go akgela kgotsa sa lebelo mo lenaneng la modiri wa modiri; tobetsa ka fa mojeng wa sekhurumelo se se akgelang (600 ms long-press / Shift+F10) gore o bone gore o lebega jang.
-Sidebar More → Group Discussion e dira gore go nne le puisano e e patelesegang, bogolo (jo bo tlwaelegileng 2 ⁇ 20 / 2 ⁇ 6 jo bo nepileng thata) le tlhomamo; diphetogo di a dira ntle le go simolola sesha.
+Tsenya `dsh-effort-slider-pro` go tswa mo DSH plugin panel, kgotsa dirisa `install.cmd` / `install-profile.ps1`.
+Gogela sediriswa sa go akanya kgotsa se se tsamayang ka lebelo mo mogaleng wa modiri; tobetsa sedirisiwa sa go akanya ka letsogo la moja (600 ms long-press / Shift+F10) fa o batla go fetola tsela e o lebegang ka yone.
+Mo letlhakoreng More → Group Discussion configurations enable, forced discussion, size (normal 2 ⁇ 20 / high precision 2 ⁇ 6) and precision; diphetogo di dira ntle le go simolola gape.
 
 ## Ditlhokego
 
-DeepSeek Harness desktop e na le modelo o o kgonang go dira mabaka; Fast Mode e tlhoka gore go nne le di-GPT tsa TeamoRouter tse di nang le lenaane la basweu le proxy ya lookupback ya mo lefelong.
+DeepSeek Harness desktop e nang le reasoning-capable model; Fast Mode e tlhoka whitelisted TeamoRouter GPTs and the local loopback proxy.
 
 ## Dintlha
 
-- E dirilwe ka go kopanya ditiro tse pedi tsa MIT: dsh-codex-effort-slider 2.0.4 le dsh-think-speed 1.11.0, bona NOTICE le CONTRIBUTORS.md.
-- Go palelwa gope mo dipuisanong go boela kwa molatswaneng wa semmuso gore o tle o nne le karabo.
+- E dirilwe ka go kopanya ditiro tse pedi tsa MIT: dsh-codex-effort-slider 2.0.4 le dsh-think-speed 1.11.0, bona NOTICE and CONTRIBUTORS.md.
+- Fa go na le bothata bongwe mo puisanong eno, e tla boela gape kwa modirising wa semmuso gore a tle a kgone go bona karabo.
 
 ## Laesense & Dikadimo
 
-[MIT](../../../LICENSE); e kopantswe le diporojeke tse pedi tsa MIT, bona NOTICE le CONTRIBUTORS.md.
+[MIT](../../../LICENSE); e kopantswe go tswa mo diporojekeng tse pedi tsa MIT, bona NOTICE le CONTRIBUTORS.md.
 
 ---
 
