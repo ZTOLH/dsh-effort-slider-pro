@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro — Суруллаш, 5 Суруллаш Һәм Ултра Дискуссия
 
- ⁇ Merged enhanced build (3.0.0) of the Codex-style reasoning slider and truly effective five-level speed control: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra has the host orchestrate multiple models with role assignment → parallel answers → synthesis. All controls live in the DSH model menu with right-click appearance settings.
+Мерджед аркайт 3.0.0 (Кодекс-стили кирилл) һәм төрле 5-сезлэ күчәләр: Стандарт / Фаст-мод (наркавы фаст-тир) / Көйләт / Йош / Ултра. Ултра күчәләрне һәм роле күрсәтәләр өчен һәм параллель күчәләр һәм синтез өчен. Бөтә күчәләр DSH модель менюнда, сәләт күрсәтәләр өчен.
 
 ## Функции
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 
--  ⁇ ️ Five speed levels: Fast Mode injects service_tier="fast" for whitelisted TeamoRouter GPTs via a loopback-only proxy; Less/No Thinking genuinely lower effort and inject prompts/tool budgets
--  ⁇ No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
--  ⁇ Ultra: Lead assigns tasks → members in parallel → moderator synthesizes, with fallback substitution, 10-minute cooldown, tool-call passthrough and Agent Teams integration
--  ⁇ Auto-sizing menu (240 px to min ((440 px, 92vw)); six independent host channels so any single failure never removes the controls
+- Илларан һафар: моделин һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафарын һафар
+- Көрән һәм үзәк: Фаст Мод вакытларында үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк ү
+- Суулах эшләмә: агентлар өчен төшән төшән үзләрен үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзләренә үзлә
+- Ултра: Иллар өйрәтә тәрән өйрәтә → чын өйрәтә → модератор үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үз
+- Меню ибэлэштә (240 пкс та мин(440 пкс, 92vw)); һәм җәйләр үз-үзенә башка һәм җылын җылын үзенә җылын
 
 ## Quick Start
 
- ⁇ Install `dsh-effort-slider-pro` from the DSH plugin panel, or use `install.cmd` / `install-profile.ps1`.
- ⁇ ️ Drag the reasoning or speed slider in the composer's model menu; right-click the reasoning slider (600 ms long-press / Shift+F10) for appearance settings.
- ⁇ More → Group Discussion configurations enable, forced discussion, size (normal 2 ⁇ 20 / high precision 2 ⁇ 6) and precision; changes apply without restart.
+`dsh-effort-slider-pro` нигезләнгән DSH плагин панели, яки `install.cmd` / `install-profile.ps1` кулланып.
+Композиторның модел мәнәсендә төрле җылын һәм тиешләнгән җылын үзенә җылын; җылын җылын (600 мс үз-үзенә / Shift+F10) өчен күрәтә.
+Сайдбар Мөхит → Группа һәм төрле җылын үзенә җылын; үзенә җылын үзенә җылын һәм җылын җылын үзенә җылын.
 
 ## Рекомендации
 
- ⁇ DeepSeek Harness desktop with a reasoning-capable model; Fast Mode requires whitelisted TeamoRouter GPTs and the local loopback proxy.
+Дэштоп сәләт җылын җылын җылын; Фаст Мод җылын җылын һәм локаль җылын җылын җылын.
 
 ## Ноты
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ ✨ ⁇ 🇪 ⁇ 🌸 ⁇ 🇪 ⁇ 💙 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 💚 ⁇ 🇪 ⁇ 
--  ⁇ Any failure in the discussion falls back to the official stream so the user always gets a answer. ⁇ Any failure within the discussion fallsback to the officialstreamso the user always get an answer.
+- Двух MIT-лар бирелгән: dsh-codex-effort-slider 2.0.4 һәм dsh-think-speed 1.11.0, NOTICE һәм CONTRIBUTORS.md күзәте.
+- Әйләнеш җылын җылын җылын җылын җылын җылын җылын җылын.
 
 ## Licence & Credits
 
- ⁇ [MIT](../../../LICENSE); fusionné de deux projets du MIT, voir NOTICE et CONTRIBUTORS.md.
+[MIT](../../../LICENSE); үз-үзенә җылын җылын җылын җылын җылын җылын җылын.
 
 ---
 

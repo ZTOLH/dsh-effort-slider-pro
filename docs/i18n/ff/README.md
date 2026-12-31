@@ -2,30 +2,30 @@
 
 # dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Wurtinol ɓesdugo (3.0.0) nder Codex-style reasoning slider be hakkiiloji jaawal je darnde jowi: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra ɗon mari jaawal je ɗon waɗa misaaluji ɗuɗɗi bee darnde kuugal → parallel answers → synthesis. Jaawalji fuu ɗon nder DSH model menu be settings appearance ha juŋŋgo-clic.
+Wurtinol ɓesdugo (3.0.0) je Codex-style reasoning slider be hakkiilo jaawal je darnde jowi: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra.
 
 ## Feddeeji
 
-- Raasoning slider: ɗon jaɓɓa be reasoning.efforts model, live preview je ɗon waɗa ha yaɓɓol, 4 drag feels, 3-color gradients, stardust particles e' effects 4, Auto decorative mode
-- Limgal jaawal: Fast Mode ɗon naɓa service_tier="fast" ngam GPT's TeamoRouter je limgal maɓɓaaji gal loopback-only proxy; Less/No Thinking ɗo ɓesda sembe e ɓeydugo ko haani/baajete kuje
-- Walaa tammunde: kujeji je agent. haɗata kujeji be bindol / web_search / web_fetch, ɗum ɗon fuɗɗita to ɓe wurti
-- Ultra: Arduɗo hokkata kuɗe → yimɓe ha wakkere woore → jaɓɓoowo ɗon waɗa, be darnugo feere, wakkati seɗɗa-ɓaawo, e' hoccuki kujeji be hawtuki Timmuɓe Jaɓɓoowo
-- Menu je ɗon jaɓa yaajol masin (240 px ha min ((440 px, 92vw)); dabareji joweego je wala hakkillo ngam non kala fijirde woore fuɗɗitataa ittuki hakkiloji
+- Raasoning slider: ɗo jaɓɓa to reasoning.efforts model's, live preview committed on release, 4 drag feels, 3-color gradients, stardust particles and 4 effects, Auto decorative mode
+- Limɗe jaawal: Fast Mode ɗon naftirgo service_tier="fast" ngam GPT's TeamoRouter je limgal maɓɓaaji gal loopback-only proxy; Less/No Thinking ɗo ɓesda sembe e ɓeydugo ko wi'ata/tool budget
+- No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, warti ɗon e ɗon ha exit
+- Ultra: Arduɗo hokkata kujeji → yimɓe ha wakkere woore → jaawal ɗon waɗa, be waylitol feere-feere, 10 minute cooldown, tool-call passthrough e hawtuki Agent Teams
+- Auto-sizing menu (240 px to min ((440 px, 92vw)); joweego'o dabareji je ɗon mari hakkilol ngam kala fijirde woore footay itta hakkiloji
 
 ## Fedde fuɗɗam
 
 Wurtin `dsh-effort-slider-pro` diga panel plugin DSH, mala naftora `install.cmd` / `install-profile.ps1`.
-Durtin darorgal daliila mala jaawal nder menu model je windoowo; doosɗe-ɓaŋgal darorgal dalil (600 ms juutugo / Shift+F10) ngam settings wanginki.
-Siddolji matotiral hawti be, matotiral je ɗon mari sembe, manngu (doole 2 ⁇ 20 / doolugo boɗɗum 2 ⁇ 6) e doolugo; waylugo ɗon waɗa bila fuɗɗam.
+Durtin taskaram daliila mala jaawal ha nder menu model moftal; doosgal-jobe on taskaram Daliila (600 ms long-press / Shift+F10) ngam settings appearance.
+Sappolji matotiral hauti, matotiral je ɗon mari sembe, be jaangirde (2 ⁇ 20 / 2 ⁇ 6 je ɗon mari hakkiilo) be hakkiilo; waylugo ɗon naftira bila fuɗɗam.
 
 ## Kootol
 
-DeepSeek Harness desktop be reasoning-capable model; Fast Mode e yiɗi TeamoRouter GPTs je limgal maɓɓaaji be loopback proxy je gal.
+DeepSeek Harness desktop be reasoning-capable model; Fast Mode ɗon mari haaje TeamoRouter GPT's je limtaama bee local loopback proxy.
 
 ## Nootaaji
 
-- Wurtini gal hawti kuɗe MIT ɗiɗi: dsh-codex-effort-slider 2.0.4 be dsh-think-speed 1.11.0, ndaaru NOTICE be CONTRIBUTORS.md.
-- Ko wurtata nder wolwugo ɗon hocca dow ko hauti be jaabawol man ngam huwoowo heɓan jaabawol.
+- Wurtinaa ha hawti kuɗe MIT ɗiɗi: dsh-codex-effort-slider 2.0.4 be dsh-think-speed 1.11.0, ndaare NOTICE be CONTRIBUTORS.md.
+- Ko wurtata nder wolwugo ɗon hoosa to jaahargal man ngam huwoowo heɓan jaabawol.
 
 ## License & Credits
 
