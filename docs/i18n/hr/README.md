@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Reasoning Slider, 5 modova brzine & Ultra Discussion
+# dsh-effort-slider-pro — Slajder za razmišljanje, 5 brzina i Ultra razgovor
 
-Spojena poboljšana verzija (3.0.0) klizača za rezoniranje u stilu Codexa i istinski učinkovita kontrola brzine od pet razina: Standardni / Brzi način (nativni brzi sloj) / Manje razmišljanja / Bez razmišljanja / Ultra. Ultra ima domaćina koji orkestrira više modela s dodjelom uloga → paralelnim odgovorima → sintezom. Sve kontrole žive u izborniku modela DSH s postavkama izgleda desnom tipkom miša.
+Spojeno poboljšano izdanje (3.0.0) slajdera za razmišljanje u stilu Codex i stvarno efikasne kontrola brzine na pet nivoa: Standard / Brz mod (brz nivo nativno) / Manje razmišljanja / Bez razmišljanja / Ultra. Ultra koristi host koji orkestrira više modela s dodjelom uloga → paralelne odgovore → sintezu. Sve kontrolne opcije su dostupne u meniju modela DSH s postavkama pri kliku desnom tasterom.
 
 ## Označenja
 
-- Klizač za rasuđivanje: prilagođava se naporima razmišljanja modela, pregled uživo počinje pri izdavanju, 4 osjećaja povlačenja, 3 gradijenta boja, čestice zvjezdane prašine i 4 efekta, Automatski dekorativni način
-- Pet razina brzine: Brzi način rada ubacuje service_tier="fast" za TeamoRouter GPT-ove na bijelom popisu putem proxyja samo za povratnu petlju; Manje/bez razmišljanja Stvarno smanjite napor i ubacite proračune za upute/alate
-- Bez razmišljanja: alati po agentu.ograničite alate s tvrdim ograničenjima na pisanje / web_search / web_fetch, vraća se odmah po izlazu
-- Ultra: Voditelj dodjeljuje zadatke → članovi paralelno → moderator sintetizira, uz rezervnu zamjenu, 10-minutno hlađenje, prolaz poziva putem alata i integraciju timova agenata
-- Izbornik za automatsko određivanje veličine (240 px do min. (440 px, 92vw)); šest nezavisnih host kanala tako da svaki pojedinačni kvar nikada ne uklanja kontrole
+- Slajder za razmišljanje: prilagođen modelovima razmišljanja.efforts, realno pregledno izdanje na izlazu, 4 osjećaja za prelazak, 3 bojne gradijente, zvijezde partikula i 4 efekta, automatski dekorativni mod
+- Pet nivoa brzine: Brzi mod unosi service_tier="fast" za dozvoljene TeamoRouter GPT-ove kroz samo-povratni proxy; Manje/Bez razmišljanja stvarno smanjuje trošak i unosi upute/izvještaje alata
+- Bez razmišljanja: za svaki agenta ograničenje alata tools.restrict ograničava pisanje / web_search / web_fetch, automatski se vraća nakon izlaska
+- Ultra: Glavni agens daje zadatke → članovi u paralelnom radu → moderator sinteza, s zamjenom ako je potrebno, 10-minutni pauzni period, prenos poziva alata i integracija Agent Teams
+- Automatski povećavajući se meni (240 px do min(440 px, 92vw)); šest nezavisnih kanala hosta tako da nikakva jedinstvena greška nikada ne uklanja kontrolne opcije
 
 ## Brz početak
 
-Instalirajte `dsh-effort-slider-pro` s ploče DSH dodataka ili upotrijebite `install.cmd` / `install-profile.ps1`.
-Povucite klizač obrazloženja ili brzine u izborniku modela skladatelja; desnom tipkom miša kliknite klizač obrazloženja (600 ms dugo pritisnite / Shift+F10) za postavke izgleda.
-Bočna traka Više → Grupna rasprava konfigurira omogućavanje, prisilnu raspravu, veličinu (normalno 2–20 / visoka preciznost 2–6) i preciznost; promjene se primjenjuju bez ponovnog pokretanja.
+Instaliraj `dsh-effort-slider-pro` iz panela dodataka DSH, ili koristi `install.cmd` / `install-profile.ps1`.
+Pomeri slajder za razmišljanje ili brzinu u meniju modela kompozitora; pritisni desni klik na slajder za razmišljanje (dugme dugme 600 ms / Shift+F10) za postavke izgleda.
+Stranica "Više" → Grupno razgovor konfiguriše omogućenje, obavezni razgovor, veličinu (normalno 2–20 / visoka preciznost 2–6) i preciznost; promjene se primjenjuju bez ponovnog pokretanja.
 
 ## Zahtjevi
 
-DeepSeek Harness radna površina s modelom sposobnim za zaključivanje; Brzi način rada zahtijeva TeamoRouter GPT s popisa dopuštenih i lokalni povratni proxy.
+Desktop DeepSeek Harness s modelom koji ima mogućnost razmišljanja; brz način zahtjeva dozvoljene TeamoRouter GPT-ove i lokalni proxy za petlju.
 
 ## Unimka
 
-- Napravljeno spajanjem dva rada MIT-a: dsh-codex-effort-slider 2.0.4 i dsh-think-speed 1.11.0, pogledajte NOTICE i CONTRIBUTORS.md.
-- Svaki neuspjeh u raspravi vraća se u službeni stream tako da korisnik uvijek dobiva odgovor.
+- Napravljen kombinacijom dva MIT projekta: dsh-codex-effort-slider 2.0.4 i dsh-think-speed 1.11.0, pogledaj NOTICE i CONTRIBUTORS.md.
+- Bilo koja greška u razgovoru vraća se na originalni tok tako da korisnik uvijek dobije odgovor.
 
 ## Licencje i krediti
 
-[MIT](../../../LICENSE); spojeno iz dva MIT projekta, pogledajte NOTICE i CONTRIBUTORS.md.
+[MIT](../../../LICENSE); spojen iz dva MIT projekta, pogledaj NOTICE i CONTRIBUTORS.md.
 
 ---
 
