@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Uso އު, 5 Dhadhun Kārā & Ulta Dhadhun
+# dsh-effort-slider-pro — ހީކުރުމާއި އެކު ސްލައިޑަރު،5ހިސާބުގެ ބާރުމިނާއި އެންމެހައި ވާހަކަތައް
 
-Merged enhanced build (3.0.0) oo codex-style reasoning slider u 5-level speed control: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra has the host orchestrate multiple models with role assignment → parallel answers → synthesis. All controls live in the DSH model menu with right-click appearance settings.
+Codex-style ހީކުރާގޮތަށް ވިސްނާލަން ހުންނަ ސްލައިޑަރުގެ އެއްކޮށް އިތުރުކުރި ބިލްޑް (3.0.0) އަދި ހަތް ދަރަޖައަށް ބާރުގަދަ ކޮންޓްރޯލް: ސްޓޭންޑަރޑް / އަވަސް ގޮތުގަ (އަސާސީ އަވަހަށް ހިނގާ ފެންވަރު) / ކުޑަކޮށް ވިސްނުން/ނުވިސްނުން/އަލްޓްރާ. އަލުޓްރާގައި ގިނަ ވައްތަރުތައް ކުޅޭގޮތް ހަދައިދޭނެ → ދާދިފަދަ ޖަވާބުތައް → އެކުލެވިގެންވުން. ހުރިހާ ކޮންޓްރޮލްތައް DSH ވައްޓަފާޅި މެނޫގައި ވާނީ ކަނާތު އަތްތިލައިން ިކްކޮށްގެން ފެންނަންހުރި އެޕްލިކޭޝަންތަކުގެ އިދާރީ ބަދަލުތަކާއެކުގައެވެ.
 
 ## ސިފަތައް
 
-- Uso އުމި: modeli އުމި އުމި އުމި އުމި, އުމި އުމި އުމި އުމި, 4 އުމި އުމި, 3-އުމި އުމި, އުމި އުމި އުމި އުމި, 4 އުމި, އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމި އުމ
-- 5 sidaa kudhun: Fast Mode kaa service_tier="fast" kudhun kaa kalaan kalaan kaa TeamoRouter GPTs kaa kalaan kaa loopback-only proxy; Less/No Thinking kaa kalaan kaa kudhun kaa kalaan kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun kaa kudhun
-- އުރު އުރު: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
-- Ultra: އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އުމު އިމު އު
-- އުރާން މަން (240 px 240 މިއު 92vw); 6 އުރާން އުރާން އުވެ ދުވަން މުން އުރާން އުވެ މިން މުން އުރާން
+- ހީކުރާގޮތަށް ސްލައިޑަރު: ނަމޫނާއަށް ވިސްނައިދިނުމުގެ މަސައްކަތްތަކަށް ތަބާވެއެވެ.، ނެރުމުގެ ކުރިން ފެންނަން ހުންނަނީ،4ދަމައިލުމެއް،3ކުލައެއްގެ ކުލަތައް، ތަރިތަކުގެ ދުމުގެ ބައިތަކާއި 4ގެ އަސަރުތައް، އަމިއްލަޔަށް ސާފުކުރުމުގެ ގޮތެވެ
+- ސްޕީޑްގެ ފަސް ދަރަޖަ: އަވަސް ގޮތަކީ loopback-only ޕްރޮކްސީ މެދުވެރިކޮށް whitelist TeamoRouter GPTތަކަށް service_tier="fast" ޖައްސައެވެ. ކުޑަ/ނުވިސްނާނަމަ މަސައްކަތް ކުޑަވެ، އެންގުންތައް/ތަށި ބަޖެޓްތައް ޖައްސާނެއެވެ
+- ވިސްނުމެއްނެތް: ކޮންމެ-އެޖެންޓެއްގެ މައްޗަށް tools.restrict ހަރުކަށި-ސަރަހައްދެއް /web_search / web_fetch ލިޔުމަށް ބޭނުންކުރާ، ނުކުތުމުން އަވަސްއަވަހަށް އަލުން އުފައްދައިދޭ
+- އަލްޓްރާ: ލީޑް މަސައްކަތްތައް ކަނޑައަޅައެވެ → އެއްފަހަރާ މެންބަރުން → moderators synthesizes، fallback ބަދަލުކުރުމާއިއެކު، 10 މިނެޓުގެ cooldown، tool-call passthrough އަދި އެޖެންޑާ ޓީމްތަކުގެ ގުޅުން
+- އަމިއްލައަށް-ބޮޑުކުރަނިވި މެނުއު (240 ޕީކްސެލް އިން މިން(440 ޕިކްސެލް، 92vw)); ހަތް މިނިވަން ހޯސް ޗާނަލްތައް ފަހެ އެއްވެސް އެއްފަހަރާ ދިމާވާ ގޮންޖެހުމެއް ކޮންޓްރޯލްތައް ނައްތާލާކަށް ނުޖެހޭނެ
 
 ## އަވަސް ފެށުން
 
-`dsh-effort-slider-pro` ދިވެހި އުރާން މުން މިން މަން `install.cmd` / `install-profile.ps1`
-އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް އިއް
-Sidebar More → Group Discussion configures enable, forced discussion, size (normal 2–20 / high precision 2–6) u 3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a
+DSH ޕްލެގްއިން ޕެނަލް އިން `dsh-effort-slider-pro` ހަރުކުރާށެވެ، ނުވަތަ `install.cmd` / `install-profile.ps1` ބޭނުން ކުރާށެވެ.
+ލިޔުންތެރިޔާގެ މަންޒަރުފޮތުގެ މެނުއުގައިވާ ސަބަބު ނުވަތަ ބާރުގެ ސްލައިޑަރ ކުރުނބާށެވެ. ފެންނަންހުރި އެޕްލިކޭޝަންތަކަށްޓަކައި، ސަބަބުތަކުގެ ސްލޭޑަރުން ކަނާތްބުރި ިކްކުރާށެވެ (600 މިނިޓް ދިގު-އަޅުވައިލުމެވެ / Shift+F10).
+ގުރޫޕް ވާހަކަތައް، ބާރުވެރިކޮށް ވާހަކަ ދެއްކުން، ކުލަ (ސާފު 2–20 / ބޮޑު ސާބިތުކަން 2-6) އަދި ސާބިތްކަން ހިންގުމަށް ހަމަޖައްސައެވެ. ބަދަލުތައް އަލުން ފެށުމެއްނެތި ބޭނުންކުރެވެއެވެ.
 
 ## ބޭނުންތެރިކަން
 
-DeepSeek Harness desktop iyo mudda kārāni kārāni model; Fast Mode kārāni TeamoRouter GPTs iyo local loopback proxy kārāni.
+DeepSeek ހީކުރުމުގައި ކުޅަދާނަ މަންޒަރެއްގެ އެހީގައި ޑޭސްކްޓޮޕް ބޭނުންކުރުން؛ އަވަސްމަގުން މަސައްކަތްކުރުމަށް TeamoRouter GPTs ގެ ހުއްދަލިސްޓް އަދި ލޯކަލް loopback proxy ބޭނުންވެއެވެ.
 
 ## ލިއުންތައް
 
-- DSH 2.0.4 އިއް މަން މުން އިއް މުން 1.11.0 މުން އިއް މުން, NOTICE ނަން CONTRIBUTORS.md އިއް.
-- އުއު އިއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއް އުއ
+- MIT ގެ ދެ މަސައްކަތް އެއްކޮށްލައިގެން ހަދާފައިވާ: dsh-codex-effort-slider 2.0.4 އަދި dsh -think-speed 1.11.0، NOTICE އާއި CONTRIBUTORS.md ބަލާށެވެ.
+- ވާހަކަ ދެއްކުމުގައި ދިމާވާ ކޮންމެވެސް މައްސަލައެއްގައި، ރަސްމީ ސްޓްރީމްއަށް ބަދަލުވެދާނެއެވެ. އެހެންވީމާ، ބޭނުންކުރާ މީހާއަށް އަބަދުމެ ޖަވާބެއް ލިބޭނެއެވެ.
 
 ## ހުއްދައާއި، ޘަވާބު
 
-[MIT](../../../LICENSE); 2 MIT projecti kārī, NOTICE i 3.3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333
+[MIT](../../../LICENSE)؛ MIT ގެ ދެ ޕްރޮޖެކްޓުން އެއްކޮށްލެވުނު، NOTICE އަދި CONTRIBUTORS.md ބަލާށެވެ.
 
 ---
 

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Raisoning Slider, 5 Speed Mode & Ultra Discussion
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Ol i bin bungim nupela stabel (3.0.0) bilong ol toksave long stilo bilong Codex na wok painimaut olsem ol samting inap mekim gut moa yet.
+Merged enhanced build (3.0.0) bilong Codex-stil reasoning slider na tru-efektif five-level speed control: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra i gat host orkestra planti model wantaim role asensim → parallel bekim → synthesis. Olgeta kontrol i stap long DSH model menu wantaim rait klik lukluk sait.
 
 ## Ol samting
 
-- Slide slider: i save bihainim tingting bilong piksa, ol samting em i mekim long rot bilong en, ol samting olsem lukim pastaim taim ol i lusim wok, 4 pasin bilong pulim win, 3-pela kolor gradient, ol liklik hap ston na 4-pela samting, Auto decorating mode
-- 5-pela namba bilong hariap: Fast Mode i save yusim wanpela loopback tasol long helpim ol GPT bilong TeamoRouter long lista, na dispela i mekim olsem.
-- No Thinking: per-agent tools.restrict strong-limits ol samting bilong raitim / web_search / web_fetch, restorim kwiktaim long go
-- Ultra: Lead i save makim ol wok → memba long wankain rot → moderator i save mekim sintesis, na dispela inap helpim ol long senisim ol wok bilong ol, 10-pela minit bilong malolo, pas long taim ol i singautim ol wokman na ol i insait long wanpela lain
-- Ol i save yusim ol liklik lain bilong hos long mekim wok long en.
+- Ol i save mekim ol samting long rot bilong ol piksa, na taim ol i lusim dispela piksa ol i save lukim ol samting ol i bin wokim.
+- Fopela spid lain: Fast Mode i save givim service_tier="fast" long ol GPTs bilong TeamoRouter long wanpela loopbek-only proksi; Less/No Thinking tru tru i save daunim wok na givim toksave/olsen bajet
+- No Tingting: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restore immediately on exit
+- Ultra: Lead i makim wok → ol memba long wankain taim → modereta i kamapim, wantaim senis bilong bek, 10-minit cooldown, tul-krai pas-through na Agent Tims integresen
+- Ol i save senisim bikpela bilong ol samting long rot bilong ol man tasol.
 
 ## Kisim Wok hariap
 
-Instalim `dsh-effort-slider-pro` long DSH plugin panel, o yusim `install.cmd` / `install-profile.ps1`.
-Dragim rot bilong skelim na putim long sait bilong ol piksa bilong musik; klik han sut long rot bilong skelim (600 ms long press / Shift+F10) bilong kisim save long olsem wanem ol samting i luk.
-Long sidebar More → Group Discussion ol save mekim wok long en, strong bilong toktok wantaim, bikpela (normal 2 ⁇ 20 / high precision 2 ⁇ 6) na presis.
+Instal `dsh-effort-slider-pro` long DSH plugin panel, o yusim `install.cmd` / `install-profile.ps1`.
+Dragim reasoning o speed slider long model menu bilong komposer; klik long rait long reasoning slider (600 ms long press / Shift+F10) for appearance settings.
+Sidebar More → Grup toktok konfigures i opim, fosim toktok, bikpela bilong en (normal 2 ⁇ 20 / high precision 2 ⁇ 6) na stret; ol senis i wok long kamap maski yu statim gen.
 
 ## Ol samting ol i mas mekim
 
-DeepSeek Harness desktop wantaim wanpela mak bilong skelim tingting; Fast Mode i save makim ol GPT bilong TeamoRouter na loopback proxy.
+DeepSeek Harness desktops wantaim wanpela model we i save mekim ol tok; Fast Mode i nidim whitelisted TeamoRouter GPTs na lokal loopback proxy.
 
 ## Ol not
 
-- Ol i bin wokim dispela samting long rot bilong bungim tupela wok bilong MIT: dsh-codex-effort-slider 2.0.4 na dsh-think-speed 1.11.0, lukim NOTICE na CONTRIBUTORS.md.
-- Sapos ol i no mekim gut long toktok, orait dispela tok bai kamap long rot bilong ol man i save yusim em.
+- Ol i wokim long pasin bilong bungim tupela wok bilong MIT: dsh-codex-effort-slider 2.0.4 na dsh-think-speed 1.11.0, lukim NOTICE na CONTRIBUTORS.md.
+- Sapos toktok i no kamap, ol bai stori long dispela tok bilong Baibel na man i yusim em bai kisim bekim.
 
 ## Tok Pisin na Ol Kredit
 
-[MIT](../../../LICENSE); ol i bin bungim tupela projek bilong MIT, lukim NOTICE na CONTRIBUTORS.md.
+[MIT]{\ LICENSE}); i kam long tupela MIT projek, lukim NOTICE na CONTRIBUTORS.md.
 
 ---
 
