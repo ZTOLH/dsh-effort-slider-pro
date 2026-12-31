@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Düşünişme slider, 5 tizligi modus & Ultra diskussy
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra
 
-Kodeks üssündäki pikiriň süýji böleginiň (3.0.0) birleşdirilen we hakykatdanam netijeli bäş-degerli tizligiñ kontrol edilýän: Standart / Fast Mode (dünýä tizligi) / Az pikirlenmek / Hiç hili pikirlenmek/ Ultra. Ultra guramaçynda rol berilmegi → parallel jogaplary → sintezi bilen birden fazla modelleni orkestrata getirýär. Ähli kontroller DSH modeli menyesinde sag klik bilen görünüş düzgüni bilen ýaşaýar.
+Kodeks stilinde düşündiriş slaýderiniň (3.0.0) birleşdirilen we has gowy bejerilen gurluşy we hakykatdanam täsirli bäş gatly tizlik gözegçiligi: Standart / Çalt Mody (aslynda çalt tier) / Az pikirlenmek / Hiç pikirlenmek däl / Ultra. Ultrada öý eýesi birnäçede nusgalary orkesterleşdirýär, rollary belleniş → parallel jogaplar → sintesis bilen.
 
 ## Öňki aýratynlyklar
 
-- Esasy pikirler: modelle görä hereket edýär.Eweldilende, öňünden seretmek üçin 4 sany çekgi duýgulary, 3 sany garaňkylyklar, ýyldyz toz bölekleri we 4 täsir, Awto dekorativ rejim
-- Bäş tizligiň derejesinde: Fast Mode agzalýan TeamoRouter GPT-leri üçin seretme serişdesini (service_tier="fast") diňe loopback proxy arkaly geçirýär; Az/Gäýmän pikir etmek Hakykatdanam, ýükçülik çäklerini we görkezmelerini / esbaplary budjetlerini indirýär
-- Ýadyňda bolmaýar: agenta üçin esbaplar. ýazgylary ýazmaga çäkli esbaplary sakla / web_search / web_fetch, çykyşdan soň derrew gaýd edilýär
-- Ultra: Öndürme parallelde işleri ulanylýar → agzalar → moderator sintezi, ýykylma-da ýerine ýetirilýär, 10 minutlyk sowuklama, esbap çaýgyşmasy we Agent Ekipleri birleşdirilýär
-- Awto-bişiklik menü (240 px to min(440 px, 92vw)); alty müstäm hosta kanallary
+- Gelip çykyş slaýderi: Modelliň gelip çykyşyna görä üýtgeşdirilýär, açylyşynda derrew görkezme berilýär, 4 sürüklenilýän duýgular, 3 reňk lentleri, ýyldyz tozynyň bölekleri we 4 effektler, Otomatik bezeg mody
+- Bäş tizlik derejesi: Tiz Modda ak sana girilen TeamoRouter GPT-ler üçin service_tier="fast" proxy; Less/No Thinking hakykatdanam az çalyş we enjekte etmek talaplary / gural budjetleri
+- Hiç pikirlenme: her bir wekil üçin gurallar. / web_search / web_fetch ýazmak üçin berk çäklendirmeler gurallary, çykyşda derrew dikeldiler
+- Ultra: Öňbaşçylyk etmek ýumuşlary belleýär → agzalar bilelikde → moderator syntezleýär, gaýtargy altylama bilen, 10 minutlyk köneliş, gural çagyryş geçirişi we wekil toparlaryny birleşdirmek
+- Otomatik ululyk düzümli menü (240 px to min (((440 px, 92vw)); alty sany garaşsyz öý kanallary şonuň üçin her bir hata hiç haçan gözegçiligi aýyrmaýar
 
 ## Tizden başlamak
 
-DSH plagini panelinden `dsh-effort-slider-pro` goýuň ýa-da `install.cmd` / `install-profile.ps1` ulanyň.
-Kompozytoryň modeýly menyusynda pikirlenmek ýa-da süret süýrenişini çek; görünüş düzgüni üçin pikirlenmek süýrenişi (600 ms uzyn basym / Shift+F10) sag klik et.
-Garawul zolaky Köp → Grupy gürrüňdeşlik konfigurasiýasy, mejburlyk bilen gürrüňdeşligi, ululygy (normal 2 ⁇ 20 / ýokary dogry 2 ⁇ 6) we hasyllylygy; üýtgeşikler täzeden başlatmazyň gerek.
+`dsh-effort-slider-pro`'i DSH eklentisiniň panelinden sazla, ýa-da `install.cmd` / `install-profile.ps1` ullan.
+Kompozitoryň model menüsinde pikirlenmek ýa-da tizlik slaýderini sürükle; görünüş düzümleri üçin pikirlenmek slaýderine sag klik et (600ms uzyn basmak / Shift+F10).
+Çap çubugynda Köpräk → Toparlaýyşlar konfiguratsiýasy mümkin, mejbur edilen gürrüňdeşlik, ululyk (normal 2 ⁇ 20 / ýokary anyklyk 2 ⁇ 6) we anyklyk; üýtgeşiklikler täzeden başlamazdan geçerli.
 
 ## Çykgytlar
 
-DeepSeek Harness pikiriň döredilýän modeli bilen; Fast Mode üçin TeamoRouter GPTler we ýerli loopback proxy gerek.
+Bir pikirlenmek ukyply nusga bilen DeepSeek Harness desktop; Tez Modda ak sanawdaky TeamoRouter GPT-ler we ýerli loopback proxy gerek.
 
 ## Ýapyklamalar
 
-- MIT-iň iki işi birleşdirip guruldy: dsh-codex-effort-slider 2.0.4 we dsh-think-speed 1.11.0, gör NOTICE we CONTRIBUTORS.md
-- Eger gürrüňdeşlikde bir nädogry iş bolmasa, onda resmi serişde jogap alýar.
+- Iki MIT işiniň birleşdirilmegi bilen guruldy: dsh-codex-effort-slider 2.0.4 we dsh-think-speed 1.11.0, NOTICE we CONTRIBUTORS.md seret.
+- Her bir başarnyksyzlyk resmi akıma gabat gelýär şonuň üçin ullanjy her wagt jogap alýar.
 
 ## Lisans we kreditler
 
-[MIT](../../../LICENSE); iki MIT-iň layihelerinden birleşdirildi, GÜNELME we CONTRIBUTORS.md.
+[MIT](../../../LICENSE); iki MIT proýektinden birleşdirildi, NOTICE we CONTRIBUTORS.md seret.
 
 ---
 
