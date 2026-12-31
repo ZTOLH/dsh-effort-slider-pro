@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-mgbalị-slider-pro ⁇ Ntughari ihe, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro — Eze na ezi, 5 ọrụ na speed, ọrụ na discussion na Ultra
 
-Ejikọtara ihe eji eme ka ọ dịkwuo mma (3.0.0) nke ụdị Codex-style reasoning slider na njikwa ọsọ ọsọ ise dị irè: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra nwere onye ọbịa na-ahazi ọtụtụ ụdị na ọrụ ọrụ → azịza ndị yiri ya → synthesis. Njikwa niile bi na menu DSH nlereanya na ntọala ọdịdị aka nri.
+Ụlọ na build 3.0.0 na ebe na ezi na ezi, 5 ọrụ na speed control: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra ebe na ọrụ na ọrụ na model na ebe na ọrụ na role → ọrụ na answer → synthesis. All controls ebe na DSH model menu na ọrụ na settings na right-click
 
 ## Ihe Ndị Dị Mkpa
 
-- Ntughari echiche: na-agbanwe maka ihe nlereanya ahụ. mgbalị, ndụ preview emere mgbe a tọhapụrụ ya, mmetụta 4 na-adọkpụ, 3-agba gradients, ụmụ irighiri kpakpando na mmetụta 4, ọnọdụ ịchọ mma akpaaka
-- Ise ọsọ ọkwa: Fast Mode injects service_tier="fast" maka whitelisted TeamoRouter GPTs site na a loopback-naanị proxy; Less/No Thinking n'ezie ala mgbalị na inject prompts / ngwá ọrụ ego
-- Enweghị Echiche: kwa-agent tools.restrict ike-n'ókè ngwaọrụ dee / web_search / web_fetch, weghachite ozugbo na ọpụpụ
-- Ultra: Onye ndu na-ekenye ọrụ → ndị otu n'otu oge → onye nhazi na-agwakọta, yana ngbanwe ndabere, 10 nkeji oge oyi, ngwa ọrụ-oku na-agafe na njikọta nke Ndị Ọrụ Team
-- Nchekwa onwe-sizing menu (240 px ka min ((440 px, 92vw)); isii na-anọpụ iche nna ukwu ọwa otú ọ bụla otu ọdịda mgbe ewepu njikwa
+- Eze na ezi: ebe na reasoning.efforts na model, preview na ọrụ na ọrụ, 4 drag feel, 3-color gradient, particles na stardust, 4 effect, mode na decoration
+- 5 ọrụ na speed: Fast Mode ebe na service_tier="fast" na TeamoRouter GPT na ọrụ na proxy; Less/No Thinking ebe na effort na ọrụ na prompt/tool budget
+- No Thinking: tools.restrict na ọrụ na hard-limit na write / web_search / web_fetch, ebe na ọrụ na ọrụ na exit
+- Ultra: Lead ebe na task → members na parallel → moderator ebe na synthesis, na fallback substitution, 10-minute cooldown, tool-call passthrough, integration na Agent Teams
+- Ezi-ebi na 240 px ihe min(440 px, 92vw); eze 6 ebe nke ebe na ọrụ, na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-eme ebe na-
 
 ## Malite Ngwa ngwa
 
-Wụnye `dsh-effort-slider-pro` site na DSH ngwa mgbakwunye panel, ma ọ bụ jiri `install.cmd` / `install-profile.ps1`.
-Dọrọ ihe mgbagha ma ọ bụ ọsọ ọsọ na nchịkọta ihe nlereanya nke onye dere ya; pịa aka nri ihe mgbagwoju anya (600 ms ogologo-pịa / Shift + F10) maka ntọala ọdịdị.
-Sidebar More → Mkparịta ụka mkparịta ụka na-eme ka, arụmụka a manyere, nha (nkịtị 2 ⁇ 20 / oke nkenke 2 ⁇ 6) na nkenke; mgbanwe na-emetụta n'enweghị ịmalitegharịa.
+Ezi ezi `dsh-effort-slider-pro` na DSH plugin panel, au ezi `install.cmd` / `install-profile.ps1`.
+Eze ebe ogha na ọgụgha na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na ọmụ na
+Igbu na-eme na-eme → Group Discussion eze ebe, ebe na-eme, ebe (2–20 na-eme, 2–6 na-eme) na-eme; eze ebe na-eme na-eme.
 
 ## Ihe Ndị A Chọrọ
 
-DeepSeek Harness desktọọpụ na a ezi uche-ike nlereanya; Fast Mode chọrọ whitelisted TeamoRouter GPTs na mpaghara loopback proxy.
+DeepSeek Harness desktop ịtụtara na model ọzọ ọkọ ịgbo; Fast Mode ịgbo ọkọ ọrụ TeamoRouter GPT na ọrụ ọrụ ọkọ ịgbo.
 
 ## Ihe odide
 
-- E wuru site na ijikọta ọrụ abụọ MIT: dsh-codex-effort-slider 2.0.4 na dsh-think-speed 1.11.0, lee NOTICE na CONTRIBUTORS.md.
-- Ọdịda ọ bụla na mkparịta ụka ahụ ga-alaghachi na iyi gọọmentị ka onye ọrụ wee nweta azịza mgbe niile.
+- Ezi ebele na 2 MIT, dsh-codex-effort-slider 2.0.4 na dsh-think-speed 1.11.0, ebe 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+- Eze ezi ebele na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-eme na-
 
 ## Akwụkwọ ikike & Ebe E Si Nweta
 
-[MIT](../../../LICENSE); merged si abụọ MIT oru ngo, ịhụ NOTICE na CONTRIBUTORS.md.
+[MIT](../../../LICENSE); iche ezi ebe 2 MIT, ezi ebe NOTICE na CONTRIBUTORS.md.
 
 ---
 
