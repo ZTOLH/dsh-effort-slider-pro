@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-effort-slider-pro ⁇ Racionaliai skridinti, 5 greičio režimai & Ultra diskusija
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Greitumo režimai ir Ultra diskusija
 
-Įjungtas pagerintas "Codex" stiliaus mąstymo skydiklio (3.0.0) ir tikrai veiksmingas penkių lygių greitis: Standartinis / Greitas režimas (nasyvi greitas lygis) / Mažiau mąstymas / Nemanau / Ultra. Ultra turi priedu orkestruoti kelis modelius su vaidmenų paskirstymu → lygiagrečių atsakymų → sintezė. Visi valdymo būdai gyvena DSH modelio meniu su dešinio spustelėjimo išvaizdos nustatymu.
+Suderintas patobulintas "Codex" stiliaus mąstymo slyderio (3.0.0) ir tikrai veiksmingas penkių lygių greičio valdymas: Standartinis / Greitas režimas (natyvus greitas lygis) / Mažiau mąstymas / Nėra mąstymo / Ultra. "Ultra" turi šeimininką orkestruoti kelis modelius su vaidmenų priskyrimu → lygiagrečiais atsakymais → sinteze. Visi valdikliai gyvena DSH modelio meniu su dešiniojo mygtuko išvaizdos nustatymais.
 
 ## Įvairūs požymiai
 
-- Racionaliai skirstomas skydiklis: pritaiko modeliui pagrįsti.Sistengimus, išankstinį vaizdą, kurį galima pamatyti išleidus, 4 traukinio jausmai, 3 spalvų gradientai, žvaigždžių dulkių dalelės ir 4 efektyvai, Automatinis dekoratyvinis režimas
-- Penki greičio lygiai: "Fast Mode" įterpiama service_tier="fast" už baltųjų sąrašo TeamoRouter GPT per tik atpirkimo procesorių; Mažiau/Nėra Galvojavimas, iš tikrųjų mažinant pastangas ir įterpinant paklausti / įrankių biudžetus
-- Nemanau: per agentą įrankių. apriboti griežtų ribų įrankius rašyti / web_search / web_fetch, atkurtas iš karto išvykus
-- Ultra: Žodymas paskiria užduotis → nariai lygiagrečiai → moderatorius sintezuoja, su atšaukimo pakeitimu, 10 minučių šaldymu, įrankių skambučio pertrauka ir agentų komandų integracija
-- Automatinis dydžio meniu (240 px iki min(440 px, 92vw)); šeši nepriklausomi priimantieji kanalai, todėl bet koks vienintelė klaida niekada neištrina valdiklių
+- Apmąstymas slydiklis: prisitaiko prie modelio motyvacijos. pastangų, gyvas apžvalga įsipareigojo išleidimo metu, 4 traukiasi jaučia, 3 spalvų gradientai, žvaigždžių dulkių dalelės ir 4 efektai, Auto dekoratyvinis režimas
+- Penki greičio lygiai: Greitasis režimas įvedia "service_tier="fast" baltajame sąraše esančių "TeamoRouter" GPT per tik grįžtamąją grandinę; Mažiau / Nėra mąstymo tikrai mažesnė pastanga ir įvedami raginimai / įrankių biudžetai
+- Nemąstymas: kiekvienam agentui skirtos priemonės. apriboti griežtų ribų priemones rašyti / web_search / web_fetch, atkurti iškart pasibaigus
+- Ultra: vadovas paskiria užduotis → nariai lygiagrečiai → moderatorius sintetizuoja, su atsarginės pakaitos, 10 minučių atvėsimo metu, įrankio skambučių perdavimo ir agentų komandų integracija
+- Automatinio dydžio meniu (240 px iki min ((440 px, 92vw)); šeši nepriklausomi priimančiųjų kanalai, todėl bet koks vienkartinis gedimas niekada nepašalina valdiklių
 
 ## Greitas pradžia
 
-Įdiegtumėte `dsh-effort-slider-pro` iš DSH priedėlio plokštelės arba naudokite `install.cmd` / `install-profile.ps1`.
-Iš kompozitoriaus modelio meniu pakelkite motyvacijos ar greičio skydiklį; išvaizdo nustatymus reikia paspausti dešinio spindiklio (600 ms ilgo spausdinimo / Shift+F10) įskydikliniu.
-Šalia juosto daugiau → Grupės diskusijos konfigūracija leidžia priversti diskusiją, dydį (normali 2 ⁇ 20 / aukštas tikslumas 2 ⁇ 6) ir tikslumą; pakeitimai taikomi be atnaujinimo.
+Įdiegti `dsh-effort-slider-pro` iš DSH priedų skydo arba naudoti `install.cmd` / `install-profile.ps1`.
+Kompozitoriaus modelio meniu nusileiskite "argumentų" arba "greitojo greičio" slydiklį; dešiniuoju mygtuku spustelėkite "argumentus" slydyklį (600 ms ilgas spaudimas / "Shift+F10"), kad nustatytumėte išvaizdą.
+Šoninė juosta Daugiau → Grupės diskusijos konfigūracijos įgalinti, priverstinis pokalbis, dydis (paprastas 2 ⁇ 20 / aukštas tikslumas 2 ⁇ 6) ir tikslumas; pakeitimai taikomi be iš naujo paleisti.
 
 ## Reikalavimas
 
-DeepSeek Harness kompiuteris su galvos modeliu; greitas režimas reikalauja baltųjų sąrašų "TeamoRouter" GPT ir vietos loopback proxy.
+"DeepSeek Harness" darbalaukis, turintis pagrįstą modelį; greitasis režimas reikalauja baltųjų sąrašo TeamoRouter GPT ir vietinio atsitraukimo proxy.
 
 ## Pastabos
 
-- Įkurta sujungus du MIT darbus: dsh-codex-effort-slider 2.0.4 ir dsh-think-speed 1.11.0, žr. NOTICE ir CONTRIBUTORS.md.
-- Bet koks nesėkmės diskusijoje grįžta į oficialią srautą, todėl vartotojas visada gauna atsakymą.
+- Sukurta sujungus du MIT darbus: dsh-codex-effort-slider 2.0.4 ir dsh-think-speed 1.11.0, žr. NOTICE ir CONTRIBUTORS.md.
+- Bet koks pokalbio nesėkmės atvejis grįžta į oficialų srautą, todėl vartotojas visada gauna atsakymą.
 
 ## Licencijos ir kreditai
 
-[MIT](../../../LICENSE); susijungta iš dviejų MIT projektų, žr. NOTICE ir CONTRIBUTORS.md.
+[MIT](../../../LICENSE); susijungtas iš dviejų MIT projektų, žr. NOTICE ir CONTRIBUTORS.md.
 
 ---
 

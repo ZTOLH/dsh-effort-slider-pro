@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-effort-slider-pro ⁇ Rökstæðing Slider, 5 hraða aðstæður & Ultra umræðu
+# dsh-effort-slider-pro ⁇ Rökhugsun Slider, 5 hraða stillingar & Ultra umræða
 
-Samsett aukin uppbygging (3.0.0) af Codex-stíll rökstæðingar skríða og virkilega árangursríkur fimm stig hraðastýring: Standard / Fast Mode (native fljótur stigi) / minna hugsun / engin hugsun / Ultra. Ultra hefur gestgjafar orkestra fleiri módel með hlutverk tilskipun → hliðstæðar svör → samansetningu. Allir stjórnunar eru í DSH líknumatölvunni með hægri smelli á útlit stillinga.
+Sameinað bætt byggingu (3.0.0) af Codex-stíll rökhugsun sveifari og sannarlega árangursríkur fimm stigum hraða stjórnun: Standard / Fast Mode (native fljótur stigi) / minna að hugsa / engin hugsun / Ultra. Ultra hefur gestgjafi orkestrate margvísleg líkan með hlutverki úthlutun → samhliða svör → samsetningu. Allar stjórnendur búa í DSH líkan valmynd með hægri smella útliti stillingar.
 
 ## Líkleikar
 
-- Rökstæðingarskífa: aðlagast til hugsunar.raðræða módelsins, sýning á beinni stundu þegar hún er komin út, 4 þrengingarþættir, 3 litur gráðendingar, stjörnufumörur og 4 áhrif, Auto dekorative mode
-- Fimm hraðastigi: Hraðstími sýnir þjónustu_tier="fast" fyrir hvítlistaðar TeamoRouter GPTs í gegnum aðeins loopback-fulltrúa; minna/Nei Hugsa raunverulega minni álag og sprauta uppmælum / tól fjárhagsáætlun
-- Engin hugsun: per-fulltrúa verkfæri.takmarka harðmörk verkfæri til að skrifa / web_search / web_fetch, endurreist strax við útgáfu
-- Ultra: Lead skipar verkefnum → félagsmönnum í hliðstæðu → móderatorið synthesizes, með fallback-skiptingu, 10 mínútna afþreytu, verkfæri-tal í gegnum og Agent Teams samþætting
-- Sjálfvirkt stærðastaða (240 px til min ((440 px, 92vw)); sex sjálfstæðar gestgjafaþættir svo að einhverja einstaka mistök aldrei fjarlægir stjórnina
+- Rökhugsun sveifari: aðlagast röksemda líkansins. áreynsla, lifandi forsýning skuldbundið við útgáfu, 4 draga finnst, 3-litur gradients, stjörnustykki og 4 áhrif, Auto skreytingarháttur
+- Fimm hraðastigi: Fast Mode innrennsli service_tier="fast" fyrir hvítlistann TeamoRouter GPTs í gegnum loopback-aðeins fulltrúa; minna / engin hugsun raunverulega lægri áreynsla og inndæla ábendingar / tól fjárhagsáætlun
+- No Thinking: per-agent tools.restrict harðmörk verkfæri til að skrifa / web_search / web_fetch, endurreist strax við útgöngu
+- Ultra: Leiðtogi úthlutar verkefnum → meðlimum samhliða → leiðtogi samræmir, með fallback-skiptingu, 10 mínútna kælingu, verkfæri-kall passthrough og Agent Teams samþættingu
+- Sjálfvirk stærðarvalmynd (240 px til mín ((440 px, 92vw)); sex óháðir gestgjafi rásir svo að eitt bilun aldrei fjarlægja stjórntæki
 
 ## Hraða byrjun
 
-Settu upp `dsh-effort-slider-pro` úr DSH plóginn pjaldið, eða nota `install.cmd` / `install-profile.ps1`.
-Dragtu rökstuðulinn eða hraðagleifann í lífræmsmenyu tónskáldsins; hægri smelltu á rökstuðu (600 ms langþrýsting / Shift+F10) til að fá útlit.
-Síðaflokkur Meira → Fjallað í hópnum stillingar gera kleift, þvingar umræðu, stærð (eðlilegt 2 ⁇ 20 / há nákvæmni 2 ⁇ 6) og nákvæmni; breytingar gilda án endurbyrjunar.
+Setja `dsh-effort-slider-pro` frá DSH viðbót paneli, eða nota `install.cmd` / `install-profile.ps1`.
+Dragðu rökhugsunar- eða hraðahreyfinguna í líkanarvalmynd tónskáldsins; hægri smelltu á rökhugtunarhreyfinguna (600 ms langþrýsti / Shift + F10) fyrir útlitsstillingar.
+Hliðarstikur Meira → Samræður í hópum virkja, þvinga umræðu, stærð (venjulegt 2 ⁇ 20 / hár nákvæmni 2 ⁇ 6) og nákvæmni; breytingar gilda án endurstarta.
 
 ## Þörf
 
-DeepSeek Harness skrifborð með rökstæðandi módeli; hraðstími krefst hvítlistar TeamoRouter GPT og staðbundinnar loopback proxy.
+DeepSeek Harness skjáborð með rökhugsunarhæfu líkani; Fast Mode krefst hvítlistans TeamoRouter GPTs og staðbundins loopback proxy.
 
 ## Viðskiptablaði
 
-- Byggð með því að sameina tvö verk MIT: dsh-codex-effort-slider 2.0.4 og dsh-think-speed 1.11.0, sjá ATTAÐ og CONTRIBUTORS.md.
-- Öll mistök í umræðunni falla aftur til opinberu straumsins svo notandinn fær alltaf svar.
+- Byggður með því að sameina tvö MIT verk: dsh-codex-effort-slider 2.0.4 og dsh-think-speed 1.11.0, sjá NOTICE og CONTRIBUTORS.md.
+- Allt mistök í umræðunni falla aftur á opinbera straum svo notandinn fær alltaf svar.
 
 ## Leyfingar og lán
 
-[MIT](../../../LICENSE); sameinað úr tveimur verkefnum MIT, sjá ATTAG og CONTRIBUTORS.md.
+[MIT](../../../LICENSE); sameinuð frá tveimur MIT verkefnum, sjá NOTICE og CONTRIBUTORS.md.
 
 ---
 
