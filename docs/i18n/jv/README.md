@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Slider Ngendiwa, 5 Mode Kecepatan & Diskusi Ultra
+# dsh-effort-slider-pro - Reasoning Slider, 5 Mode Kacepetan & Diskusi Ultra
 
-Digabungake build lanjutan (3.0.0) saka slider ngendiwa gaya Codex lan kendali kecepatan lima tingkat sing nyata: Standar / Mode Cepat (tingkat cepat native) / Kurang Ngendiwa / Tidak Ngendiwa / Ultra. Ultra nganggo host kanggo ngatur model-multiple karo penugasan peran → jawaban paralel → sintesis. Semua kendali ana ing menu model DSH, nganggo pengaturan klik kanan.
+Nggabungake dibangun apik (3.0.0) saka Codex-gaya alesan slider lan bener efektif limang tingkat kacepetan kontrol: Standard / Fast Mode (native cepet tingkat) / Kurang Thinking / Ora Thinking / Ultra. Ultra wis inang orchestrate macem-macem model karo tugas peran → jawaban podo → sintesis. Kabeh kontrol manggon ing menu model DSH karo setelan katon klik tengen.
 
 ## Fitur
 
-- Slider ngendiwa: disesuaikan karo model's reasoning.efforts, preview langsung ditempatake ing rilis, 4 cara drag, 3 warna gradien, partikel stardust lan 4 efek, mode dekoratif otomatis
-- Lima tingkat kecepatan: Mode Cepat ngirim service_tier="fast" kanggo GPTs sing diizinkan lewat proxy kanggo loopback; Kurang/Tidak Ngendiwa nyata-nyata mengurangi usaha lan ngirim prompt/anggaran alat
-- Tidak Ngendiwa: batasan alat tools.restrict digunake kanggo nulis / web_search / web_fetch, dipulihake otomatis ing kapan keluar
-- Ultra: Pemimpin nembus tugas → anggota paralel → moderator nyatake, karo pengganti jalan, pendinginan 10 menit, penyaluran panggilan alat lan integrasi Agent Teams
-- Menu otomatis ukuran (240 px ke min(440 px, 92vw)); enam saluran host independen jadi gagalnya satu pun tidak menghilangkan kontrol
+- Reasoning geser: adapts kanggo model kang reasoning.efforts, urip pratinjau setya ing release, 4 seret ngrasa, 3-werna gradien, partikel stardust lan 4 efek, mode hiasan otomatis
+- Limang tingkat kacepetan: Fast Mode nyuntikake service_tier="fast" kanggo GPT TeamoRouter sing ana ing dhaptar putih liwat proxy loopback-mung; Kurang / Ora Mikir kanthi bener luwih murah lan nyuntik prompts / anggaran alat
+- Ora mikir: per-agen tools.restrict alat hard-watesan kanggo nulis / web_search / web_fetch, mulihake langsung ing metu
+- Ultra: Lead menehi tugas → anggota kanthi paralel → moderator nyintesis, kanthi substitusi fallback, cooldown 10 menit, pass-through panggilan alat lan integrasi Tim Agen
+- Menu ukuran otomatis (240 px nganti min ((440 px, 92vw)); enem saluran host independen saengga kegagalan siji ora bakal ngilangi kontrol
 
 ## Wiwit cepet
 
-Pasang `dsh-effort-slider-pro` saka panel plugin DSH, atawa gunaké `install.cmd` / `install-profile.ps1`
-Tarik slider penalaran aja atau kecepatan ing menu model composer; klik kanan slider penalaran (ditekan 600 ms / Shift+F10) kanggo pengaturan tampilan
-Sidebar Lebih → Diskusi Kelompok ngatur aktif, diskusi wajib, ukuran (normal 2–20 / presisi tinggi 2–6), lan presisi; perubahan diterapake tanpa restart
+Instal `dsh-effort-slider-pro` saka panel plugin DSH, utawa gunakake `install.cmd` / `install-profile.ps1`.
+Seret penggeser alasan utawa kacepetan ing menu model komposer; klik tengen penggeser alesan (600 ms dawa / Shift + F10) kanggo setelan tampilan.
+Sidebar More → Group Discussion configures enable, forced discussion, size (normal 2–20 / high precision 2–6) lan presisi; owah-owahan ditrapake tanpa miwiti maneh.
 
 ## Syarat
 
-DeepSeek Harness desktop kanggo model sing bisa ngekaji; Fast Mode penting pake GPT sing diizinkan TeamoRouter lan proxy lokal loopback
+DeepSeek Harness desktop karo model alesan-kemampuan; Fast Mode mbutuhake whitelisted TeamoRouter GPTs lan lokal loopback proxy.
 
 ## Cathetan
 
-- Dibangun saka gabungan dua karya MIT: dsh-codex-effort-slider 2.0.4 lan dsh-think-speed 1.11.0, lihat NOTICE lan CONTRIBUTORS.md
-- Gagal anyar ing diskusi ngalami fallback menyang aliran resmi jadi pengguna selalu mendapetake jawaban
+- Dibangun kanthi nggabungake rong karya MIT: dsh-codex-effort-slider 2.0.4 lan dsh-think-speed 1.11.0, waca CATETAN lan CONTRIBUTORS.md.
+- Sembarang gagal ing diskusi tumiba bali menyang stream resmi supaya pangguna tansah njaluk jawaban.
 
 ## Lisensi & Kredit
 
-[MIT](../../../LICENSE); digabung saka dua proyek MIT, lihat NOTICE lan CONTRIBUTORS.md
+[MIT](../../../LICENSE); digabung saka rong proyek MIT, deleng NOTICE lan CONTRIBUTORS.md.
 
 ---
 

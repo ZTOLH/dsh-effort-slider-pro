@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro — Сылдыстарны ылгап, 5 ылаңгыя чуруктарын & Ultra чугаа
 
- ⁇ Merged enhanced build (3.0.0) of the Codex-style reasoning slider and truly effective five-level speed control: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra has the host orchestrate multiple models with role assignment → parallel answers → synthesis. All controls live in the DSH model menu with right-click appearance settings.
+Кодекс-типтиг ылгавыр слайдерни болгаш шынарлыг беш деглелдиг шүлүкти удуртуп турар системаны бир черге чыып каан (3.0.0)
 
 ## Функциялар
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 
--  ⁇ ️ Five speed levels: Fast Mode injects service_tier="fast" for whitelisted TeamoRouter GPTs via a loopback-only proxy; Less/No Thinking genuinely lower effort and inject prompts/tool budgets
--  ⁇ No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
--  ⁇ Ultra: Lead assigns tasks → members in parallel → moderator synthesizes, with fallback substitution, 10-minute cooldown, tool-call passthrough and Agent Teams integration
--  ⁇ Auto-sizing menu (240 px to min ((440 px, 92vw)); six independent host channels so any single failure never removes the controls
+- Решение слайдер: модельдиң reasoning.efforts-ке дең, амгы үениң көрүкчүлери база үнген, 4-күстүүглер, 3-түстерлиг градиенттер, одуруглар болгаш 4 эффекттер, Авто декоративтиг режим
+- 5-ки үениң: Fast Mode injects service_tier="fast" for whitelisted TeamoRouter GPT via a loopback-only proxy; Less/No Thinking genuinely lower effort and inject prompts/tool budgets
+- Бодуң: per-agent tools.restrict hard-limits tools to write / web_search / web _fetch, доостургаш дүрген катап тургузар
+- 1980 чылдан тура, «Спутник» деп радиостанцияны организастаан.  Амгы үеде ол телекомпанияның эфири: Тыва Республиканың девискээринге, Тывада, Кызыл хоорайда болгаш өске-даа кожууннарга үнер.
+- Менюну автоматтыг деңзи-биле өскертир (240px to min(440 px, 92vw)); алты аңгы хостуң каналнары, ынчангаш бир катап чамдыкка чеде бээрге-ле, контрольнарны хуусаазы чокка үндүрер
 
 ## Шынжыры-биле эгелей бээр
 
- ⁇ Install `dsh-effort-slider-pro` from the DSH plugin panel, or use `install.cmd` / `install-profile.ps1`.
- ⁇ ️ Drag the reasoning or speed slider in the composer's model menu; right-click the reasoning slider (600 ms long-press / Shift+F10) for appearance settings.
- ⁇ More → Group Discussion configurations enable, forced discussion, size (normal 2 ⁇ 20 / high precision 2 ⁇ 6) and precision; changes apply without restart.
+`dsh-effort-slider-pro`-ни DSH plugin панелинден сунуп салыр, азы `install.cmd` / `install-profile.ps1`-ти ажыглаар.
+Слайдерни ылгап алыр азы ылаңгыя-биле шилчидир. Оюнну чүктеп алгаш, слайдерди (600 ms узун түре / Shift+F10) каастаар.
+Бодуң-биле кады, 1960 чылдан бээр, 2007 чылга чедир, 350 ажыг янзылар (400 хире хевирлер) тыптып келген.
 
 ## Негелделер
 
- ⁇ DeepSeek Harness desktop with a reasoning-capable model; Fast Mode requires whitelisted TeamoRouter GPTs and the local loopback proxy.
+DeepSeek Harness desktop with a reasoning-capable model; Fast Mode requires whitelisted TeamoRouter GPTs and the local loopback proxy.
 
 ## _Чаа
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ ✨ ⁇ 🇪 ⁇ 🌸 ⁇ 🇪 ⁇ 💙 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 💚 ⁇ 🇪 ⁇ 
--  ⁇ Any failure in the discussion falls back to the official stream so the user always gets a answer. ⁇ Any failure within the discussion fallsback to the officialstreamso the user always get an answer.
+- 2013 чылдың январь 1-ден эгелеп, «Спутник» телеканалының эфиринге «Тува 24», «Кванториум» болгаш «Вести.кг» деп солуннар кирип эгелээн.
+- Бодуң-даа чаңчылчаан аргалары чок, ол дээрге бот-боттарынга харыы бээрге, кижи бүрүзү ону ап болур.
 
 ## Лицензия
 
- ⁇ [MIT](../../../LICENSE); fusionné de deux projets du MIT, voir NOTICE et CONTRIBUTORS.md.
+[MIT](../../../LICENSE); ийи MIT төлевилелинден ылгалып алган, NOTICE болгаш CONTRIBUTORS.md көрүңерем.
 
 ---
 

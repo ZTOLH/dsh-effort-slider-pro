@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Reasoning Slider, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro - Redenearjende slider, 5 snelheidsmodi en ultra diskusje
 
-Gegeve ‘enhanced build’ (3.0.0) vaan de Codex-style reasoning slider en eegewaardige five-level speed control: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra heet de host mei mei modelle op taakverdeling → parallele antwoorden → sintese. Alle kontroles zien in ‘DSH model menu’ met rechtsklik settings.
+Kombinearre ferbettere build (3.0.0) fan 'e Codex-styl redenearringslider en wirklik effektive snelheidskontrôle op fiif nivo's: Standert / Fast Mode (native fast tier) / Minder tinken / Gjin tinken / Ultra. Ultra hat de gasthear meardere modellen orkestreare mei rolopdracht → parallelle antwurden → synteze. Alle kontrôles libje yn it DSH-modelmenu mei ynstellings foar uterlik mei rjochts-klik.
 
 ## Funksjes
 
-- Reasoning slider: pas op ‘model’s reasoning.efforts’, live preview gegeve op release, 4 drag feels, 3-color gradients, stardust particles en 4 effects, Auto decorative mode
-- Five speed levels: Fast Mode injects service_tier="fast" foar whitelisted TeamoRouter GPTs via a loopback-only proxy; Less/No Thinking heet eegewaardige lètse effort en inject prompts/tool budgets
-- No Thinking: per-agent tools.restrict hard-limits tools te write / web_search / web_fetch, gegeve oonder op exit
-- Ultra: Lead toetakke taak → members in parallele → moderator sintese, mei fallback substitutie, 10-minute cooldown, tool-call passthrough en Agent Teams integratie
-- Auto-ommegeve menu (240 px oan min(440 px, 92vw)); zes inhaepelede hostkanalen zodat e gein enkel falie de kontrole neet verlèt
+- Skuifbalke foar redenearring: past him oan oan 'e redenearring fan it model. ynspannings, live foarbyld ynset by frijlitting, 4 draggefoelens, 3-kleurige gradienten, stardust dieltsjes en 4 effekten, Auto dekorative modus
+- Fiif snelheidsnivo's: Fast Mode injects service_tier = "fast" foar Whitelist TeamoRouter GPT's fia in loopback-allinich proxy; Minder / Gjin Thinking echt legere ynspanning en ynjeksje prompts / ark budzjetten
+- Gjin tinken: per-agent tools.beheine hurde limiten ark om te skriuwen / web_search / web_fetch, fuortdaliks hersteld by útgong
+- Ultra: Lead jout taken → leden yn parallel → moderator synthesizes, mei fallback-ferfanging, 10-minuten cooldown, tool-call passthrough en Agent Teams-yntegraasje
+- Auto-sizing menu (240 px oant min (440 px, 92vw)); seis ûnôfhinklike hostkanalen, sadat ien inkelde flater de kontrôles nea ferwideret
 
 ## Snelstart
 
-`dsh-effort-slider-pro` ierstel op de DSH pluginpaneel, of brûk `install.cmd` / `install-profile.ps1`.
-Slae de reaonings of de snelheidslider in de modelmenu vaan de composer; rechtsklik op de reaoningslider (600 ms langklik / Shift+F10) foar inzichte.
-Sidebar Mee → Group Discussion stellet in, gebeide, geveerde discussie, omtrekk (normaal 2–20 / hoge precisie 2–6) en precisie; veranderinge werke zèt neet op start.
+Ynstallearje `dsh-effort-slider-pro` fanút it DSH-pluginpaniel, of brûk `install.cmd` / `install-profile.ps1`.
+Sleep de redenaasje- of snelheidsregelaar yn it modelmenu fan 'e komponist; Rjochts-klikke op de redenearring slider (600 ms lang-druk / Shift + F10) foar uterlik ynstellings.
+Sidebar Mear → Groepdiskusje konfigurearret ynskeakelje, twongen diskusje, grutte (normaal 2–20 / hege presyzje 2–6) en presyzje; feroarings jilde sûnder opnij starte.
 
 ## Fersiken
 
-DeepSeek Harness desktop mei e reaoningskapele model; Fast Mode heet whitelisted TeamoRouter GPTs en de lokale loopback proxy.
+DeepSeek Harness buroblêd mei in redenearring-kapabel model; Fast Mode fereasket Whitelist TeamoRouter GPT's en de lokale loopback proxy.
 
 ## Notysje
 
-- Gebeurd door sjoerding vaan twee MIT werke: dsh-codex-effort-slider 2.0.4 en dsh-think-speed 1.11.0, zien NOTICE en CONTRIBUTORS.md.
-- Elke falie in de discussie giet oonder de offisiele stream zodat de gebruiker ealste e antwoerd krijt.
+- Boud troch it gearfoegjen fan twa MIT-wurken: dsh-codex-ynspanning-slider 2.0.4 en dsh-think-speed 1.11.0, sjoch NOTICE en CONTRIBUTORS.md.
+- Elke mislearring yn 'e diskusje falt werom nei de offisjele stream, sadat de brûker altyd in antwurd krijt.
 
 ## Lisinsje en tankbewiis
 
-[MIT](../../../LICENSE); gebeurd vaan twee MIT projekten, zien NOTICE en CONTRIBUTORS.md.
+[MIT](../../../LICENSE); gearfoege út twa MIT projekten, sjoch NOTICE en CONTRIBUTORS.md.
 
 ---
 

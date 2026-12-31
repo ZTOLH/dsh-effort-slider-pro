@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-mphamvu-slider-pro ⁇ Kulingalira Wopanda, 5 Liwiro mumalowedwe & Ultra Kukambirana
+# dsh-effort-slider-pro - Kukambitsirana Slider, 5 Speed ​​​​Modes & Ultra Discussion
 
-Anaphatikiza kumanga patsogolo (3.0.0) wa Codex-kalembedwe kulingalira slider ndi kwenikweni ogwira asanu mlingo liwiro kulamulira: Standard / Fast mumalowedwe (native mwamsanga wosanjikiza) / Osachepera Kuganiza / No Kuganiza / Ultra. Ultra ali khamu orchestrate angapo zitsanzo ndi udindo udindo → kufanana mayankho → kaphatikizidwe. zonse amazilamulira moyo mu DSH chitsanzo menyu ndi pomwe pitani maonekedwe zoikamo.
+Anaphatikiza kumanga patsogolo (3.0.0) wa Codex-kalembedwe kulingalira slider ndi kwenikweni ogwira asanu mlingo liwiro ulamuliro: Standard / Fast mumalowedwe (native mwamsanga wosanjikiza) / Osachepera Kuganiza / No Kuganiza / Ultra. Ultra ali khamu orchestrate angapo zitsanzo ndi udindo udindo → kufanana mayankho → kaphatikizidwe. zonse amazilamulira moyo mu DSH chitsanzo menyu ndi pomwe pitani maonekedwe zoikamo.
 
 ## Zinthu Zake
 
 - Kulingalira slider: amasinthira chitsanzo cha kulingalira.efforts, moyo chithunzithunzi anachita pa kumasulidwa, 4 kukoka amamva, 3-mtundu gradients, nyenyezi fumbi particles ndi 4 zotsatira, Auto chokongoletsera akafuna
-- asanu liwiro milingo: Fast mumalowedwe injects service_tier="mofulumira" kwa whitelisted TeamoRouter GPTs kudzera loopback-yekha proxy; Less/No Kuganiza kwenikweni m'munsi khama ndi jekeseni prompts / chida bajeti
-- No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
-- Ultra: Lead amagawira ntchito → mamembala mofananamo → woyang'anira amapanga, ndikusintha kosinthika, mphindi 10 zoziziritsa kukhosi, kuyitanitsa zida ndi kuphatikiza kwa Agent Teams
-- Auto-sizing menyu (240 px kuti min ((440 px, 92vw)); asanu ndi ufulu wodzilamulira khamu njira kotero aliyense limodzi kulephera konse amachotsa amazilamulira
+- Masitepe asanu liwiro: Fast mumalowedwe injects service_tier="mofulumira" kwa whitelisted TeamoRouter GPTs kudzera ndi kuzungulira-yekha proxy; Less/No Thinking kwenikweni m'munsi khama ndi jekeseni prompts / chida bajeti
+- Palibe Kuganiza: per-agent tools.restrict zovuta malire zida kulemba / web_search / web_fetch, kubwezeretsedwa yomweyo pa kuchoka
+- Ultra: Lead amagawira ntchito → mamembala mofananamo → woyang'anira amapanga, ndi m'malo obwerera, mphindi 10 yozizira, chida-kuyitanitsa kudutsa ndi kuphatikiza kwa Magulu a Agent
+- Auto-kukula menyu (240 px kuti min ((440 px, 92vw)); asanu ndi ufulu wodzilamulira khamu njira kotero aliyense limodzi kulephera konse amachotsa amazilamulira
 
 ## Yambani Mwamsanga
 
 Ikani `dsh-effort-slider-pro` kuchokera DSH pulogalamu yowonjezera gulu, kapena ntchito `install.cmd` / `install-profile.ps1`.
 Kokani mfundo kapena liwiro slider mu wolemba chitsanzo menyu; Dinani lamanja pa mfundo slider (600 ms yaitali-atolankhani / kuloza + F10) kwa maonekedwe zoikamo.
-Sidebar More → Gulu Kukambirana masanjidwe athe, anakakamiza kukambirana, kukula (wamba 2 ⁇ 20 / mkulu mwatsatanetsatane 2 ⁇ 6) ndi mwatsatanetsatane; kusintha ntchito popanda kuyambiransoko.
+Sidebar More → Kukonzekera kwa Zokambirana za Gulu kumathandizira, kukambirana mokakamiza, kukula (2-20 / kulondola kwambiri 2-6) ndi kulondola; zosintha zimachitika popanda kuyambitsanso.
 
 ## Zofunika
 
@@ -24,12 +24,12 @@ DeepSeek Harness kompyuta ndi kulingalira-okhoza chitsanzo; Fast mumalowedwe ama
 
 ## Zosonyeza
 
-- Anamangidwa mwa kuphatikiza ntchito ziwiri za MIT: dsh-codex-effort-slider 2.0.4 ndi dsh-think-speed 1.11.0, onani ZINDIKIZO ndi CONTRIBUTORS.md.
-- Kulephera kulikonse m'kukambitsirana kumabwerera ku mtsinje wovomerezeka kotero wogwiritsa ntchito nthawi zonse amapeza yankho.
+- Anamangidwa ndi merging ntchito MIT awiri: dsh-codex-khama-slider 2.0.4 ndi dsh-kuganiza liwiro 1.11.0, onani ZINDIKIRO ndi CONTRIBUTORS.md.
+- Kulephera kulikonse pa kukambitsirana kumabwerera ku mtsinje wa boma kotero wogwiritsa ntchito nthawi zonse amapeza yankho.
 
 ## Chilolezo & Zopatsidwa
 
-[MIT](../../../LICENSE); anaphatikizidwa kuchokera ku ntchito ziwiri MIT, onani ZINDIKIZO ndi CONTRIBUTORS.md.
+[MIT](../../../LICENSE); anaphatikizidwa kuchokera ku MIT ntchito ziwiri, onani ZINDIKIZO ndi CONTRIBUTORS.md.
 
 ---
 

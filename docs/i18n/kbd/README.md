@@ -14,7 +14,7 @@ IэщIагъэлIхэр
 
 ## ПIалъэ кIэщIым и щыхьэт
 
-Файлхэр
+`dsh-effort-slider-pro` Фай `install.cmd` л `install-profile.ps1` хэр
 СщIэхъуэ рызыужьынымкIэ е нэхъыщIэу щытыным папщIэ слайдерыр композиторым и меню-м; щIэтхауэ, дыжьыну кIуэцIыIу ящIыу (600 ms-кIэщIрэ пхужыIэн / Shift+F10) Iэмалхэм я къэгъэлъэгъуэныгъэм.
 Group Discussion configures enable, forced discussion, size (normal 2–20 / high precision 2-6) and precision; changes apply without restarting.
 

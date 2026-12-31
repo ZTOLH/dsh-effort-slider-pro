@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Rasoning Slider, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro - Slider buy xalaat, 5 anam yu gaaw & waxtaan bu xóot
 
-Jëfandikoo na ab jëfekaay bu ñu gën a rafet (3.0.0) ci jafe-jafey xalaat yu Codex, te am solo bu baax ci juróomi wàll yuy toppatoo: Standard / Fast Mode (Native fast tier) / Less Thinking / No Thinking / Ultra.
+Jëfandikoo na ab jëfekaay bu gën a rafet (3.0.0) ci jëfekaay bi ñu def ci Codex ak ay toppatoo yu am solo yu mat ci juróomi wàll yuy teg loxo: Standard / Fast Mode (Native fast tier) / Less Thinking / No Thinking / Ultra. Ultra dafay tax ne boroom kër gi di jëfandikoo ay misaal yu bari, ci boole ko ak joxe-biiram → tontu yu ànd ak moom → jële-biiram.
 
 ## Xët yi ci wàll gi
 
-- Rasoning slider: dafay soppeeku ak modil bi. effort, live preview bu ñu joxe, 4 drag feel, 3-color gradients, stardust particles and 4 effects, Auto decorative mode
-- Juróom-benni taxawaay: Mode Fast dafay dugal service_tier="fast" ci GPTs yi nekk ci téere bu weex bi, jaarale ko ci ab proxy bu mujj rekk; Less/No Thinking dina gën a néew doole te yokk ay laaj / tool
-- No Thinking: per-agent tools.restrict hard-limits tool to write / web_search / web_fetch, restored immediately on exit
-- Ultra: Njiitu jëfandikukat bi dafay joxe liggéey yi → bokk ci benn boor → njiit bi dafay dajale, ànd ak soppi-soppi, 10i minut yu mujj, diisoo tool-woote ak integrasi Team yi
-- Menu auto-dimensioning (240 px to min ((440 px, 92vw)); juróom benni canaal yu ñuul yu nekk ngir benn benn ñàkk du génne kilifteef yi
+- Slideer bu xalaat: dafay soppi ak xalaat yi.ñeeñoo yi, preview bu sax bi ñu ko bàyyi, 4 déggoo yu xëy, 3 déggoo yu laal, ay particules yu ndànk ak 4 efekti, mode auto décoratif
+- Juróom-benni taxawaay: Mode Fast dafay dajale service_tier="fast" ngir GPT yi nekk ci téere bu weex bi, jaarale ko ci ab proxy bu ñu defal loopback rekk; Less/No Thinking dina gën a néew doole ak dajale ay laaj/baaj yu jëfandikukat yi
+- Amul xalaat: jumtukaay yu nekk-ak-sëriñ. dawal jumtukaayi tëralin yi ci bind / web_search / web_fetch, ñu delloo ko saa su ne génn
+- Ultra: Njiitu jëfandikukat bi dafay jox ay liggéey → bokk ci benn boor → njiit bi dafay dajale, ak soppi-sopppi, 10i minut yu mujj, ab woote bu jëm ci jumtukaay yi ak ag integratiŋ Team yi
+- Menu bu ñuy yokk (dégg) ci ay xët yu nekk, di: 240 px to min ((440 px, 92vw)); juróom benni kanal yu ñu mën a def ba kenn àttanul benn yoon ngir bañ a tas
 
 ## Jëfandikukat bu mucc
 
-Jëfandikoo `dsh-effort-slider-pro` ci panel plug-in DSH, walla jëfandikoo ZPT1Z / `install-profile.ps1`.
-Tëral sëlëpukaay bi di xalaat walla taxawaay bi ci menu bu modil bi; klik-or ci sëlëppukaay bi (600 ms long-press / Shift+F10) ngir settings yu mel.
-Wàll:Sidebar More → Waxtaan ci mbooleem xët yi lëkkalook, waxtaan bu dooleel, màgg (normale 2 ⁇ 20 / rafetlu 2 ⁇ 6) ak ràññee; soppi yi dañuy jëfandikoo te bañ a tàmbliwaat.
+Jëfalu `dsh-effort-slider-pro` ci tool wi ñuy jëfandikoo ci DSH, walla jëfandikoo `install.cmd` / `install-profile.ps1`.
+Nërël ab diggu-sugal ci xët yi di tekki walla yuy taxawaay ci menu bu modil bi; klik-oor ci diggu-sugaayu xët yi (600 ms long-press / Shift+F10) ngir settings yu jëm kanam.
+Sidebar More → Waxtaan ci kuréel dafay tax ñu mëna, waxtaan buñ forse, dayo (normal 2–20 / 2–6 bu gëna jubal) ak gëna jubal; coppite yi dina ñu am te doo tàmbaliwaat.
 
 ## Yëfandikukat yi
 
-DeepSeek Harness desktop bi ak benn modil bu man a xalaat; Fast Mode soxla na GPTs yu TeamoRouter yi ñu bind ci wàll wi weex te proxy bu localis.
+DeepSeek Harness desktop ak benn model bu man a xalaat; Fast Mode soxla na GPTs yu TeamoRouter yi ñu bind ci wàll wi weex te proxy bi ñuy wax loopback.
 
 ## Xët yi ci wàll gi
 
 - Jëfandikoo nañu ko ci boole ñaari jëf yu MIT: dsh-codex-effort-slider 2.0.4 ak dsh-think-speed 1.11.0, seetal NOTICE ak CONTRIBUTORS.md.
-- Ku àttan ci waxtaan wi, dina delloo ko ci wàllug mbind mi ngir jëfandikukat bi am lu muy tontu.
+- Ku am lu ko mënul a wax ci xët wi, dina delloo ci wàllug jëfandikukat bi ngir mu am tontu.
 
 ## Lisans ak cox-cox
 
-[MIT](../../../LICENSE); mu ngi jóge ci ñaari pexe yu MIT, seetal NOTICE ak CONTRIBUTORS.md.
+[MIT]{\ LICENSE}); mu ngi jóge ci ñaari pexe yu MIT, gis NOTICES ak CONTRIBUTORS.md.
 
 ---
 

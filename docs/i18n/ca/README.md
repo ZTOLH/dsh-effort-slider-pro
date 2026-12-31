@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Deslitzador de raonament, 5 modes de velocitat i discussió Ultra
+# dsh-effort-slider-pro - Control lliscant de raonament, 5 modes de velocitat i ultra discussió
 
-Integrat una versió millorada (3.0.0) del deslitzador de raonament en estil Codex i un control de velocitat realment efectiu en cinc nivells: Estàndard / Mode Ràpid (nivell ràpid natiu) / Menys Raonament / Sense Raonament / Ultra. En Ultra, l'host coordina múltiples models amb assignació de paper → respostes paral·leles → síntesi. Tots els controls es troben al menú del model de DSH amb opcions d'ajust al fer clic amb el botó dret.
+Combinació millorada (3.0.0) del control lliscant de raonament d'estil Codex i control de velocitat de cinc nivells realment efectiu: Mode estàndard / ràpid (nivell ràpid natiu) / Menys pensament / Sense pensament / Ultra. Ultra fa que l'amfitrió orquestre diversos models amb assignació de rols → respostes paral·leles → síntesi. Tots els controls es troben al menú del model DSH amb la configuració d'aparença del clic dret.
 
 ## Característiques
 
-- Deslitzador de raonament: s'adapta a l'esforç de raonament del model, visualització en temps real incorporada en la versió lliure, 4 sensacions de deslitzat, gradients de 3 colors, partícules de stardust i 4 efectes, mode decoratiu automàtic
-- Cinc nivells de velocitat: el Mode Ràpid injecta service_tier="fast" per a GPTs autoritzats al TeamoRouter mitjançant un proxy exclusiu de loopback; Menys/Sense Raonament reduïx genuinament l'esforç i injecta budgets d'ordres/unes
-- Sense Raonament: els límits d'accés a eines per agent es limiten a escriure / web_search / web_fetch, i es restitueixen immediatament al sortir
-- Ultra: l'agent líder assigna tasques → els membres les realitzen en paral·lel → el moderador síntesis, amb substitució de contingut, refresc de 10 minuts, passatge d'execució d'eines i integració amb Agent Teams
-- Menú amb auto-ajustament (240 px a min(440 px, 92vw)); sis canals independents de servidor perquè cap falla individual elimini els controls
+- Control lliscant de raonament: s'adapta al raonament del model. esforços, previsualització en directe compromesa al llançament, 4 sensacions d'arrossegament, degradats de 3 colors, partícules de pols d'estrelles i 4 efectes, mode decoratiu automàtic
+- Cinc nivells de velocitat: el mode ràpid injecta service_tier="fast" per als GPT de TeamoRouter a la llista blanca mitjançant un servidor intermediari només de bucle; Menys/Sense pensar realment redueix l'esforç i injecta pressupostos d'indicacions/eines
+- Sense pensar: eines per agent. Restrict eines de límits durs per escriure / web_search / web_fetch, restaurades immediatament a la sortida
+- Ultra: el líder assigna tasques → membres en paral·lel → síntesi del moderador, amb substitució alternativa, temps de reutilització de 10 minuts, trucada d'eina i integració d'equips d'agent
+- Menú de mida automàtica (240 px a min (440 px, 92vw)); sis canals d'amfitrió independents, de manera que cap fallada no elimina mai els controls
 
 ## Un començament ràpid
 
-Instal·la `dsh-effort-slider-pro` des del panel de plugins DSH, o utilitza `install.cmd` / `install-profile.ps1`.
-Tira el slider de raonament o velocitat al menú del model del compositor; fa un clic dret al slider de raonament (pressió llarga de 600 ms / Shift+F10) per configurar l'aparença.
-Sidebar Més → Discussió grupal configura l'activació, discussió forçada, mida (normal 2–20 / precisió elevada 2–6) i precisió; les modificacions es fan sense reiniciar.
+Instal·leu `dsh-effort-slider-pro` des del tauler de connectors de DSH o utilitzeu `install.cmd` / `install-profile.ps1`.
+Arrossegueu el control lliscant de raonament o velocitat al menú del model del compositor; Feu clic amb el botó dret al control lliscant de raonament (premsa llarga 600 ms / Maj+F10) per a la configuració de l'aparença.
+Barra lateral Més → La discussió en grup configura l'habilitat, la discussió forçada, la mida (normal 2–20 / alta precisió 2–6) i la precisió; els canvis s'apliquen sense reiniciar.
 
 ## Requisits
 
-DeepSeek Harness per a desktop amb un model capaç de raonar; el mode ràpid requereix GPTs whitelisted del TeamoRouter i el proxy local de bucle.
+Escriptori DeepSeek Harness amb un model capaç de raonar; El mode ràpid requereix GPT de TeamoRouter a la llista blanca i el servidor intermediari de bucle local.
 
 ## Notes
 
-- Construït integrant dos treballs MIT: dsh-codex-effort-slider 2.0.4 i dsh-think-speed 1.11.0, veure NOTICE i CONTRIBUTORS.md.
-- Quan hi ha un error en la discussió es torna a l'escàndol oficial perquè l'usuari sempre obtengui una resposta.
+- Creat mitjançant la fusió de dues obres del MIT: dsh-codex-effort-slider 2.0.4 i dsh-think-speed 1.11.0, vegeu NOTICE i CONTRIBUTORS.md.
+- Qualsevol fallada en la discussió recau en el flux oficial de manera que l'usuari sempre rep una resposta.
 
 ## Licència i crèdits
 
-[MIT](../../../LICENSE); integrat des de dos projectes MIT, veure NOTICE i CONTRIBUTORS.md.
+[MIT](../../../LICENSE); fusionats a partir de dos projectes del MIT, vegeu NOTICE i CONTRIBUTORS.md.
 
 ---
 
