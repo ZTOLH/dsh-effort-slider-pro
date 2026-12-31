@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Kuzirikana ku ngingo, 5 modes speed & Ultra Discussion
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Integuro y'ubwubatsi bwongerewe (3.0.0) ya codex-style reasoning slider hamwe n'ubuyobozi bwubahiriza umuvuduko w'ibipimo bitanu: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra ifise umwakiranyi arorereza amamodeli menshi afatiye ku gikorwa → inyishu zisa na zo → synthesis.
+Hashizwe hamwe inyubako yongerejwe (3.0.0) y'umwirondoro w'imvugo ya Codex hamwe n'ubugenzuzi bw'umuvuduko w'ibice bitanu: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra.
 
 ## Ibimenyetso
 
-- Igikoresho co gutora ivyiyumviro: kirashobora guhuza n'ivyo iyo moderi itora, igiteramo c'imbere mu buzima bw'umuntu igihe cose kizoba gitanguye gukoreshwa, 4 vyogufasha guhungabana, 3 vyogira amabara, ibicumuro vyo mu ruhanga rw'inyenyeri hamwe n'ivyiza 4, uburyo bwo kwambara ubwato
-- Ibipimo bitanu vy'umwanya: Imigambi ya Fast Mode iratanga service_tier="fast" ku ma GPT yo mu bwoko bwa TeamoRouter agenewe gutorwa ku rutonde rw'abagize umwuga biciye ku buyobozi bw'umurongo gusa; Gutari bike/Nta kwiyumvira cane, n'amafaranga y'imfashanyo/ibikoresho
-- Nta kwiyumvira: ku mugenziwe.guhagarika ibikoresho bigira imipaka ikomeye yo kwandika / web_search / web_fetch, ugasubizwaho ubwo nyene igihe uvuye
-- Ultra: Lead iraha akazi → abanywanyi mu buryo buhuye → moderator irakora syntheses, hamwe na fallback substitution, 10 min cooldown, tool-call pasthrough na Agent Teams integration
-- Igicapo co kwiyunguruza (240 px gushika min(440 px, 92vw)); amabara 6 yigenga yo kwakira kugira ngo ikosa rimwe gusa ntirikureho ivyo kugenzura
+- Impanuro z'umusozo: bihuza n'imvo z'igishushanyo. utwigoro, kuraba imbere y'igihe igihe catanzwe, kwumva 4 gushuha, amabara 3 y'amabara, utubumbe tw'umukungugu w'inyenyeri hamwe n'ingaruka 4, Uburyo bwo gushariza bwikora
+- Ibice bitanu vy'umuvuduko: Uburyo bwihuse bwinjiza service_tier="fast" ku ma GPT ya TeamoRouter yashizwe ku rutonde rw'abazungu biciye kuri proxy yo gusubira inyuma gusa; Buto / Nta kwiyumvira vyukuri inguvu nkeya no kwinjiza ibisabwa/ingengo y'imari y'ibikoresho
+- Nta kwiyumvira: ibikoresho vya buri mukozi. kugabanya ibikoresho bitagira aho bigarukira mu kwandika / web_search / web_fetch, bisubirwamwo ubwo nyene igihe bivuye
+- Ultra: Umuyobozi aratanga ibikorwa → abanywanyi mu buryo bumwe → umuhagarikizi arahuza, hamwe n'ugusubiriza gusubirira, iminota 10 yo guhagarika, guhamagara ibikoresho no gushiraho imigwi y'abakozi
+- Uburyo bwo guhinduranya ubunini bw'imashini (240 px gushika ku min ((440 px, 92vw)); imishwarara itandatu yigenga y'umukozi ku buryo ikosa rimwe ritigera rikuraho ibikomerezwa
 
 ## Gutangura ningoga
 
-Niwishire `dsh-effort-slider-pro` mu gikoresho co gukwiragiza DSH, canke ukoreshe `install.cmd` / `install-profile.ps1`.
-Nuce ugenda urarondera ingene wofata ingingo canke ukurondera umuvuduko mu rutonde rw'ibikoresho vy'umwanditsi; nuce uterera ibubamfu ku ngingo yo gufata ingingo (imvugo y'igihe kirekire ya 600 ms / Shift+F10) kugira ubone uko ubona ibintu.
-Ibara ry'inyuma More → Discussion Group iratuma haba ibiganiro vy'indemesho, bigakorwa ku nguvu, bifise uburebure (bisanzwe 2 ⁇ 20 / bingana n'ubwiza bw'ibanga 2 ⁇ 6) be n'ubuhinga butomoye; ivyo vyahindutse birakora ata kwongera gutangura.
+Nushireho `dsh-effort-slider-pro` ukoresheje DSH plugin, canke ukoreshe `install.cmd` / `install-profile.ps1`.
+Kurura uruzitiro rw'ivyiyumviro canke umuvuduko muri menu y'igishushanyo c'umucuraranzi; kanda iburyo kuri uruzitiro rwivyiyumviro (600 ms-komeza umwanya muremure / Shift+F10) kugira ushobore gushiraho uburyo bwo kuboneka.
+Mu nkingi y'inyuma More → Ibiganiro vy'imigwi birashobora guhindurwa, ibiganiro bihanitse, ubunini (bisanzwe 2 ⁇ 20 / ubugororotsi bukomeye 2 ⁇ 6) n'ubugororotsi; impinduka zikora ata gusubira gutangura.
 
 ## Ibisabwa
 
-DeepSeek Harness desktop ifise imodeli ishoboye kwiyumvira; Fast Mode irasaba GPTs zo mu rutonde rw'abahinga b'imashini (TeamoRouter) hamwe n'umushinga wo gusubiramwo uruzitiro rwo muri ako karere.
+DeepSeek Harness desktop ifise imiterere ishobora kwiyumvira; Uburyo bwihuse bukeneye GPTs za TeamoRouter ziri ku rutonde rwera hamwe na proxy ya loopback yo mu karere.
 
 ## Amanota
 
-- Yashinzwe mu guhuriza hamwe ibikorwa bibiri vya MIT: dsh-codex-effort-slider 2.0.4 na dsh-think-speed 1.11.0, raba NOTICE and CONTRIBUTORS.md.
-- Ukutumvikana kwose mu kiganiro kugaruka ku murongo w'amakuru, kugira ngo uwukoresha agume aronka inyishu.
+- Yashizweho mu guhuza ibikorwa bibiri vya MIT: dsh-codex-effort-slider 2.0.4 na dsh-think-speed 1.11.0, reba NOTICE na CONTRIBUTORS.md.
+- Ikosa iryo ari ryo ryose mu biganiro rica rigaruka ku murongo w'amakuru yemewe, gutyo nyene kuyikoresha yama aronka inyishu.
 
 ## Urutonde rw'ibitabu vy'umutsindo
 
-[MIT](../../../LICENSE); yavuye mu mishinga ibiri ya MIT, raba INYAMVUZI na CONTRIBUTORS.md.
+[MIT](../../../LICENSE); yavuye mu migambi ibiri ya MIT, raba NOTICE na CONTRIBUTORS.md.
 
 ---
 

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Okulowooza ku Slide, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Yakola enteekateeka y'okuteekawo ebitundu bingi mu ngeri ey'enjawulo, nga bw'eyita "Slide" (slide) n'okukyusa omutindo gw'obudde.
+Enkola eyongeddwamu amaanyi (3.0.0) eya Codex-style reasoning slider n'obuwanguzi obw'emirundi etaano: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra.
 
 ## Ebintu
 
-- Slide ey'okulowooza: egoberera endowooza y'omutindo.Emirimu, okulabirira mu maaso nga bukyali ku mulundi gw'okufulumya, 4 emizannyo gy'okukema, 3 ez'amalala, ebitundu by'enfuufu ez'emmunyeenye n'ebifaananyi 4, Auto decoration mode
-- Ensonga ttaano ez'obutono: Fast Mode enjuyi service_tier="fast" ku GPT z'e TeamoRouter eziyitibwa Whitelisted nga zijjudde loopback-only proxy; Less/No Thinking really lower effort and inject prompt/tool budgets
-- Tewali Kufumiitiriza: buli muweereza by'akozesa.ebikozesebwa ebikaluubirira okuwandiika / web_search / web_fetch, biddamu amangu ddala nga bagenze
-- Ultra: Lead attribute tasks → members in parallel → moderator synthesizes, with fallback substitution, 10-minute cooldown, tool-call passthrough and Agent Teams integration
-- Emmenyu ey'okukulaakulanya (240 px okutuuka ku min(440 px, 92vw)); enkutu mukaaga ez'enjawulo ez'okubeerawo bwe kityo obutali butuukirivu bwokka tebuggyawo bikola
+- Enkola ey'okulowooza: ekwatagana n'enkola y'ekikugu, okwetegereza mu butereevu nga kifulumiziddwa, enneewulira 4 ez'okusika, emibala 3 egy'okugayaalirira, obutundutundu bw'enfuufu y'emmunyeenye era n'ebikolwa 4, Embeera ya Auto decorative
+- Emitendera etaano egy'obwangu: Embeera ey'amangu eteeka service_tier="fast" eri GPTs eza TeamoRouter eziri ku lukalala lw'ebweru ng'eyita mu proxy eya loopback yokka; Less/No Thinking ekendeeza ddala ku buzibu n'okuteekamu ebibuuzo / ebisale by'ebintu
+- No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
+- Ultra: Omukulembeze awa emirimu → Ababaka mu ngeri ey'emu → omuteesiteesi akola, n'okuddaabiriza okuddaabiriza, okukkakkana kw'eddakiika 10, okuyita mu kukozesa ebyuma n'okugatta ttiimu z'abakungu
+- Emmeeza ey'okuyiiya mu bukadde (240 px okutuuka ku min ((440 px, 92vw)); emikutu omukaaga egy'obwetwaze ne kiba nti obuzibu obumu tebuggyawo biragiro
 
 ## Okutandika Amangu
 
-Ssaawo `dsh-effort-slider-pro` okuva ku DSH plugin panel, oba kozesa `install.cmd` / `install-profile.ps1`.
-Genda mu mpisa oba mu sipiidi y'okuvuga mu mmotoka y'omuwandiisi; kkiriza ku ddyo ku sipiidi y 'empisa (600 ms long-press / Shift+F10) okusobola okumanya engeri gye yeeyisaamu.
-Sidebar More → Group Discussion eyatandikawo, okubuulirira okukakibwa, omuwendo (omutindo 2 ⁇ 20 / obwenkanya obw'amaanyi 2 ⁇ 6) n'obwenkanya; enkyukakyuka zikwata awatali kutandika.
+Teekawo `dsh-effort-slider-pro` okuva mu pulogulaamu ya DSH, oba kozesa `install.cmd` / `install-profile.ps1`.
+Londa ekikendeeza eky'ensonga oba obwangu mu menyu y'omutunzi w'ennyimba; kkiriza kikkirize ky'ekikendeeza (600 ms long-press / Shift+F10) okusobola okuteekawo endabika.
+Ekitebe ky'ebbali More → Enkola y'okwogera mu kibinja emukkiriza, okuwaliriza okukubaganya ebirowoozo, obugazi (obutonde 2 ⁇ 20 / obutuufu obw'amaanyi 2 ⁇ 6) n'obutuufu; enkyukakyuka zikolera awatali kutandikawo.
 
 ## Ebisaanyizo
 
-DeepSeek Harness desktop nga erina emizingo egikolera ku nsonga; Fast Mode yeetaaga GPT z'e TeamoRouter eziri mu lukalala lw'abaziguzi n'omubaka wa local loopback proxy.
+DeepSeek Harness desktop ne reasoning-capable model; Fast Mode yeetaaga whitelisted TeamoRouter GPTs ne local loopback proxy.
 
 ## Ebimu ku byo
 
-- Yateekebwawo ng'okugatta ku mirimu ebiri egy'omu MIT: dsh-codex-effort-slider 2.0.4 ne dsh-think-speed 1.11.0, laba NOTICE and CONTRIBUTORS.md.
-- Buli kikyamu mu njogerera kiva ku mukutu gwaffe ogwa ofiisi olwo omukozesa abeere n'eddoboozi.
+- Yazimbibwa nga yeegatta emirimu ebiri egy'omu MIT: dsh-codex-effort-slider 2.0.4 ne dsh-think-speed 1.11.0, laba NOTICE ne CONTRIBUTORS.md.
+- Okulemererwa kwonna mu kukubaganya ebirowoozo kudda ku mukutu gw'amawulire ne kiviirako omukozesa okufuna eky'okuddamu.
 
 ## License & Credits
 
-[MIT](../../../LICENSE); ekwatiddwa okuva mu pulojekiti bbiri eza MIT, laba NOTICE ne CONTRIBUTORS.md.
+[MIT](../../../LICENSE); ekwataganyizibwa ku pulojekiti bbiri eza MIT, laba NOTICE ne CONTRIBUTORS.md.
 
 ---
 
