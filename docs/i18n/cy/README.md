@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Slider ar gyfer ymddangos, 5 ffordd o ffordd a discussion Ultra
+# Dsh-effort-slider-pro ⁇ Reasoning Slider, 5 o ffyrdd cyflymder & Ultra Discussion
 
-Cymryd y gweithredu o fewn (3.0.0) o'r slider ar gyfer ymddangos a chyflwr o ffordd o ffordd; Standard / Fast Mode (gweithredu ar gyfer y gwestai fast) / Less Thinking / No Thinking / Ultra. Mae Ultra yn gweithredu ar gyfer y gweithredu ar gyfer y gweithredu, ac mae'r gweithredu yn gweithredu ar gyfer y gweithredu.
+Mae'r ffigwr wedi codi i fyny (3.0.0) o'r sgleider rhesymeg arddull Codex a rheolaeth cyflymder pum lefel effeithiol iawn: Safonau / Rhythref gyflym (tier cyflym naturiol) / llai meddwl / dim meddwl / Ultra. Mae gan Ultra y gwesteg orchestrate model lluosog gyda chyfarn rôl → atebion parallel → synthesis. Mae pob rheolaeth yn byw yn y menu model DSH gyda lleoliadau ymddangosiad cliciwch dde.
 
 ## Mae'r nodweddion
 
-- Slider ar gyfer ymddangos: mae'n gweithredu ar gyfer ymddangos e.efforts, mae'r gweithredu yn ddefnyddio ar gyfer y gweithredu, 4 ffordd o gynllunio, 3-cyfres, partialed ar gyfer y gweithredu a 4 effaith, mae'n gweithredu ar gyfer y gweithredu.
-- 5 ffordd o ffordd: mae Fast Mode yn cynnig service_tier="fast" ar gyfer ymddangos TeamoRouter GPTs ar gyfer y gweithredu, ac mae Less/No Thinking yn cynnig ar gyfer y gweithredu.
-- No Thinking: mae'r gweithredu ar gyfer y gweithredu yn cynnig ar gyfer y gweithredu, yn ddefnyddio ar gyfer y gweithredu, ac mae'n cael ei gynnal yn y gweithredu.
-- Ultra: mae'r gweithredu yn cynnig ar gyfer y gweithredu, ac mae'r gweithredu yn cynnig ar gyfer y gweithredu, ac mae'n cynnig ar gyfer y gweithredu, 10 min o gynllunio, mae'n cynnig ar gyfer y gweithredu a chyflwr ar gyfer y gweithredu.
-- Gweld y gweithredu (240 px i min(440 px, 92vw)); six canlunion ar gyfer y rhifau, fodd bynnag yn ymddangos y ddefnyddiwr
+- Sgleider rheswm: sy'n addasu i rhesymasiwn y model. ymdrechion, rhagolwg byw wedi'i wneud ar ryddhau, 4 deimlo traws, 3 lliw o graddedient, partïciau cefn seren a 4 effeithiau, Modi adnodol awtomatig
+- Pennau lefelau cyflymder: Mae'r Modi gyflym yn ymosodi gwasanaeth_tier="fast" ar gyfer GPTs TeamoRouter a geir y rhestr gwyn drwy gyflenwr loopback- unig; llai/Peidio ag meddwl yn wir yn lleihau ymdrech ac yn ymosodiad prosiectau / offer
+- Dim meddwl: per-agent tools.restrict strwythurau llym i ysgrifennu / web_search / web_fetch, adfer yn syth ar ôl mynd allan
+- Ultra: Lead yn rhoi tasgau → aelodau'n gydnaws → mae moderator yn synthesau, gyda chyflwyno ôl-ddybyn, 10 munud o adrefnu, pas trwy alw offer a chydweithio tîm asiant
+- Mae'r rhestr o ddal awtomatig (240 px i min(440 px, 92vw)); chwe sianel cynnal annibynnol felly ni fydd unrhyw ddiffyg un byth yn dileu'r rheolyddion
 
 ## Dechreuad cyflym
 
-Gwnewch `dsh-effort-slider-pro` o'r panel plugin DSH, neu `install.cmd` / `install-profile.ps1`.
-Gwnewch y gweithredu neu y gweithredu ar gyfer y model yn y mewnbwn; dychwelyd y gweithredu ar gyfer y gweithredu (600 ms ar gyfer dychwelyd / Shift+F10) i gyfrifion.
-Yn y gwestai, "More" → "Group Discussion" yn gweithredu, yn ymddangos, yn ymddangos, y ffordd (normal 2–20 / y ffordd ar gyfer y gweithredu 2–6) ac y gweithredu; mae'r cyflwr yn cael ei ddefnyddio gan ymddangos.
+Ynstalowch `dsh-effort-slider-pro` o'r panel y plugin DSH, neu ddefnyddio `install.cmd` / `install-profile.ps1`.
+Gweler y rhesymeg neu'r glysydd cyflymder yn ddewislen model y cyfansoddwr; cliciwch ar dde ar y glisydd rhesymeg (600 ms-press-long / Shift+F10) i osod ffigurau ymddangosiad.
+Y bar ochr More → Cyflwr Disgyfwng Grŵp yn galluogi, trafodaeth gorfodi, faint (normal 2 ⁇ 20 / presesiwn uchel 2 ⁇ 6) a pheryglonrwydd; mae newidiadau'n berthnasol heb ail- ddechrau.
 
 ## Gofynion
 
-Dethel DeepSeek Harness ar gyfer y model a chyfrifol, yn ymddangos y gweithredu yn ymddangos y TeamoRouter GPTau a'r proxy ar gyfer y gweithredu.
+DeepSeek Harness desktop gyda model sy'n gallu rhesymeg; Mae modd cyflym yn gofyn am GPTs TeamoRouter a'r proxy loopback lleol.
 
 ## Nodynnau
 
-- Cymryd o dwy gweithredu MIT: dsh-codex-effort-slider 2.0.4 ac dsh-think-speed 1.11.0, gweld NOTICE ac CONTRIBUTORS.md.
-- Yn ymddangos y gweithredu yn y gweithredu, mae'r gweithredu yn cael ei ddefnyddio ar gyfer y gweithredu.
+- Wedi'i adeiladu gan ddal i'r uned dau waith MIT: dsh-codex-effort-slider 2.0.4 a dsh-think-speed 1.11.0, gweler NOTICE and CONTRIBUTORS.md.
+- Mae unrhyw anawsterau yn y trafodaeth yn dod yn ôl i'r ffwrf swyddogol fel bod y defnyddiwr bob amser yn cael ateb.
 
 ## Cyfarwydded & Credyd
 
-[MIT](../../../LICENSE); cymryd o dwy gweithredu MIT, gweld NOTICE ac CONTRIBUTORS.md.
+[MIT](../../../LICENSE); wedi'i fudilio o ddau brosiect MIT, gweler NOTICE a CONTRIBUTORS.md.
 
 ---
 

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Il-ġewwa tal-ġewwa, 5 modi tal-ġewwa u il-ġewwa tal-ġewwa
+#  ⁇ Reasoning Slider, 5 Modi ta 'Speed & Ultra Discussion
 
-Merged enhanced build (3.0.0) tal-ġewwa tal-ġewwa tal-Codex u il-ġewwa tal-ġewwa tal-ġewwa: Standard / Fast Mode (fast tier nativ) / Less Thinking / No Thinking / Ultra. Il-Ultra jkunu jekk il-karatteristika tal-ġewwa jkunu jekk il-karatteristika tal-ġewwa → il-ġewwa tal-ġewwa → il-ġewwa tal-ġewwa. Il-karatteristika tal-ġewwa jkunu jekk fil-ġewwa tal-modell tal-DHS, b’impostazzjoni tal-ġewwa tal-ġewwa.
+L-istruttura mgħaqqda mtejba (3.0.0) tal-islider tar-raġunament tal-istil Codex u kontroll tas-spaċezza ta 'ħames livelli verament effettiv: Standard / Fast Mode (livell veloċi nativ) / inqas taħsieb / No Thinking / Ultra. Ultra għandha l-host orkestra mudelli multipli b'assegnazzjoni tar-rwol → tweġibiet paralleli → sinteżi.
 
 ## Karatteristiċi
 
-- Il-ġewwa tal-ġewwa: jkunu jekk il-ġewwa tal-ġewwa tal-modell, il-ġewwa tal-ġewwa jkunu jekk fil-karatteristika, 4 modi tal-ġewwa, 3-gradi tal-karatteristika, partikli tal-stardust u 4 effetti, modu tal-dekorazzjoni automatika
-- Il-5 livelli tal-ġewwa: il-mode tal-ġewwa “Fast” jkunu jekk il-service_tier="fast" fil-ġewwa tal-ġewwa tal-TeamoRouter GPTs b’proxy tal-ġewwa; il-ġewwa tal-ġewwa / il-ġewwa tal-ġewwa jkunu jekk il-ġewwa tal-ġewwa u il-ġewwa tal-ġewwa
-- Il-ġewwa tal-ġewwa: il-karatteristika tal-ġewwa tal-ġewwa jkunu jekk il-karatteristika tal-ġewwa tal-ġewwa, il-karatteristika tal-ġewwa jkunu jekk il-karatteristika tal-ġewwa, jkunu jekk il-karatteristika tal-ġewwa
-- Il-Ultra: il-karatteristika tal-ġewwa jkunu jekk il-karatteristika tal-ġewwa → il-karatteristika tal-ġewwa → il-karatteristika tal-ġewwa, b’substituzzjoni tal-ġewwa, 10-minuti tal-karatteristika, il-ġewwa tal-ġewwa jkunu jekk il-karatteristika tal-ġewwa u il-integrazzjoni tal-Ġewwa tal-Ġewwa
-- Menu tal-karatter (240 px il-ħajt min(440 px, 92vw)); ikkun 6 kanali indipendenti tal-karatter li jgħidu l-ħajt tal-karatter minn l-istess jikbru l-ġewwa
+- Slide tal-raġuni: jadatta għall-raġuni.isforzi tal-mudell, previżjoni diretta impenjata fuq il-ħruġ, 4 sensjonijiet ta' trażżin, gradienti ta' 3 kuluri, partiċelli tat-trab tal-bjad u 4 effetti, mod dekorattiv awtomatiku
+- Ħames livelli ta' veloċità: Fast Mode jinjetta service_tier="fast" għall-GPTs tal-TeamoRouter elenkati b'lista abjad permezz ta' proxy li jmur biss għal loopback; Liss/Lejseb Ħsieb verament inqas sforz u jinjetta prompts/budgets tat-tagħmir
+- L-ebda Ħsieb: per-aġent tools.restrict għodod stretti biex tikteb / web_search / web_fetch, restawrat immedjatament fuq l-ħruġ
+- Ultra: Lead assenja kompiti → membri f'parallelu → moderatur sintetizza, b'sostituzzjoni ta ' falback, 10 minuta ta ' tkessiħ, pass tal-sejħa għall-għodda u integrazzjoni tal-Aġenti Teams
+- L-istandard ta' tneħħija tal-kontroll ma jkunx jista' jkun li jnaqqas il-kapaċità ta' kontroll.
 
 ## Bidu malajr
 
-Qiegħa `dsh-effort-slider-pro` minn il-panel tal-plugin DSH, jew jkunu `install.cmd` / `install-profile.ps1`.
-Tlugga il-slider tal-ġidija jew tal-veloċità f’ il-menu tal-modelli tal-kompoż; jkunu tajjeb il-slider tal-ġidija (ħajt 600 ms tal-karatter / Shift+F10) għal imħabba tal-ġidija.
-Sidebar More → Group Discussion jikbru il-konfigurazzjoni tal-ħajt, il-discussion forzata, il-ħajt (normali 2–20 / ġewwa 2–6) u il-ġewwa; il-mutazzjonijiet jikkun jkunu f’ ħajt b’kun kien.
+Installa `dsh-effort-slider-pro` mill-panew tal-plugin DSH, jew tuża `install.cmd` / `install-profile.ps1`.
+Żżur il-għamla tar-raġunament jew is-slider tal-veloċità fil-menu tal-mudell tal-komponist; ikklikkja b'mod id-dritt fuq is-slieder tar-raġuniament (600 ms long-press / Shift+F10) biex tinstalla l-apparenza.
+Barra minn hekk → Disqussjoni tal- Grupp tinforma, diskussjoni obbligatorja, daqs (normali 2 ⁇ 20 / preċiżjoni għolja 2 ⁇ 6) u preċiżjoni; bidliet japplikaw mingħajr ma jerġgħu jitħaddmu.
 
 ## Rekwiżiti
 
-DeepSeek Harness desktop bil-modelli li jkunu kapab biex jikbru il-ġidija; il-Modu Fass jirrappreżenta TeamoRouter GPTs li jkunu ġewwa u l-proxy tal-ħajt lokal.
+DeepSeek Harness desktop b'mudell li jista' jirraġuna; Fast Mode jeħtieġ GPTs tal-TeamoRouter fil-lista abjad u l-proxy lokali ta' loopback.
 
 ## Noti
 
-- Malti b’kun 2 opzjonijiet MIT: dsh-codex-effort-slider 2.0.4 u dsh-think-speed 1.11.0, jkunu tajjeb il-NOTICE u CONTRIBUTORS.md.
-- Il-karatter tal-discussion jikbru f’ il-stream tal-karatter u jkunu jkunu l-ħajt tal-karatter jkunu jkunu.
+- Bniet billi ngħaqqdu żewġ xogħlijiet tal-MIT: dsh-codex-effort-slider 2.0.4 u dsh-think-speed 1.11.0, ara NOTICE u CONTRIBUTORS.md.
+- Kull falliment fid-diskussjoni jmur lura għall-stream uffiċjali sabiex l-utent dejjem jirċievi tweġiba.
 
 ## Il-liċenzja u l-krediti
 
-[MIT](../../../LICENSE); malti minn 2 proġett MIT, jkunu tajjeb il-NOTICE u CONTRIBUTORS.md.
+[MIT](../../../LICENSE); fuġunat minn żewġ proġetti MIT, ara NOTICE u CONTRIBUTORS.md.
 
 ---
 
