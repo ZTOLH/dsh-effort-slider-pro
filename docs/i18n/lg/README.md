@@ -2,21 +2,21 @@
 
 # dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Ekigattawo ekyayongeddwako (3.0.0) eky'ekikugu mu ngeri ya Codex era nga ddala ky'amaanyi ku mitendera etaano egy'okufuga amangu: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra erina omuyambi okutegeka emidaala mingi n'obuvunaanyizibwa bw'ekifo → eby'okuddamu ebyenjawulo → enkola ey'okukwataganya. Okufuga kwonna kubeera mu menyu y'empisa eya DSH ng'ateekateeka engeri gy'oyinza okulabikamu ng'okozesa akawunga k'omukono ogwa ddyo.
+Enkola eyongeddwamu amaanyi (3.0.0) eya Codex-style reasoning slider n'obuwanguzi obw'emirundi etaano: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra.
 
 ## Ebintu
 
-- Ekikondo ky'okulowooza: kikwatagana n'ekigendererwa ky'omumyuka, ekiragibwa mu butereevu nga kifulumizibwa, 4 drag feel, 3 colour gradients, stardust particles and 4 effects, Auto decorative mode
-- Emitendera etaano egy'obwangu: Embeera ey'amangu y'eyingiza service_tier="fast" eri GPTs eziri ku lukalala lw'ebweru eza TeamoRouter ng'eyita mu proxy eya loopback yokka; Less/No Thinking ddala ekendeeza ku buzibu n'okuteekawo ebibuuzo/ebiteekebwa mu nkola
-- No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit (Tewali kulowooza: ebyuma bya buli mukozi.
-- Ultra: Omukulembeze awa emirimu → Ababaka mu ngeri ey'emu → omuteesiteesi akola, n'okuddaabiriza okw'obuddukiro, okukkakkana okumala eddakiika 10, okuyita mu kukozesa ebyuma ne kw'okuyingiza Ekibinja ky'Abakozi
-- Emmeeza ey'okuyiiya ku mutindo (240 px okutuuka ku min ((440 px, 92vw)); emikutu omukaaga egy'obwetwaze bwe kityo obuzibu obumu tebuyinza kumalawo by'olaga
+- Enkola ey'okulowooza: ekwatagana n'enkola y'ekikugu, okwetegereza mu butereevu nga kifulumiziddwa, enneewulira 4 ez'okusika, emibala 3 egy'okugayaalirira, obutundutundu bw'enfuufu y'emmunyeenye era n'ebikolwa 4, Embeera ya Auto decorative
+- Emitendera etaano egy'obwangu: Embeera ey'amangu eteeka service_tier="fast" eri GPTs eza TeamoRouter eziri ku lukalala lw'ebweru ng'eyita mu proxy eya loopback yokka; Less/No Thinking ekendeeza ddala ku buzibu n'okuteekamu ebibuuzo / ebisale by'ebintu
+- No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
+- Ultra: Omukulembeze awa emirimu → Ababaka mu ngeri ey'emu → omuteesiteesi akola, n'okuddaabiriza okuddaabiriza, okukkakkana kw'eddakiika 10, okuyita mu kukozesa ebyuma n'okugatta ttiimu z'abakungu
+- Emmeeza ey'okuyiiya mu bukadde (240 px okutuuka ku min ((440 px, 92vw)); emikutu omukaaga egy'obwetwaze ne kiba nti obuzibu obumu tebuggyawo biragiro
 
 ## Okutandika Amangu
 
-Teekawo `dsh-effort-slider-pro` okuva mu ppanka ya DSH plug-in, oba kozesa `install.cmd` / `install-profile.ps1`.
-Londa ekikondo oba sipiidi mu mmotoka ya composer; kkono ku kikondo (600 ms long-press / Shift+F10) okusobola okuteekawo endabika.
-Ekitebe ekirala → Enkola y'okwogera mu kibinja eyinza okusobozesa, okuwaliriza okwogerako, obugazi (obutonde 2 ⁇ 20 / obutuufu obw'amaanyi 2 ⁇ 6) n'obutuufu; enkyukakyuka zikolera awatali kutandika buggya.
+Teekawo `dsh-effort-slider-pro` okuva mu pulogulaamu ya DSH, oba kozesa `install.cmd` / `install-profile.ps1`.
+Londa ekikendeeza eky'ensonga oba obwangu mu menyu y'omutunzi w'ennyimba; kkiriza kikkirize ky'ekikendeeza (600 ms long-press / Shift+F10) okusobola okuteekawo endabika.
+Ekitebe ky'ebbali More → Enkola y'okwogera mu kibinja emukkiriza, okuwaliriza okukubaganya ebirowoozo, obugazi (obutonde 2 ⁇ 20 / obutuufu obw'amaanyi 2 ⁇ 6) n'obutuufu; enkyukakyuka zikolera awatali kutandikawo.
 
 ## Ebisaanyizo
 
@@ -25,7 +25,7 @@ DeepSeek Harness desktop ne reasoning-capable model; Fast Mode yeetaaga whitelis
 ## Ebimu ku byo
 
 - Yazimbibwa nga yeegatta emirimu ebiri egy'omu MIT: dsh-codex-effort-slider 2.0.4 ne dsh-think-speed 1.11.0, laba NOTICE ne CONTRIBUTORS.md.
-- Okulemererwa kwonna mu mboozi kudda ku mukutu gw'amawulire ne kiyamba omukozesa okufuna eky'okuddamu.
+- Okulemererwa kwonna mu kukubaganya ebirowoozo kudda ku mukutu gw'amawulire ne kiviirako omukozesa okufuna eky'okuddamu.
 
 ## License & Credits
 

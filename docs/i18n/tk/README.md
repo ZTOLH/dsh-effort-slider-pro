@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra
+# dsh-effort-slider-pro — Tətbiq etdiyi slider, 5 sürət modu və Ultra sozlaşması
 
-Kodeks stilinde düşündiriş slaýderiniň (3.0.0) birleşdirilen we has gowy bejerilen gurluşy we hakykatdanam täsirli bäş gatly tizlik gözegçiligi: Standart / Çalt Mody (aslynda çalt tier) / Az pikirlenmek / Hiç pikirlenmek däl / Ultra. Ultrada öý eýesi birnäçede nusgalary orkesterleşdirýär, rollary belleniş → parallel jogaplar → sintesis bilen.
+Codex stilində tətbiq edilən sliderın yaxşılaşdırılmış versiyası (3.0.0) və 5-ə qədər effektli sürət nümayişi birleşdirildi: Standart / Hızlı mod (yerli hız tətbiq edilməsi) / Az düşünmə / Yoxlama / Ultra. Ultra, host bir neçə modeli rol təyin edərək → paralel cavablar → sintez etmək üçün işləyir. Bütün nümayişlər DSH model menyusunda, sağ klik ilə təyin edilir.
 
 ## Öňki aýratynlyklar
 
-- Gelip çykyş slaýderi: Modelliň gelip çykyşyna görä üýtgeşdirilýär, açylyşynda derrew görkezme berilýär, 4 sürüklenilýän duýgular, 3 reňk lentleri, ýyldyz tozynyň bölekleri we 4 effektler, Otomatik bezeg mody
-- Bäş tizlik derejesi: Tiz Modda ak sana girilen TeamoRouter GPT-ler üçin service_tier="fast" proxy; Less/No Thinking hakykatdanam az çalyş we enjekte etmek talaplary / gural budjetleri
-- Hiç pikirlenme: her bir wekil üçin gurallar. / web_search / web_fetch ýazmak üçin berk çäklendirmeler gurallary, çykyşda derrew dikeldiler
-- Ultra: Öňbaşçylyk etmek ýumuşlary belleýär → agzalar bilelikde → moderator syntezleýär, gaýtargy altylama bilen, 10 minutlyk köneliş, gural çagyryş geçirişi we wekil toparlaryny birleşdirmek
-- Otomatik ululyk düzümli menü (240 px to min (((440 px, 92vw)); alty sany garaşsyz öý kanallary şonuň üçin her bir hata hiç haçan gözegçiligi aýyrmaýar
+- Tətbiq etdiyi slider: modelin reasoning.effortsına uyğunlaşır, növbəti nümayişin əsasında qurulmuşdur, 4 drag hissi, 3-rəngli graduslar, stardust parçaları və 4 effekt, otomatik dekorativ mod
+- 5 sürət seviyyesi: Hızlı mod, TeamoRouter GPT-lər üçün "service_tier=fast" daxil edir, yalnız qayta qurulmuş proxy vasitəsilə; Az / Yoxlama düşünməsi gerçək hərəkət azalır və əmrlər/arsa bazarı qiymətləndirilir
+- Yoxlama: hər agent üçün tools.restrict qeyd edilmiş qarışıq limitləri yazma / web_search / web_fetch üçün qaytarmaq, çıxışdan sonra ancaq qaytarmaq
+- Ultra: Başlanğıc işləyir → paralel əməliyyatlar üçün üzvlər → moderator sintez edir, yerinə yetirilmə kimi, 10 dəqiqəli təkri, əmrlər keçirilir və Agent Teams ilə integrasiya olunur
+- Otomatik ölçülü meny (240 px - min(440 px, 92vw)); altı bağımsız ana bilgisayar kanalı, herhangi bir tek hatanın kontrolleri kaldırmasından korunur
 
 ## Tizden başlamak
 
-`dsh-effort-slider-pro`'i DSH eklentisiniň panelinden sazla, ýa-da `install.cmd` / `install-profile.ps1` ullan.
-Kompozitoryň model menüsinde pikirlenmek ýa-da tizlik slaýderini sürükle; görünüş düzümleri üçin pikirlenmek slaýderine sag klik et (600ms uzyn basmak / Shift+F10).
-Çap çubugynda Köpräk → Toparlaýyşlar konfiguratsiýasy mümkin, mejbur edilen gürrüňdeşlik, ululyk (normal 2 ⁇ 20 / ýokary anyklyk 2 ⁇ 6) we anyklyk; üýtgeşiklikler täzeden başlamazdan geçerli.
+DSH plugin panelindən `dsh-effort-slider-pro` ni yerleştirin yoki `install.cmd` / `install-profile.ps1` ni istifade edin
+Kompozitor model menyundaki nəzərə alma və sürət sliderni itirin; nəzərə alma sliderni (600 ms uzun tıklayış / Shift+F10) sağ tıklayarak görünüş ayarlarını dəyişin
+Tərəfli menü → Group Discussion, əsaslanma, zorla təbii əlaqə, ölçüsü (normal 2–20 / yuxarı nəzərə alma 2–6) və nəzərə alma üçün ayarlar; dəyişikliklər yenidən başlatmadan uygulanır
 
 ## Çykgytlar
 
-Bir pikirlenmek ukyply nusga bilen DeepSeek Harness desktop; Tez Modda ak sanawdaky TeamoRouter GPT-ler we ýerli loopback proxy gerek.
+DeepSeek Harness istifadə edilən model, nəzərə alma imkanı olan; Yerli modda TeamoRouter GPT-ları qeyd edilməsi və yerli loopback proxy tələb olunur
 
 ## Ýapyklamalar
 
-- Iki MIT işiniň birleşdirilmegi bilen guruldy: dsh-codex-effort-slider 2.0.4 we dsh-think-speed 1.11.0, NOTICE we CONTRIBUTORS.md seret.
-- Her bir başarnyksyzlyk resmi akıma gabat gelýär şonuň üçin ullanjy her wagt jogap alýar.
+- MIT işlərinin bir-birinə birləşdirilməsi ilə yaradıldı: dsh-codex-effort-slider 2.0.4 və dsh-think-speed 1.11.0, NOTICE və CONTRIBUTORS.md-də görülür
+- Təbii əlaqədəki herhangi bir qurulmuş quruluş hər zaman ofisial akışa qayıtmaq üçün qaytarılır, bu sayda istifadəçi həmişə cavab alır
 
 ## Lisans we kreditler
 
-[MIT](../../../LICENSE); iki MIT proýektinden birleşdirildi, NOTICE we CONTRIBUTORS.md seret.
+[MIT](../../../LICENSE); MIT proyektlerindən bir-birinə birləşdirildi, NOTICE və CONTRIBUTORS.md-də görülür
 
 ---
 

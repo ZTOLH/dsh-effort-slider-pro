@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Arrazoitze irristagailua, 5 abiadura moduak eta Ultra eztabaida
+# dsh-effort-slider-pro — Azalpena slider, 5 azalpen modu eta Ultra Zerbitzua
 
-Codex-style arrazoiketa irristagailuaren eraikuntza hobetua (3.0.0) eta benetan eraginkorra bost mailako abiadura kontrola: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra-k ostalariak eredu ugari orkestratzen ditu rol esleipena → erantzun paraleloak → sintesia.
+Codex-estilako azalpena zehatzagoa eta egokiagoa egiten duen konbinazioko edukia (3.0.0) batera; Standard / Hiztegian zehaztuta (hiztegi zehatzaren zehaztua) / Zehaztuz / Ezezaguna / Ultra. Ultra modeloak multitarea egiten ditu, funtzioak zehaztuta, azalpena paralelak eta sintetizatua. DSH modeloko menuba dagoen kontrolak, zehaztutako ikuspegia bidez.
 
 ## Berezitasunak
 
-- Arrazoitze irristagailua: ereduaren arrazoibideetara egokitzen da. ahaleginak, askatzean konprometitutako zuzeneko aurrerapena, 4 arrastaka sentitu, 3 koloretako gradienteak, izar hautsaren partikulak eta 4 efektuak, Auto dekorazio-modu
-- Bost abiadura-maila: Modu azkarrak service_tier="fast" txertatzen du zerrenda zurian dauden TeamoRouter GPTetarako, itzulera-proxy baten bidez; Gutxiago/Ez pentsatu ahalegin txikiagoa eta prompts / tresna aurrekontuak injektatzeko
-- Ez pentsatzea: agente bakoitzeko erremintak. Erremintak idazteko / web_search / web_fetch mugak murriztu, irteeran berehala berreskuratu
-- Ultra: Liderrak zereginak esleitzen ditu → kideak paraleloan → moderatzaileak sintetizatzen du, erreserbako ordezkapenarekin, 10 minutuko cooldown-arekin, erremintaren deialdiaren bidez eta Agent Teams integrazioarekin
-- Auto-tamaina menu (240 px min ((440 px, 92vw)); sei host kanal independenteak beraz, edozein akats bakar bat inoiz kendu kontrolak
+- Azalpena slider: modeloaren azalpen.effortsarekin egokiagoa da, argibideak irabazi dira, 4 zuzenean zehaztuta, 3-kolorreko gradiente, estardust partikula eta 4 efektua, automatikoa dekoren bat.
+- 5 azalpen modu: Hiztegi modua "fast" service_tier-ekin erabiltzen du, TeamoRouter GPTekin zehaztuta, loopback-en bidez; Zehaztuz/Ezezaguna, hizkuntza eta funtzioak erabili daitezke.
+- Ezezaguna: agentea egiten duen tool.restrict hard-limits, fitxategiak edo web_search/fitxategiak idatzi, aurreko zehaztuta dago.
+- Ultra: Zerbitzua erabili da, agentea zehaztuta, paralelak, moderatora sintetizatzen du, zehaztutako sustituzioa, 10 minutuaren kargoa, funtzioak pasatzen ditu eta Agent Teams integratua dago.
+- Menuba zuzeneko (240 px, min(440 px, 92vw)); sei kanala independentea host bateko, hau da, ez dagoen erabiltzailearen kontrolak ez dira kendu.
 
 ## Azkar hasi
 
-Instalatu `dsh-effort-slider-pro` DSH plugin panelaren bidez, edo erabili `install.cmd` / `install-profile.ps1`.
-Arrastatu arrazoiketa edo abiadura irristagailua konpositorearen eredu menuan; egin klik eskuinetik arrazoiketa irristagailuan (600 ms sakatu / Shift + F10) itxura ezarpenetarako.
-Alboko barran gehiago → Talde eztabaida konfigurazioak onartu, eztabaida behartu, tamaina (2 ⁇ 20 normala / zehaztasun handiko 2 ⁇ 6) eta zehaztasuna; aldaketak berrabiarazi gabe aplikatzen dira.
+Instalatu `dsh-effort-slider-pro` DSH plugin panelan, edo `install.cmd`/`install-profile.ps1` erabili.
+Komposatzaileko menuba dagoen "reasoning" edo "speed" slidea zuzenean; "reasoning" slidea (600 ms-ko long-press / Shift+F10) zehaztutako ezarpenak ematen ditu.
+Menuba zehaztua → Group Discussion, aktibatzea, discussioa forratu, tamaina (normal 2–20 / hauterako 2–6) eta zuzenbideak konfiguratu; aldatuak ez dira berriro jarri.
 
 ## Beharrezkoak
 
-DeepSeek Harness mahaigaina arrazoitzeko gaitasuna duen eredu batekin; Modu azkarrak TeamoRouter GPT-ak eta bertako loopback proxy behar ditu.
+DeepSeek Harness desktop, modeloa "reasoning" funtzionalitatea duena; Fast Mode, TeamoRouter GPTekin zehaztutakoak eta lokalaren loopback proxya behar du.
 
 ## Oharrak
 
-- Bi MIT lanen bateratzearen bidez eraiki zen: dsh-codex-effort-slider 2.0.4 eta dsh-think-speed 1.11.0, ikus Oharra eta KONTRIBUTORAK.md.
-- Eztabaidaren edozein alderdi porrotakorra sarreran erortzen da, eta erabiltzaileak erantzun bat jasotzen du.
+- MIT proiektu bi bidez sortua: dsh-codex-effort-slider 2.0.4 eta dsh-think-speed 1.11.0, azalpena NOTICE eta CONTRIBUTORS.mdan da.
+- Diskusio bateko erroreak, erabiltzaileari zuzenean erantzuneko streama bidez iritsi, hau da, erabiltzaileak ez dagoen erantzuna.
 
 ## Lizentzia eta kredituak
 
-[MIT](../../../LICENSE); bi MIT proiektuetatik batuta, ikus NOTICE eta CONTRIBUTORS.md
+[MIT](../../../LICENSE); bi MIT proiektu baten konbinatua, azalpena NOTICE eta CONTRIBUTORS.mdan da.
 
 ---
 

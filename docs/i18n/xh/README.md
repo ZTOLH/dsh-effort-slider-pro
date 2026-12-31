@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Isilayidi sokuCinga, Iindlela ezi-5 zeSantya kunye neNgxoxo ye-Ultra
+# dsh-effort-slider-pro — Kwenzelelo ya reasoning, 5 kwenzelelo ya speed, kwenzelelo ya discussion "Ultra"
 
-Ukudityaniswa kokwakhiwa okuphuculweyo (3.0.0) kwesilayidi sokuqiqa sesitayile seCodex kunye nolawulo olusebenzayo lwamanqanaba amahlanu okukhawulezisa: Umgangatho / Imowudi ekhawulezayo (inqanaba elikhawulezayo lendabuko) / Ukucinga okuncinci / Akukho Kucinga / I-Ultra. I-Ultrasthi inemodeli ezininzi ezinokubekwa kwendima → iimpendulo ezifanayo → ukuhlanganiswa. Zonke izilawuli zihlala kwimenyu yemodeli ye-DSH enezicwangciso zokubonakala ngokucofa ngasekunene.
+Ukuze amakhelela kwenzelelo ya build (3.0.0) ya kwenzelelo ya reasoning kwenzelelo ya Codex, kwenzelelo ya five-level speed control: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra amakhelela kwenzelelo ya host othi kwenzelelo ya modelo, kwenzelelo ya role assignment → answers parallel → synthesis. Ukuthi amakhelela kwenzelelo ya DSH model menu, kwenzelelo ya right-click appearance settings.
 
 ## Iimpawu
 
-- Isilayida sokuqiqa: siyalungelelanisa nokuqiqa komzekelo. imizamo, ukujonga kwangaphambili okwenziwe xa kukhutshwa, i-4 drag feels, i-3-color gradients, i-stardust particles kunye neziphumo ezi-4, imo yokuhombisa ngokuzenzekelayo
-- Amanqanaba amahlanu isantya: Fast Mode injects service_tier="fast" kuba whitelisted TeamoRouter GPTs nge loopback-kuphela proxy; Ngaphantsi / Akukho Ukucinga ngenene ngaphantsi umgudu kwaye inject prompts/isixhobo budgets
-- Akukho kuCinga: izixhobo ze-arhente nganye. thintela izixhobo ezinzima zokubhala / web_search / web_fetch, zibuyiselwe kwangoko ekuphumeni
-- I-Ultra: Ukukhokela kunika imisebenzi → amalungu ngokufanayo → umlawuli wenza, kunye nokutshintshwa kwe-fallback, imizuzu eyi-10 yokupholisa, isixhobo sokubiza izixhobo kunye nokuhlanganiswa kwamaQela amaGosa
-- Imenyu yokulinganisa ngokuzenzekelayo (240 px ukuya kumzuzu ((440 px, 92vw)); amajelo amathandathu azimeleyo omamkeli ukuze nakuphi na ukusilela okukodwa kungabikho kususa ulawulo
+- Kwenzelelo ya reasoning slider: amakhelela kwenzelelo ya modelo e.g. efforts, preview kwenzelelo ya live kwenzelelo ya release, 4 drag feels, 3-color gradients, stardust particles, 4 effects, Auto decorative mode
+- Kwenzelelo ya five speed levels: Fast Mode amakhelela service_tier="fast" kwenzelelo ya TeamoRouter GPTs kwenzelelo ya whitelisted via proxy ya loopback; Less/No Thinking amakhelela kwenzelelo ya effort, amakhelela prompts/tool budgets
+- No Thinking: tools.restrict hard-limits tools kwenzelelo ya write / web_search / web_fetch, amakhelela kwenzelelo ya immediate kwenzelelo ya exit
+- Ultra: Lead akawo kwenzelelo ya tasks → members kwenzelelo ya parallel → moderator amakhelela synthesis, kwenzelelo ya fallback substitution, 10-minute cooldown, tool-call passthrough, integration ya Agent Teams
+- Menyu ya-umthetho (240 px ka min(440 px, 92vw)); sikhathi sengeleni kwenzele kakhulu kwenza kakhulu kakhulu kakhulu
 
 ## Qalisa Ngokukhawuleza
 
-Faka i-`dsh-effort-slider-pro` kwiphaneli ye-plugin ye-DSH, okanye usebenzise i-ZPT1Z / `install-profile.ps1`.
-Tsala isilayidi sokuqiqa okanye isantya kwimenyu yemodeli yomqambi; cofa ekunene kwislayidi yokuqiqa (600 ms cinezela ixesha elide / Shift + F10) kuseto lwembonakalo.
-I-Sidebar More → Iinkqubo zeengxoxo zamaqela zivumela, iingxoxo ezinyanzelisiweyo, ubungakanani (eqhelekileyo 2 ⁇ 20 / ukuchaneka okuphezulu 2 ⁇ 6) kunye nokuchaneka; utshintsho lusebenza ngaphandle kokuqalisa kwakhona.
+Ukuphela `dsh-effort-slider-pro` kwezwi zokwesibili ya DSH, ekusuka `install.cmd` / `install-profile.ps1`.
+Ukuphela kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwen
+Sidebar More → Group Discussion amalaza, umthetho wokuphela, inkulu (inkcweni 2–20 / umthetho wokuphela 2–6) kwesibili; amalaza kwenza kwenza.
 
 ## Iimfuno
 
-I-DeepSeek Harness idesktop enemodeli yokuqiqa; Imowudi ekhawulezayo ifuna uluhlu olumhlophe lweTeamoRouter GPTs kunye nommeli wendawo wokubuyela umva.
+DeepSeek Harness izilungisa eza kwenzelela kwa model othi kwenzelela; Ithi kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela kwenzelela
 
 ## Amanqaku
 
-- Yakhiwe ngokudibanisa imisebenzi emibini ye-MIT: dsh-codex-effort-slider 2.0.4 kunye ne-dsh-think-speed 1.11.0, jonga i-NOTICE kunye ne-CONTRIBUTORS.md.
-- Nakuphi na ukusilela kwingxoxo kuphinda kubuyele kumjelo osemthethweni ukuze umsebenzisi asoloko efumana impendulo.
+- Ukwenza kwezweni ya ngezwa MIT: dsh-codex-effort-slider 2.0.4 kwesinzi ya dsh-think-speed 1.11.0, amalisa NOTICE kwesinzi ya CONTRIBUTORS.md.
+- Ukwenza kwenzele kwenza kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele kwenzele
 
 ## Iilayisensi & iikhredithi
 
-[MIT](../../../LICENSE); idityaniswe kwiiprojekthi ezimbini ze-MIT, jonga i-NOTICE kunye ne-CONTRIBUTORS.md.
+[MIT](../../../LICENSE); zinga kwenza ngemva MIT, amalisa NOTICE kwesibili ya CONTRIBUTORS.md.
 
 ---
 
