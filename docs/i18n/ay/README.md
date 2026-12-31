@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra aruskipawi
+# dsh-effort-slider-pro — Razonamiento Slider, 5 Velocidad Modos & Ultra Discusión
 
-Mayacht'ata askichaña (3.0.0) Codex-jama amuyt'aña liwiriri ukampi chiqpachapuni phisqha kasta jank'aki apnaqañampi: Estándar / Modo rápido (nativo de nivel rápido) / Menos pensamiento / No pensamiento / Ultra. Ultra ukax mä jach'a wakichäwimpix walja modelos ukanakampiw utt'ayasi, uka taypinxa may maya jaysawinaka → síntesis. Taqpacha apnaqäwinakax DSH modelo menun utji, ukatx kupi k'uchimpiw uñstayañatak ajllintayaña.
+Unt'ataw mayjt'ayänwa (3.0.0) Codex-style razonamiento slider ukat pä nivelan aka jach'a control: Estándar / Modo Rápido (nativo rápido tier) / Menos Pensamiento / No Pensamiento/Ultra. Ultra-nxa, anfitrión-ax jan walt'äwinak lurani modelos múltiples rol asignación → respuestas paralelas → síntesis. Todas las controles viven en el menú del modelo DSH con ajustes de apariencia al hacer clic derecho.
 
 ## Características
 
-- Aruskipt'aw sillp'i: modelon amuyuparjamaw apnaqi, nayrat uñtawiw jist'arata, 4 drag ukjam amuyaña, 3 color gradientes, partículas de polvo estelar ukatx 4 efectos, modo decorativo automático
-- Phisqha jank'a pachanaka: Jank'ak Moduxa service_tier="jank'ak" wakichata TeamoRouter GPTs ukanakataki mä proxy loopback ukjamarjama; juk'ampi/jan amuykipawi chiqpachapuni juk'a ch'amampi ukatx prompts / herramienta presupuestanakas wakichata
-- Jani amuyaña: herramientas por agente. herramientas de limitaciones estrictas ukaru qillqañataki / web_search / web_fetch, jank'aki kutt'ayata jaytawaykipana
-- Ultra: P'iqinchirix lurañanakwa wakt'ayi → chikanchasirinakax panpachaniw → moderador ukax sintetiza, sustitución de respaldo, 10 minutunakaw suyt'aña, herramienta jawsañanaka ukatx Agente Equipos ukamp mayacht'asiwi
-- Menú de tamaño automático (240 px a min ((440 px, 92vw)); suxta canales host independientes ukjamat mä sapa pantjasïwix janipuniw apnaqäwinakax chhaqtaykiti
+- Reasoning slider: apasi model's reasoning.efforts, live preview commited on release, 4 arrastrar feels, 3-color gradients, stardust particulates and 4 effects, Auto decorative mode
+- Cinco niveles de velocidad: Fast Mode inyecta service_tier="fast" para TeamoRouter GPTs whitelisted a través de un loopback-only proxy; Less/No Thinking genuinely reduce effort and inject prompts/tool budgets
+- No Thinking: per-agent tools.restrict hard-limits herramientanaka escritura / web_search / web _fetch, restablido inmediatamente al salir
+- Ultra: Directora asignó tareas → miembros en paralelo → moderador sintetiza, fallback sustitución-mp 10 minutos cooldown-mp, herramienta de llamadas passthrough y integración con equipos de agente
+- Tamaño automático menú (240 px to min(440 px, 92vw)); seis host canales independientes ukat janiw kuna akachilik usuchkiti
 
 ## Inicio Rápido
 
-`dsh-effort-slider-pro` ukx DSH plugin panel ukanw uskt'asma, jan ukax `install.cmd` / `install-profile.ps1` uka apnaqarakismawa.
-Apanaqiri wakichäwinxa, k'achata jan ukax jank'aki apaqaña.
-Nayriri → Aruskipäwinaka wakichata, ch'amanchaña, jach'a (normal 2 ⁇ 20 / alta precisión 2 ⁇ 6) ukatxa precisión; mayjt'äwinakax jan mayamp qalltkasaw phuqhasini.
+Instalar `dsh-effort-slider-pro` panel de complemento DSH-t'axwa, ukaw `install.cmd`/`install-profile.ps1`.
+Arropani arrepentimiento uñakiriwa, ukat mä arupañ wakisi; taqi jaqin uchata (600 ms-t'aqisirinaka/Shift+F10) uka apañiri janchinak apsuñatak.
+Sidebar More → Group Discussion configura enable, forced discussion, size (normal 2–20 / high precision 2-6) and precision; cambios aplican sin reiniciar.
 
 ## Requerimientos
 
-DeepSeek Harness desktop ukamp mä modelo amuyt'ayiri; Fast Mode ukax TeamoRouter GPTs ukatx proxy local loopback ukanakw munasi.
+DeepSeek Harness escritorio ukaxa modelo-r razonamiento apsuwayi; Fast Mode necesita TeamoRouter GPTs lista blanca ukat local loopback proxy.
 
 ## Nota
 
-- Pä MIT irnaqawinaka mayacht'asisa lurata: dsh-codex-effort-slider 2.0.4 ukat dsh-think-speed 1.11.0, uñjt'am NOTICE ukat CONTRIBUTORS.md.
-- Kuna jan walt'awinakas aruskipäwinx oficial ukar kutt'ayatawa, ukatw apnaqirix jaysawiyi.
+- Yat'i mä suma 2 MIT trabajos: dsh-codex-effort-slider 2.0.4 y dsh -think-speed 1.11.0, mira NOTICE y CONTRIBUTORS.md
+- Aka aruxa, janiwa jan walt'äwinak utjkaniti, ukatx aka urut lurawiw uka usuariru sarantawayi.
 
 ## Licencia & Créditos
 
-[MIT](../../../LICENSE); akax pä MIT uka amtanakamp mayacht'atawa, uñjt'am NOTICE ukat CONTRIBUTORS.md.
+[MIT](../../../LICENSE); mantatäwixa mä proyecto de MIT-n, wakt'i NOTICE ukat CONTRIBUTORS.md
 
 ---
 

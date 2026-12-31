@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Mode & Ultra Discussion
 
-Agyinasoɔ a wɔakyekyɛ mu (3.0.0) a ɛwɔ Codex-style reasoning slider no ne nsunsuansoɔ a ɛtumi yɛ adwuma paa wɔ mpuntuo anum so: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra.
+Ɛhye maa yɛkola yɛgyinla ngyegyelɛ mɔɔ wɔ nu la azo. Yɛyɛ gyima wɔ ɛleka mɔɔ bɛfɛlɛ ye "Greatest" anzɛɛ "Fast Mode" a, ɔfa yɛ nwo na yɛnea ninyɛne mɔɔ yɛhyia nwolɛ kpalɛ la.
 
 ## Nneɛma a ɛwɔ hɔ
 
-- Reasoning slider: adapts to the model's reasoning.efforts, live preview committed on release, 4 drag feels, 3-color gradients, stardust particles and 4 effects, Auto decorative mode
-- Nkyekyem anum: Fast Mode de service_tier="fast" ma TeamoRouter GPTs a w'akyerɛw wɔn din no denam loopback-only proxy so; Less/No Thinking ankasa bɔ mmɔden kakra na fa prompts/tool budgets hyɛ mu
-- Nsusuwii biara nni hɔ: agyinatufo biara nnwinnade. Nhyɛsoɔ a emu yɛ den wɔ nnwinnadeɛ a wɔde kyerɛw / web_search / web_fetch ho, na wɔsan de di dwuma ntɛm ara bere a wofiri mu
-- Ultra: Ɔkannifo de dwumadi ma → agyinatufoɔ wɔ mmoroso mu → ɔhwɛ so no yɛ, a ɔwɔ backup nsesae, simma 10 cooldown, adwinnade-frɛ passthrough ne Agent Teams nkabom
-- Auto-sizing menu (240 px to min ((440 px, 92vw)); nsia a wɔn ho nni mfasoɔ so nti, sɛ biribi tɔ sin baako pɛ a, ɛremma mfiri no nyɛ adwuma
+- Adwene a ɛwɔ slide: ɛne nnwinnade a ɛwɔ mfoni no mu yɛ adwuma, animhwɛ a ɛbaa mu bere a wɔde no rekɔ so, 4 drag senses, 3-color gradients, nsoromma dɔte nketewa ne 4 effects, Auto decorative mode
+- Nnansa a wɔde ntɛmntɛm yɛ adwuma: Fast Mode de service_tier="fast" ma TeamoRouter GPT a wɔato din wɔ whitelist mu no fa loopback nko so; Less/No Thinking really lower effort and inject prompt/tool budgets
+- Ɛnsɛ sɛ wosusuw: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately at exit
+- Ultra: Lead de nnwuma → kuw no di dwuma wɔ akyirikyiri → moderator sintese, a wɔde fallback abɛsi ananmu, simma 10 ahyehyεe, nnwinnade frɛ ne Agent Teams fafa
+- Auto-sizing menu (240 px to min(440 px, 92vw)); nsia a ɛnnyɛ ho hwee so dwumadibea kwan nti nkokɔ biara nni hɔ a ɛmpɛ sɛ woyi control no fi hɔ
 
 ## Ahyɛase a Ɛtwa Ntɛm
 
-Fa `dsh-effort-slider-pro` firi DSH plugin paneɛ no so, anaa fa `install.cmd` / `install-profile.ps1` di dwuma.
-Twe nsusuyԑ anaa ahoɔhare slider no wɔ ɔhyehyɛfoɔ no model menu no mu; mia right-click wɔ nsusuyε slider no so (600 ms long-press / Shift+F10) ma w'atwerԑde asiesie.
-Sidebar More → Group Discussion configurations enable, forced discussion, size (normal 2 ⁇ 20 / high precision 2 ⁇ 6) and precision; changes apply without restart.
+Fa `dsh-effort-slider-pro` si DSH plugin paneɛ no so, anaa fa `install.cmd` / `install-profile.ps1` di dwuma.
+Twe adwene/ntenenee slider no kɔ ɔhyehyɛfoɔ no nhwɛso menu mu; twe adwene/ntanenee slider (600 ms long-press / Shift+F10) na fa toto sɛnea wobɛte.
+Afɔremma Nsɛnnennen pii → Nhyiam nsεm nhyehyεe de, hyɛ nsεm nsεm, nhaban (wͻte sε 2 ⁇ 20 / ne gyinapε a εkyε 2 ⁇ 6) ne nhyehyεε; nsakrae no yɛ adwuma a wͻrenni ho kwan.
 
 ## Nsεm a wɔde di dwuma
 
-DeepSeek Harness desktops a ɛtumi de adwenkyerɛ yɛ adwuma; Fast Mode hia TeamoRouter GPTs a wɔaka wɔn ho asɛm sɛ wɔyɛ adwuma no ne Local loopback proxy.
+DeepSeek Harness desktop a ɛwɔ nteaseɛ ho kwan; Fast Mode hwehwɛ TeamoRouter GPT a wɔaka ho asɛm no ne local loopback proxy.
 
 ## Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ
 
-- Wͻde wͻn nhwehwεmu a wͻanya no adi dwuma: dsh-codex-effort-slider 2.0.4 ne dsh-think-speed 1.11.0, hwɛ NOTICE ne CONTRIBUTORS.md.
-- Sɛ nkitahodi biara ankɔ yiye a, wɔsan de kɔma dwumadifoɔ no ma wɔn nsa ka mmuae bere nyinaa.
+- Wɔyɛɛ no denam MIT nnwuma mmienu a wɔde bɛhyiaa mu: dsh-codex-effort-slider 2.0.4 ne dsh-think-speed 1.11.0, hwɛ NOTICE ne CONTRIBUTORS.md.
+- Nsɛmmisa no mu nkontompo biara san ba dwumadibea a ɛwɔ hɔ no so, enti obi nya mmuae bere nyinaa.
 
 ## Adwumayɛ ho agyinatuo ne nkontaabu
 
-[MIT](../../../LICENSE); a w'aka abom afi MIT dwumadie mmienu mu, hwɛ NOTICE ne CONTRIBUTORS.md.
+[MIT](../../../LICENSE); wɔhyehyɛɛ fii MIT nnwuma mmienu mu, hwɛ NOTICE ne CONTRIBUTORS.md.
 
 ---
 

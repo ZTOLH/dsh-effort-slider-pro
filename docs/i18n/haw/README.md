@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Pāʻu hōʻēmirei, 5 kaua i lē pāpā ma lē kaua i lē pāpā
+# dsh-effort-slider-pro — Hoʻohālike Slider, 5 Speed Modes & Ultra Discussion
 
-Pāʻu hōʻēmirei i lē kaua i lē pāpā (3.0.0) o lē kaua i lē pāpā i lē kaua i lē pāpā ma lē kaua i lē pāpā i lē kaua i lē pāpā: Standard / Fast Mode (kaua i lē kaua i lē pāpā) / Less Thinking / No Thinking / Ultra. Ultra e mālama i lē kaua i lē pāpā i lē kaua i lē pāpā i lē kaua i lē pāpā → kaua i lē kaua i lē pāpā → pāʻu hōʻēmirei. Lē kaua i lē pāpā e mālama i lē kaua i lē pāpā i lē kaua i lē pāpā.
+Hoʻohui i ka hoʻonui ʻana (3.0.0) o ke kāohi wikiwiki lima-level: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking/Ultra. Ultra he mea hoʻokipa nā hōkū like me ka hāʻawi ʻana i kahi hana → Nā pane parallel → synthesis. E noho ana nā kānāwai āpau i ka papa kuhikuhi DSH model me nā hoʻonohonoho kikokikona ma ka pihi hema.
 
 ## Nā Hiʻohiʻona
 
-- Pāʻu hōʻēmirei: e mālama i lē kaua i lē pāpā, pāʻu hōʻēmirei i lē kaua i lē pāpā, 4 kaua i lē pāpā, 3 kaua i lē pāpā, kaua i lē pāpā ma 4 kaua i lē pāpā, Auto decorative mode
-- 5 kaua i lē pāpā: Fast Mode e mālama i lē service_tier="fast" i lē TeamoRouter GPTs e mālama i lē kaua i lē pāpā; Less/No Thinking e mālama i lē kaua i lē pāpā ma lē kaua i lē pāpā
-- No Thinking: kaua i lē kaua i lē pāpā e mālama i lē tools.restrict, e mālama i lē kaua i lē pāpā, e mālama i lē kaua i lē pāpā i lē kaua i lē pāpā
-- Ultra: Lead e mālama i lē kaua i lē pāpā → members i lē kaua i lē pāpā → moderator e mālama i lē kaua i lē pāpā, ma lē kaua i lē pāpā, 10-minute cooldown, kaua i lē kaua i lē pāpā ma Agent Teams integration
-- Maikaʻi pālā (240 px i le min(440 px, 92vw)); 6 kaua pālā hōʻēmirei e mālama i ka maikaʻi
+- Reasoning slider: hoʻololi i ka hōʻike o ka hōkū, ka nānā ʻana i ke ola e hana ana ma ka hoʻokuʻu ʻana, 4 nā manaʻo drag, nā gradients 3-color, nā mea pōhaku stardust a me nā hopena 4, Auto mode decorative
+- ʻElima mau pae wikiwiki: Hoʻokomo ka Mode Fast i ka service_tier =" fast "no nā TeamoRouter GPTs i hoʻopaʻa inoa ʻia ma o kahi mea kūkākūkā loopback wale nō; Ma lalo / No Thinking e hōʻemi pono ana i ka hana a hoʻokuʻu i nā nīnau / nā kālā pono
+- ʻAʻole e noʻonoʻo: nā pono hana i ka mea hoʻolako. Hoʻemi i nā pono o nā palena haʻahaʻa e kākau / web_search / web _fetch, ua hoʻihoʻi hou ʻia ma ka hōʻea
+- Ultra: Hoʻonohonoho nā hana alakaʻi → Nā lālā i ka hoʻohālikelike ʻana → Ka mea hoʻoponopono synthesizes, me ka ho'ōla hou ʻana, 10-minute cooldown, tool-call passthrough a me Agent Teams integration
+- Auto-sizing menu (240 px i ka min(440px,92vw)); ʻehā mau kanala hoʻokipa ʻole no laila ʻaʻohe hewa wale nō e hemo ai nā kānāwai
 
 ## Ka hoʻomaka wikiwiki
 
-Pālā `dsh-effort-slider-pro` i le pālā o DSH, auwai `install.cmd` / `install-profile.ps1`.
-Pālā i le pālā ʻolo i le maikaʻi o le pālā o le model; kīpia i le pālā ʻolo (600 ms i le pālā / Shift+F10) e mālama i ka pālā.
-Pālā More → Group Discussion e mālama i ka pālā, ka pālā o le pālā, ka pālā (kaua 2–20 / kaua 2–6), ma ka pālā; ka pālā e mālama i ka pālā e mālama i ka pālā.
+Hoʻonohonoho i ka `dsh-effort-slider-pro` mai ka papa kuhikuhi plugina DSH, a i ʻole hoʻohana iā `install.cmd` / `install-profile.ps1`.
+E kāohi i ka mea hoʻohālike o ka papa kuhikuhi mau kiʻi; e kaomi-mākou ma luna o ke kīwī (600 ms lōʻihi-hopu / Shift+F10) no nā hoʻonohonoho hōʻike.
+Sidebar More → Group Discussion hoʻonohonoho i ka hiki, kūkākūkā ʻia, nui (normal 2–20 / high precision 2-6) a me ka pololei; e hoʻohana nā loli me ka hoʻomaka hou ʻole.
 
 ## Nā pono
 
-DeepSeek Harness o le pālā i le model e mālama i ka pālā; ka Fast Mode e mālama i ka TeamoRouter GPT e mālama i ka pālā, ma ka proxy o le pālā.
+DeepSeek Harness desktop me kahi hoʻolālā hiki ke manaʻo; E pono ka Mode Fast i nā TeamoRouter GPTs a me ka loopback proxy kūloko.
 
 ## Nā Mana
 
-- E kōkua i le mea MIT 2: dsh-codex-effort-slider 2.0.4 ma dsh-think-speed 1.11.0, e mālama i ka NOTICE ma CONTRIBUTORS.md.
-- Ka pālā i le pālā e mālama i ka pālā o le pālā, ka pālā e mālama i ka pālā e mālama i ka pālā.
+- Hoʻokumu ʻia e ka hoʻohui ʻana i nā hana MIT ʻelua: dsh-codex-effort-slider 2.0.4 a me dsh -think-speed 1.11.0, e nānā iā NOTICE a me CONTRIBUTORS.md.
+- He mea nui ka hoʻohana ʻana i nā polokalamu kelepona e hiki ai ke loaʻa kahi pane ma hope o ka nīnau.
 
 ## Kaʻana like & Credits
 
-[MIT](../../../LICENSE); e mālama i ka mea MIT 2, e mālama i ka NOTICE ma CONTRIBUTORS.md.
+[MIT] (LICENSE); hoʻohui ʻia mai nā papahana MIT he lua, e nānā i ka NOTICE a me CONTRIBUTORS.md.
 
 ---
 

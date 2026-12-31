@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
+# Dsh-effort-slider-pro ⁇ Susuɖodzo, 5 Speed Mode & Ultra Dzeɖoɖo
 
-Wotsɔ Codex-style reasoning slider ƒe ɖoɖo si ŋu wotrɔ asi le (3.0.0) eye wote ŋu kpɔ ŋusẽ nyui ɖe afɔɖeɖe atɔ̃ dzi: Standard/Fast Mode (native fast tier) / Less Thinking/No Thinking/Ultra. Ultra na be amedzrowo wɔa modela geɖewo ƒe dɔ kple akpa siwo woade asi na wo → parallel answers → synthesis. Dzidzenuwo katã nɔa DSH model menu me kple ɖusivi ƒe dzedzeme ƒe ɖoɖowo.
+Wotsɔ Codex-mɔ̃a ƒe susuɖemɔ̃ si me nuŋɔŋlɔwo le la ƒe dɔdeasi (3.0.0) kple afɔɖeɖe atɔ̃ siwo dzi woazã asi ɖo nyuie: Standard / Fast Mode (ƒomevi si me wotsi ɖo kabakaba) / Less Thinking / No Thinking / Ultra. Ultra na amedzrowɔƒea wɔa ɖoɖo ɖe modela geɖewo ŋu kple akpaɖokpeɖoɖo → parallel nyaŋuɖoɖowo → ƒuƒoƒowɔwɔ.
 
 ## Nɔnɔmeawo
 
-- Nuŋububu ƒe slider: trɔa asi le nuŋububu kple agbagbadzedzewo ŋu na model la, live preview si woade dzi ƒo ne woɖe asi le eŋu, 4 drag feel, 3-color gradients, stardust particles and 4 effects, Auto decorative mode
-- Ʋu ƒe dzidzenu atɔ̃: Fast Mode naa service_tier="fast" na TeamoRouter GPT siwo le ŋkɔdzraɖoƒe to loopback-only proxy dzi; Less/No Thinking ɖea agbagbadzedze kple nudidiwo/ dɔwɔnu ƒe gazazã dzi kpɔtɔna
-- No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit Eʋe nuŋɔŋlɔwo ƒe seɖoƒe le dɔwɔnu siwo woazã na ŋɔŋlɔ/web_search/web_fetch ŋu
-- Ultra: Kplɔla dea dɔwo asi na → hameviwo le ɖekawɔwɔ me → moderatɔa ƒoa nu ƒu, kple ɖoɖowɔɖi si nye fallback substitution, 10 minute cooldown, tool-call passthrough kple Agent Teams integration
-- Auto-sizing menu (240 px to min ((440 px, 92vw)); nuɖoanyivi ade siwo le wo ɖokui si ale be vodada ɖeka pɛ hã magblẽ nuwo me gbeɖe o
+- Susuɖigbalẽvi: wɔa ɖeka kple kpɔɖeŋu ƒe susuɖigbalẽvia, ekpɔa nu le agbe me ne woɖe asi le eŋu, ekpɔa ale si wòɖea fu na ame, ekpɔa nɔnɔme siwo me eƒe lãme le la le, ekpɔa amadede etɔ̃, kpɔa keklẽ ɖe ɣletiviwo dzi eye wòkpɔa ŋusẽ ɖe edzi, ekpɔa mɔ be woazã ye
+- Ʋuɖɔɖɔƒe atɔ̃: Nuwɔwɔ ɖe mɔ si me wòɖea gbeƒãe le la ɖea gbeƒãe na TeamoRouter GPT siwo ŋu woƒo nu tsoe le agbalẽa me to dɔwɔla aɖe si wɔa nu le gaglãgbe ko dzi; Ðeɖiɖeɖi/Menye susu o
+- Mebu tame o: dɔwɔnu siwo le dɔwɔla ɖeka dzi.ɖe mɔ na dɔwɔnu siwo me se sesẽwo le be woaŋlɔ / web_search / web_fetch, woagaɖo eteƒe enumake ne èdo go
+- Ultra: Lead naa dɔwo → ame siwo le eme la wɔa ɖeka → Moderator ƒoa ƒu, eye woɖea asi le nu si wowɔna ŋu, miniti 10 ƒe cooldown, dɔwɔnu-yɔyɔ kple Agent Teams ƒe ɖoɖowɔwɔ ɖe nu
+- Ale si woazã woƒe nuɖusiwo le mɔ tɔxɛ aɖe nu (240 px va se ɖe miniti 40); wo dometɔ ade nye esiwo wɔa nu kple wo nɔewo ale be ne woda ƒu la, womagblẽa ŋusẽ siwo wotsɔ kpɔa nu dzi o
 
 ## Dze egɔme kaba
 
-Zã `dsh-effort-slider-pro` tso DSH plugin panel, alo zã `install.cmd` / `install-profile.ps1`.
-Ʋu nuŋububu alo zɔzɔme ƒe nutsyɔnu le nuŋɔŋlɔla ƒe model menu me; miaƒle nuŋububunu ƒe nutsyɔnua (600 ms long-press / Shift+F10) hena dzedzeme ɖoɖowo.
-Sidebar More → Group Discussion configurations enable, forced discussion, size (normal 2 ⁇ 20 / high precision 2 ⁇ 6) and precision; changes apply without restart.
+Tsɔ `dsh-effort-slider-pro` ɖo DSH ƒe nutataƒonu alo zã `install.cmd` / `install-profile.ps1`.
+Ʋu susu alo dzodzoƒleɖenu le haŋela ƒe kpɔɖeŋu menu me; do ɖe susuɖenu (600 ms long-press / Shift+F10) dzi nàkpɔ nɔnɔme si nèɖo.
+Sidebar More → Ƒomeƒonuƒoƒo me numedzodzrowo ƒe ɖoɖowɔɖi na be woate ŋu awɔ nu, woade ŋugble le eŋu, woƒe lolome (ameŋutete 2 ⁇ 20 / pɛpɛpɛ 2 ⁇ 6) kple ale si tututu wowɔa nui; tɔtrɔ siawo wɔa dɔ ne womegadze egɔme o.
 
 ## Ele be woawɔ nu
 
-DeepSeek Harness desktop kple nuŋububu-mɔ̃ ƒe kpɔɖeŋu; Fast Mode bia be TeamoRouter GPT siwo le ŋkɔdzraɖoƒea kple nutoa me loopback proxy.
+DeepSeek Harness dɔtakpɔ si me nuŋububu ƒe nɔnɔme le; Fast Mode bia be woaɖo TeamoRouter GPT siwo ŋu woƒo nu tsoe nyuie kple nutome sue ƒe gadzraɖoƒe si dzi woɖoa ŋkui la ɖe.
 
 ## Ŋɔŋlɔwo
 
-- Wowɔe to MIT ƒe dɔ eve siwo nye dsh-codex-effort-slider 2.0.4 kple dsh-think-speed 1.11.0 ƒe ɖekawɔwɔ me. Kpɔ NOTICE kple CONTRIBUTORS.md.
-- Ne masɔmasɔ aɖe do mo ɖa le dzeɖoɖoa me la, woagbugbɔe aɖo ɖe dɔwɔƒea ale be ame si zãa nyatakakadzraɖoƒea nakpɔ ŋuɖoɖo ɣesiaɣi.
+- Wotsɔ MIT dɔ eve siwo nye dsh-codex-effort-slider 2.0.4 kple dsh-think-speed 1.11.0 kpe ɖe wo nɔewo ŋu. Kpɔ NƆXEÐEWO kple CONTRIBUTORS.md.
+- Ne nuƒoƒo me gblẽ la, woagbugbɔe aɖo nyatakakadzraɖoƒea ale be ame si le nu ƒom kplii la nakpɔ ŋuɖoɖo ɣesiaɣi.
 
 ## Mɔɖeɖe & Gaɖenɔnɔ
 
-[MIT](../../../LICENSE); tso MIT ƒe ɖoɖo eve me, kpɔ NOTICE kple CONTRIBUTORS.md.
+[MIT](../../../LICENSE); woƒo ƒu tso MIT ƒe dɔdeasi eve me, kpɔ NOTICE kple CONTRIBUTORS.md.
 
 ---
 

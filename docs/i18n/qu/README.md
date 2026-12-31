@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
+#  ⁇ Runasimi rullk'a, 5 velocidad mode & Ultra discusión
 
-Runakunapa yuyayninman hinam hukllachasqa aswan allin ruwakuna (3.0.0) Codex-style reasoning sliderwan, chaymantapas chaninpaqmi pichqa nivelpi control de velocidad: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra nisqapiqa imaymana modelokunatam ruwachinku role assignment → parallel answers → synthesis nisqawan. Tukuy controlkuna DSH model menu nisqapi tiyan, chaypin derecho clicta churakunchik.
+Q'ipisqa, aswan allin wakichisqa (3.0.0) Codex-jina yuyaychay qhatunakuywan, chaymantaqa allinpuni qhawananpaq pichqa atiyniyoq: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra nisqapiqa may chhika modelota orquestrachin, llank'ay → parallalla kutiykuna → sintesis.
 
 ## Imaynatan
 
-- Rasonamiento deslizante: Modelo razonamiento.esfuerzos, Live preview comprometido en el lanzamiento, 4 drag siente, 3 colores gradientes, partículas de polvo estelar y 4 efectos, Auto decoración mode
-- Pichqa velocidad nivel: Fast Mode injects service_tier="fast" for whitelisted TeamoRouter GPTs via a loopback-only proxy; Less/No Thinking chiqamanta pisi kallpata, hinallataq prompts/tool budgetkunata inyectachin
-- Mana yuyay: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
-- Ultra: P'anqa llamk'aykunata churakun → hukkuna kikinchaypi → moderador sintetiza, wakmanta t'ikraspa, 10 minutollata ch'usaqyachinapaq, herramienta waqyakuy pasaqta, Agente Teams integracionwan
-- Auto-size menu (240 px to min (((440 px, 92vw)); soqta canal de host independientes chayraykum mana imapas ruwanachu controlkunata
+- Runasimiypaq q'ipis: modeloq yuyaychasqanmanjina, kallpachawasqanmantapacha rikch'aqkuna, 4 ch'iñichiypi rikch'akuqkuna, 3 k'acha p'anchaykuna, ch'uqi ch'uskuwan 4 ima, Auto decoratory mode
+- 5 velocidad: Fast Mode nisqa servicion_tier="fast" nisqawan ch'akichakun, TeamoRouter GPT-kunapaq; menos/no pensamiento nisqaqa juk q'acha llank'aqkuna, hinaspam chayman churasqa kaqkunata/tukuypa presupuesto
+- Mana yuyay: wakichakunapaq llamk'aykuna.Wak'a qillqakuna / web_search / web_fetch, lluqsimuymantapacha kutimuyta
+- Ultra: Lead nisqaqa llamk'apusqakunapa → kaqkunapa → simitawan junt'akusqan
+- Auto-sizing menu (240 px min(440 px, 92vw)); 6 mana kikinchu host channelkunapas chayrayku sapa fallasqa manañam controlkunata chinkachinmanchu
 
 ## Imaynatataq qallariy
 
-`dsh-effort-slider-pro` DSH plugin panelmanta churay, icha `install.cmd` / `install-profile.ps1`.
-P'anqaymantaqa, kaypi t'ikraspa qillqasun.
-P'anqa t'aqa More → Group Discussion configures enable, forced discussion, size (normal 2 ⁇ 20 / high precision 2 ⁇ 6) and precision; changes apply without restart.
+DSH plugin panelmanta `dsh-effort-slider-pro` instalay, chayri `install.cmd` / `install-profile.ps1` nisqawan.
+Qhapaq qillqaqpa modelo menupi yuyaychayniyoq otaq atiyniyuq kaqmanta tarikuqninta hayk'u; qhapaq qillqaqman rikch'aq kananpaq, yuyaychayniyuq kaqmanta (600 ms long-press / Shift+F10) tikraynin.
+Llaktapi más → Grupo discusión nisqaqa, yuyaychaykunatam ch'iñichin, yuyaychaykunawan (normal 2 ⁇ 20 / alto precisión 2 ⁇ 6); cambiakunapas mana kutimuyta munaspanmi.
 
 ## Imaynanchus
 
-DeepSeek Harness Desktop nisqawan huk yuyaymanay atiyniyuq modelo; Fast Mode nisqaqa TeamoRouter GPTs nisqakunawan, hinallataq local loopback proxy nisqakunatapas munan.
+DeepSeek Harness desktoppi yuyaymanakuy atiyniyuq modelo; Fast Modeqa, Qhapaq t'ikrasqan GPT-kunatapas, local loopback proxy-tampas munan.
 
 ## Qelqasqa
 
-- MIT nisqamanta iskay llamk'aykunawan hukchasqa: dsh-codex-effort-slider 2.0.4 y dsh-think-speed 1.11.0, qhaway NOTICE, CONTRIBUTORS.md.
-- Imaptinchus mana allinchu kanman, chayqa oficialman kutichinqa, chhaynapin utilizadorqa kutichiykunata jap'ikun.
+- MIT nisqapi iskay ruwasqasninwan hukchasqa: dsh-codex-effort-slider 2.0.4 hinaspa dsh-think-speed 1.11.0, qhaway NOTICE, CONTRIBUTORS.md
+- Imapas mana allin ruwasqanqa, chaymi huk kutipi tarikun.
 
 ## Licenciakuna & Creditos
 
-[MIT](../../../LICENSE); iskay MIT proyectosmanta, qhaway NOTICE y CONTRIBUTORS.md.
+[MIT](../../../LICENSE); iskay MIT proyecto-manta hukchasqa, qhaway NOTICE, CONTRIBUTORS.md
 
 ---
 

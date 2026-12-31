@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro ⁇ Slider ñemboguapy, 5 Modos de Velocidad ha Ultra Ñomongeta
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 velocidad modalidad ha ultra discusión
 
-Oñembojoajúva oñemombareteva'ekue (3.0.0) Codex-style razonamiento deslizante ha control de velocidad cinco nivel añetehápe efectivo: Estándar / Modo Rápido (nivel rápido nativo) / Menos Pensamiento / No Pensamiento / Ultra. Ultra oguereko anfitrión orquesta heta modelo asignación de roles ndive → respuesta paralela → síntesis. Opaite control oiko menú modelo DSH-pe, ojopy akatúa gotyo ojehecha hag̃ua configuración.
+Oñembojoajuva'ekue ñemopu'ãve (3.0.0) ojeporúva Codex-pegua mbojojaha ha mborayhu añete jepuru cinco nivel: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra oguereko host orquestra multiples modelos role assignment → parallel answers → synthesis ndive.
 
 ## Mba'eporã
 
-- Razonamiento deslizante: oñemohendáva modelo razonamiento-pe, preview oikovéva omosãso jave, 4 drag oñeñandúva, 3 color gradiente, partícula polvo estelar ha 4 efecto, modo auto decorativo
-- Poha nivel de velocidad: Modo Rápido ombojoapy service_tier="fast" umi GPTs TeamoRouter lista blanca-pe g̃uarã peteĩ proxy loopback añónte rupive; Menos/Ningún Pensamiento añetehápe omboyke esfuerzo ha ombojoapy prompts/tool presupuesto
-- No Thinking: per-agent tools.restrict hard-limits tools to write / web_search / web_fetch, restored immediately on exit
-- Ultra: Lead ome'ẽ tembiaporã → miembro en paralelo → moderador sintetizado, sustitución de reserva, 10 minuto cooldown, herramienta-llamada passthrough ha Agente Equipo integración
-- Menú de ajuste automático (240 px a min ((440 px, 92vw)); poteĩ canal anfitrión independiente ikatu hag̃uaicha peteĩ fallo ha'eñóva araka'eve nomoambuéi umi control
+- Reasoning slider: ojojogua modelo ra'ãnga rehe.Efort, preview en vivo omotenondéva ojepe'ávo, 4 sensación de arrastre, gradientes 3 color, partículas de polvo estrella ha 4 efecto, modo decorativo automático
+- Pyhare mborayhu rehegua nivel: Mód rapykuere omoherakuã servicio_tier="rapido" umi GPT-pe guarã ojehaiva'ekue TeamoRouter rupive peteĩ proxy loopback- año; Ndaipóri mba'eve.
+- Ndaipóri jepy'apy: tembipuru'i agente-pe guarã.ñemboyke tembiporu mbarete ohai hag̃ua / web_search / web_fetch, oñemoambue pya'e osẽvo
+- Ultra: Lead omohenda tembiapo → umi miembro ojoajúva → moderador omombarete, ñemboguata reheve, 10 minuto'i cooldown, tembipuru-pe ñehenói ha agente equipo integración rupive
+- Menú auto-sizing (240 px to min(440 px, 92vw)); poteĩ host canal independiente upéicha peteĩ mba'e vai ndohejáiva'erã umi control
 
 ## Oñepyrũ pya'e
 
-Emoĩ `dsh-effort-slider-pro` DSH plug-in panel guive, térã eipuru `install.cmd` / `install-profile.ps1`.
-Embojuehe mba'ekuaarã ñemyesakãha térã pya'e ñemohendaha mohendahavusu menú-pe; eikutu akatúa gotyo mba'ekuaápe (600 ms tapykueho puku / Shift+F10) ehecha hag̃ua mba'éichapa ojehechauka.
-Kuatiarogue ojoajúva → Ñomongeta atygua ñemboheko omoneĩva, ñomongeta ojejopyva'ekue, tuichakue (normal 2 ⁇ 20 / alta precisión 2 ⁇ 6) ha precisión; ñemoambue ojeporu oñemoñepyrũjey'ỹre.
+Eipuru `dsh-effort-slider-pro` umi panel de plug-in DSH guive, térã eipuru ZTF1Z / `install-profile.ps1`.
+Eho pe mba'eporandu térã rapykuerehoha ñemohenda mbohasáva menú modelo-pe; eikutu akatúa pe mba'epuruha ñemohenda (600 ms pukarã puku / Shift+F10) jehecha hag̃ua.
+Barril Más → Discuta de grupo configuración ha'e, discusión forzada, tamaño (normal 2 ⁇ 20 / alta precisión 2 ⁇ 6) ha precisión; umi ñemoambue ojeporu oñepyrû'ÿre.
 
 ## Requisitos
 
-DeepSeek Harness escritorio orekóva peteĩ modelo ikatúva ojepy'amongeta; Modo Rápido oikotevẽ GPTs TeamoRouter lista blanca-pe ha proxy loopback local.
+DeepSeek Harness escritorio orekóva modelo razonable; Fast Mode oikotevẽva'ekue GPT-kuéra TeamoRouter ha local loopback proxy.
 
 ## Ñemohenda:
 
-- Ojejapo joaju mokõi MIT tembiapo: dsh-codex-effort-slider 2.0.4 ha dsh-think-speed 1.11.0, ehecha NOTICE ha CONTRIBUTORS.md.
-- Oimeraẽ fallo ñomongetápe ho'a jey corriente oficial-pe, upéicha usuario katuete ohupytýta respuesta.
+- Oñemoheñói mokõi MIT rembiapo ñembyaty rupive: dsh-codex-effort-slider 2.0.4 ha dsh-think-speed 1.11.0, ehecha NOTICE ha CONTRIBUTORS.md.
+- Opaite mba'e vai jehaipýpe ojejuhu jey stream oficial-pe, péicha usuario katuete ohupyty peteĩ ñembohovái.
 
 ## Licencia & Créditos rehegua
 
-[MIT](../../../LICENSE); ojoaju mokõi MIT apopyrãgui, ehecha NOTICE ha CONTRIBUTORS.md.
+[MIT](../../../LICENSE); oñombyatyva'ekue mokõi proyecto MIT-gui, ehecha NOTICE ha CONTRIBUTORS.md.
 
 ---
 
