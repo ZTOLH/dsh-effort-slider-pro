@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Rechne-Slider, 5 Geschwënnegsmodi an Ultra Diskussion
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Verënnert e verstärkt Bauleitung (3.0.0) vun der Codex-stilleg Rechne-Slider an e wäert effektiv 5-Ebene Geschwënnegskontrolle: Standard / Fast Modus (native fast tier) / Weniger Denken / Kein Denken / Ultra. Ultra huet d'Host e Mehrmodelle mat Rollzuteilung → parallele Antworte → Synthese. All Kontrollen sinn an der DSH-Modelmenü, mat Rechtsklick-Einstellungen.
+Verfëllt verbessert Build (3.0.0) vun der Codex-Stil Argumentatioun Slider a wierklech effektiv fënnef Niveau Geschwindegkeet Kontroll: Standard / Fast Mode (native schnell Niveau) / Minder denken / keng denken / Ultra. Ultra huet de Host orchestrat multiple Modeller mat Roll Zuel → Parallel Äntwerten → Synthese. All Kontrollen liewen am DSH Modell Menü mat riets klickt Ausgesinn Einstellungen.
 
 ## Features
 
-- Rechne-Slider: passt an d'Modellrechne.efforts, live Preview verënnert an der Veröffentlichung, 4 Zäitgefühl, 3-Färg-Gradienten, Stardust-Partikel an 4 Effekte, Auto-dekorativer Modus
-- 5 Geschwënnegsstufe: Fast Modus setzt service_tier="fast" fir gewiesserte TeamoRouter GPTs via e loopback-alein Proxy; Weniger/Kein Denken setzt echte Effort-Reduzierung an injectiert Prompt/Tool-Budget
-- Kein Denken: pro-Agent tools.restrict setzt hard-limits fir Schriwwen / web_search / web_fetch, wäert an der Austritt sofort wiederhergestellt
-- Ultra: Lead zeigt d'Opfassung → Mitglieder parallele → Moderator sinn Synthese, mat Fallback-Ersatz, 10-Minuten-Kühlschrank, Tool-Call-Pass-Through an Agent Teams-Integration
-- Menü mat automatisch Verstellung (240 px bis min(440 px, 92vw)); sech unabhängig Host-Kanäle, d'Kontrollen wärend eischt Fehl erhalte
+- Argumentéierungs-Slider: passt sech un d'Ragement.Efforts vum Modell, Live Preview op der Verëffentlechung engagéiert, 4 Träggefühle, 3-Faarf Gradienten, Stardust Partikel an 4 Effekter, Auto dekorativ Modus
+- Fënnef Geschwindegkeetsniveauen: Fast Mode Injektioune service_tier="fast" fir witelistéiert TeamoRouter GPTs iwwer e Loopback-only Proxy; Less/No Thinking wierklech méi niddereg Effort an Injektiounen Prompts / Tool Budgets
+- Keen Denken: pro Agent Tools.limit-Hard Limits Tools fir ze schreiwen / web_search / web_fetch, direkt bei der Ausgang restauréiert
+- Ultra: Lead zitt Aufgaben → Memberen parallel → Moderator synthetiséiert, mat Fallback Substitutioun, 10-Minutt-Cooldown, Tool-Call Pass duerch an Agent Teams Integratioun
+- Auto-Sizing Menu (240 px zu min(440 px, 92vw)); sechs onofhängeg Host Kanäl sou datt all eenzege Ausfall ni d'Kontrollen ewechhuelt
 
 ## Schnell Start
 
-Installéiert `dsh-effort-slider-pro` aus der DSH-Plugin-Panel, oder benotzt `install.cmd` / `install-profile.ps1`.
-Ziecht d'Erwägung- oder Geschwindigkeits-Slider an der Modellmenü vun der Composer; klickt mat der Rechte Maus an der Erwägungs-Slider (600 ms Langdräi / Shift+F10) fir Ausseh-Parameter.
-Sidebar Mehr → Grupp-Diskussion-Konfiguration stellt Einstellungen, zäitgeforzert Diskussion, Gréisst (normal 2–20 / hochgenau 2–6) an Genauigkeit; Änderungen wärend ohne Neustart aktiv.
+Installéiert `dsh-effort-slider-pro` aus dem DSH Plugin Panel, oder benotzt `install.cmd` / `install-profile.ps1`.
+D'Rasonéierung oder de Geschwindegkeetsslidder an der Modellmenü vum Komponist dréckt; Klickt op den Rasonéierungsslidder (600 ms lang-Press / Shift+F10) fir d'Astellungen vun der Ausgesinn.
+Säitenscheet méi → Gruppdiskussioun Konfiguratiounen erlaben, zwéngend Diskussioun, Gréisst (normal 2 ⁇ 20 / héich Präzisioun 2 ⁇ 6) an Präzisiounsgrad; Ännerunge gëllen ouni nei Start.
 
 ## D'Erfuerderunge
 
-DeepSeek Harness Desktop mat e Modell, wat Erwägung erëmmen kann; Fast Mode braucht gewiesschte TeamoRouter GPTs an d'lokalen loopback Proxy.
+DeepSeek Harness Desktop mat engem Reasoning-fähigen Modell; Fast Mode erfuerdert witelistéiert TeamoRouter GPTs an de lokale Loopback Proxy.
 
 ## Notzen
 
-- Gemaach vun zwei MIT-Veröffentlichungen: dsh-codex-effort-slider 2.0.4 an dsh-think-speed 1.11.0, seet NOTICE an CONTRIBUTORS.md.
-- Echter Fehl an der Diskussion fäert zum officiellen Stream, fir d'Benutzer allzeit e Antwort kriech.
+- Gebaut duerch d'Fusioun vun zwou MIT-Aarbechten: dsh-codex-effort-slider 2.0.4 an dsh-think-speed 1.11.0, kuckt NOTICE a CONTRIBUTORS.md.
+- All Ausfall an der Diskussioun fällt zréck op den offiziellen Stream sou datt de Benotzer ëmmer eng Äntwert kritt.
 
 ## Lizenz & Kreditt
 
-[MIT](../../../LICENSE); verëmmelt vun zwei MIT-Projekte, seet NOTICE an CONTRIBUTORS.md.
+[MIT](../../../LICENSE); aus zwee MIT Projeten fusionéiert, kuckt NOTICE an CONTRIBUTORS.md.
 
 ---
 
