@@ -2,30 +2,30 @@
 
 # dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Speed Modes & Ultra Discussion
 
-Boyokani ya malamu (3.0.0) na lolenge ya codex mpe bokambi mbangu na biteni mitano: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra. Ultra ezali na ba hôt oyo bazali ko orchestrer ba modèles ebele na assignment ya rôle → réponses parallèles → synthèse. Ba contrôle nionso eza na menu ya modèle DSH na ba paramètres ya apparence na clic droit.
+Na kati ya codex, ba modèles oyo ezali na ba modèles ya malamu mpe ya makasi: Standard / Fast Mode (native fast tier) / Less Thinking / No Thinking / Ultra.
 
 ## Bizaleli
 
-- Esika ya kokita mpo na kokanisa: ebongwanaka na makanisi mpe milende ya modele, elakiseli ya bomoi oyo ekomami ntango ebimi, 4 emonani lokola ezali kobaluka, ba gradient ya langi 3, mputulu ya minzoto mpe ba effets 4, mode auto décoratif
-- Biteni mitano ya vitesi: Mode ya mbangu etyaka service_tier="fast" mpo na ba GPTs ya TeamoRouter oyo ezali na liste ya mpembe na nzela ya proxy kaka ya loopback; Less/No Thinking esalaka mpenza makasi te mpe etindaka bato básala makambo mosusu to basalela mbongo mingi
-- Kokanisa te: bisaleli ya agent moko na moko. kokitisa ndelo ya bisaleli mpo na kokoma / web_search / web_fetch, ezongisami mbala moko na kobima
-- Ultra: Mokambi apesaka misala → basangani na nzela moko → mokambi abongisaka, na substitution ya fallback, 10 minutes ya cooldown, lisungi ya kobenga mpe intégration ya ba Agent Teams
-- Menu ya kobakisa monene na yango (240 px to min ((440 px, 92vw)); ba canaux motoba oyo ezali na bonsomi mpo ete ata mbeba moko te ekolongola ba contrôles
+- Motindo ya kokitisa: ebongwanaka na lolenge ya kosala ya modele, elakiseli ya bomoi oyo ekomami ntango ekobima, 4 ba sensations ya kobaluka, 3 ba gradients ya langi, biteni ya putulu ya minzoto mpe 4 effets, mode auto décoratif
+- Biteni mitano ya vitesi: Mode ya mbangu etyaka service_tier="fast" mpo na ba GPTs ya TeamoRouter oyo ezali na liste ya mpembe na nzela ya proxy kaka ya loopback; Less/No Thinking esalaka mpenza makasi te mpe etindaka bato na kosala makambo mosusu/bauti na mbongo mingi
+- Kokanisa te: bisaleli na agent moko. kokitisa ndelo ya bisaleli mpo na kokoma / koluka na web_ / kozwa na web_, ezongisami mbala moko na kobima
+- Ultra: Mokambi apesaka misala → basangani na nzela moko → motambwisi abimisaka, na bokeseni ya kozonga nsima, 10 minutes ya kokitisa, lisungi-kobenga mpe bosangisi ba Agent Teams
+- Menu ya kobakisa na yango monene (auto-sizing menu) (240 px to min ((440 px, 92vw)); ba canaux oyo ezali na bonsomi mpo ete ata mbeba moko te ekolongola ba contrôles
 
 ## Kobanda mbangu
 
 Kotia `dsh-effort-slider-pro` na panneau ya plugin ya DSH, to kosalela `install.cmd` / `install-profile.ps1`.
-Kende na lisano ya makanisi to ya vitesi na menu ya modele ya compositeur; finá na loboko ya mobali na lisano oyo ya makanisi (600 ms long press / Shift+F10) mpo na ba paramètres ya lolenge.
-Na ngambo mosusu → Lisoló ya etuluku oyo ezali na lolenge ya kokotisa, kopusa lisoló, bonene (2 ⁇ 20 / bosikisiki 2 ⁇ 6) mpe bosikisiki; mbongwana ekosalema kozanga kobandisa lisusu.
+Kanga motango ya kokitisa to ya mbangu na menu ya modele ya mokomi; finisa na loboko ya mobali na motango ya kobenda (presser longue 600 ms / Shift+F10) mpo na ba paramètres ya lolenge.
+Na ngambo ya pembeni More → Bakotia na molongo masolo ya etuluku, masoló ya makasi, bonene (mbala nyonso 2 ⁇ 20 / bosikisiki mingi 2 ⁇ 6) mpe bosikisiki; mbongwana ekosalema kozanga kobandisa.
 
 ## Masɛngami
 
-DeepSeek Harness desktop na modele ya mayele; Fast Mode esengi ba GPTs ya TeamoRouter mpe proxy local loopback.
+DeepSeek Harness na modele ya mayele; Mode rapide esengi ba GPTs TeamoRouter mpe proxy local loopback.
 
 ## Ba notes
 
 - Ekomamaki na kosangisa misala mibale ya MIT: dsh-codex-effort-slider 2.0.4 mpe dsh-think-speed 1.11.0, tala NOTICE mpe CONTRIBUTORS.md.
-- Soki likambo moko ya mabe esalemi na lisolo yango, bazongisaka yango na site ya Leta mpo moto oyo azali kosalela yango azwa ntango nyonso eyano.
+- Soki likambo moko ya mabe esalemi na lisolo yango, bazongisaka yango na site oyo etambwisaka masolo mpo moto oyo azali kosalela yango azwa eyano.
 
 ## Licence & Credits
 

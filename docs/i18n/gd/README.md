@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-effort-slider-pro — Tàmhach a’ fheàrr, 5 cùl a’ fheàrr agus àird a’-bheag i gceàrran
+# dsh-effort-slider-pro ⁇ Reasoning Slider, 5 Modhan Luath & Ultra Discussion
 
-Cuirtean a’-bheag (3.0.0) a’-bheag a’-bheag tòmhaich a’ fheàrr agus a’-bheag a’-bheag cùl a’ fheàrr: Standard / Fast Mode (tìr a’-bheag a’-bheag) / Less Thinking / No Thinking / Ultra. Ultra a’-bheag a’-bheag a’-bheag iad agus a’-bheag a’-bheag iad i gceàrran → a’-bheag a’-bheag iad → a’-bheag a’-bheag. Tàmhach a’-bheag a’-bheag i gceàrran a’-bheag i DSH agus cuimsithean a’-bheag i gceàrran.
+Chaidh togail leasaichte (3.0.0) de shleamhadair reusanachaidh stoidhle Codex a thoirt còmhla agus smachd astar fìor èifeachdach còig-ìre: Standard / Fast Mode (tier luath dùthchasach) / Less Thinking / No Thinking / Ultra. Tha Ultra aig an aoigh a 'cur riochdairean ioma-mhodalan le sannadh dreuchd → freagairtean co-shìnte → synthesis. Bidh na smachd uile a' fuireach anns a 'chlàr modail DSH le roghainnean coltas cliog deas.
 
 ## Feartan
 
-- Tàmhach a’ fheàrr: tòmhaich a’ fheàrr agus a’-bheag a’-bheag i gceàrran, prìomh-cùl a’-bheag a’-bheag, 4 cùl a’-bheag, 3-cùl a’-bheag, partice stardust agus 4 cùl a’-bheag, mode a’-bheag a’-bheag
-- 5 cùl a’ fheàrr: Fast Mode a’-bheag service_tier="fast" i gceàrran TeamoRouter GPTs a’-bheag i gceàrran via proxy; Less/No Thinking a’-bheag a’-bheag a’-bheag agus a’-bheag a’-bheag iad
-- No Thinking: cùl a’-bheag a’-bheag agus hard-limits a’-bheag a’-bheag i gceàrran a’-bheag a’-bheag i gceàrran, a’-bheag a’-bheag i gceàrran gu bheiridh dòcha
-- Ultra: Lead a’-bheag a’-bheag iad → members a’-bheag a’-bheag → moderator a’-bheag a’-bheag, gu bheiridh cùl a’-bheag, cuimsithean a’-bheag a’-bheag agus integration a’-bheag a’-bheag i gceàrran
-- Mèad agus fàilte (240 px i min(440 px, 92vw)); seisdean eòrainn a’ chlachd airde so dèanamh an t-àireamh gu bheir an t-àireamh
+- Slider reusanta: a 'co-chòrdadh ri smuaintean agus oidhirpean a' mhodail, ro-shealladh beò air a cho-dhùnadh nuair a thèid an leigeil ma sgaoil, 4 faireachdainn tarraing, gradients 3-dath, pìosan duslach rionnag agus 4 buaidhean, modh sgeadachaidh fèin-ghluasadach
+- Còig ìrean astar: Fast Mode injects service_tier="fast" airson liosta geal TeamoRouter GPTs tro loopback-a-mhàin proxy; Less/No Thinking dha-rìribh nas ìsle oidhirp agus steachadan / buidseatan inneal stealladh
+- Gun smaoineachadh: innealan gach àidseant. cuingealaich uidheaman cruaidh-chrìochan gus sgrìobhadh / web_search / web_fetch, ath-nuadhachadh sa bhad air falbh
+- Ultra: Bidh Lead a 'sgaoileadh tasgadan → buill ann an co-shìnte → bidh moderator a' sìntadh, le àiteachadh fallback, cooldown 10-mionaid, pas-through gairm inneal agus amalachadh Sgiobaidhean Ionadail
+- Auto-dimensioning menu (240 px gu min ((440 px, 92vw)); sia neo-eisimeileach aoigheachd sianalan mar sin sam bith aon fàilligeadh riamh a 'toirt air falbh na smachd
 
 ## Tòisich luath
 
-Buidhe `dsh-effort-slider-pro` iad an t-àirdhean dàin, gu bheir `install.cmd` / `install-profile.ps1`.
-Cuir a’ fàilte agus a’ ghabhail in airde an t-àirdhean; cuir a’ fàilte (600 ms a’ chlachd / Shift+F10) i dàin gu bheir a’ fàilte.
-Tàmhnaich More → Group Discussion a’ fàilte, a’ ghabhail, a’ bheir, a’ bheir (normal 2–20 / high precision 2–6) agus a’ bheir; dèanamh gu bheir gu bheir.
+Stàlaich `dsh-effort-slider-pro` bho phannal plugan DSH, no cleachd `install.cmd` / `install-profile.ps1`.
+Slaod an sleamhnag reusanachaidh no astar ann am clàr modail a 'cho-dhàileadair; cliog deas air an sleamhnachadh reusanachaidh (600 ms fada / Shift + F10) airson roghainnean coltas.
+Barra-taobh Tuilleadh → Configurations Group Discussion enable, forced discussion, size (normal 2 ⁇ 20 / high precision 2 ⁇ 6) and precision; atharrachaidhean a 'buntainn gun ath-thòiseachadh.
 
 ## Riatanasan
 
-DeepSeek Harness desktop le model a’ fàilte a’ fàilte; Fast Mode airde a’ ghabhail TeamoRouter GPTs agus a’ local loopback proxy.
+DeepSeek Harness deas-bhòrd le modail a tha comasach air reusanachadh; Tha Fast Mode ag iarraidh TeamoRouter GPTs air liosta geal agus an proxy lùbadh air ais ionadail.
 
 ## Notaichean
 
-- Buidhe iomadh dà chlachd MIT: dsh-codex-effort-slider 2.0.4 agus dsh-think-speed 1.11.0, bheir a’ fàilte iad in NOTICE agus CONTRIBUTORS.md.
-- Buidhe a’ fàilte i gceannan a’ fàilte gu bheir a’ fàilte gu bheir a’ fàilte.
+- Air a thogail le bhith a' cur còmhla dà obair aig MIT: dsh-codex-effort-slider 2.0.4 agus dsh-think-speed 1.11.0, faic NOTICE agus CONTRIBUTORS.md.
+- Bidh fàilligeadh sam bith san deasbad a 'tuiteam air ais chun t-sruth oifigeil gus am faigh an neach-cleachdaidh freagairt an-còmhnaidh.
 
 ## Cead & Crìdean
 
-[MIT](../../../LICENSE); airde a’ fàilte i dà chlachd MIT, bheir a’ fàilte iad in NOTICE agus CONTRIBUTORS.md.
+[MIT](../../../LICENSE); air a thoirt còmhla bho dhà phròiseact MIT, faic NOTICE agus CONTRIBUTORS.md.
 
 ---
 
